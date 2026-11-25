@@ -13,7 +13,7 @@
 <script defer src="erikoiset-kohteet-v305.js?v=305"></script>
 <script defer src="lasten-kohteet-v364.js?v=364"></script>
 <script defer src="suomi-kunnat-v253.js"></script>
-<script defer src="tehtaanmyymalat-data-v1.js?v=20261106"></script><script defer src="pysahdy-v305.js?v=20261105"></script>
+<script defer src="tehtaanmyymalat-data-v1.js?v=20261106"></script><script defer src="sijaintihaku.js?v=1"></script><script defer src="pysahdy-v305.js?v=20261125"></script>
 <script defer src="alavalikko-v304.js?v=355"></script><script defer src="pysahdy-kuvamalli-v1.js?v=8"></script><script defer src="pysahdy-reittikartta-v1.js?v=20261107-nearfix"></script>
 <link rel="stylesheet" href="desktop-v339.css?v=339">
 <link rel="stylesheet" href="desktop-valjempi-v348.css?v=348">
@@ -101,25 +101,14 @@ body.ms302-stops-page .msroute-tabs,body.ms302-stops-page .msroute-route{display
       <label>Maakunta<select id="ms302-town"><option value="">Valitse maakunta</option></select></label><label>Kunta<select id="ms302-municipality" disabled><option value="">Valitse ensin maakunta...</option></select></label>
       <label>Hae kohdetta<div class="ms-search-with-button"><input id="ms302-query" type="search" placeholder="Esim. näköalapaikka, kahvila tai satama" autocomplete="off"><button id="ms302-search-submit" type="button">Hae</button></div></label>
     </div>
-    <div class="ms302-category-select"><label for="ms302-category-select">Kohdeluokka</label><select id="ms302-category-select" aria-label="Valitse kohdeluokka"><option value="all">✨ Kaikki kohteet</option><option value="sight">🏛️ Nähtävyydet</option><option value="viewpoint">🔭 Näköalapaikat</option><option value="child">🎈 Lasten kanssa</option><option value="special">✨ Erikoiset nähtävyydet</option><option value="nature">🌲 Luonto ja retket</option><option value="outlet">🛍️ Puodit ja ostokset</option><option value="ruukki">🏭 Ruukkikylät</option><option value="food">☕ Kahvilat ja ravintolat</option></select></div>
+    <div class="ms302-category-select"><label for="ms302-category-select">Kohdeluokka</label><select id="ms302-category-select" aria-label="Valitse kohdeluokka"><option value="all">✨ Kaikki kohteet</option><option value="sight">🏛️ Nähtävyydet</option><option value="viewpoint">🔭 Näköalapaikat</option><option value="child">🎈 Lasten kanssa</option><option value="special">✨ Erikoiset nähtävyydet</option><option value="nature">🌲 Luonto ja retket</option><option value="outlet">🛍️ Puodit ja ostokset</option><option value="ruukki">🏭 Ruukkikylät</option><option value="food">☕ Kahvilat ja ravintolat</option></select><div class="ms-near-filter"><button id="ms-stop-near" type="button" aria-pressed="false">Pysähdyskohteet lähellä minua</button><p role="status"></p></div></div>
   </section>
-  <div class="ms302-results-head"><p id="ms302-count" role="status" aria-live="polite">Haetaan kohteita…</p><button id="ms302-reset" type="button">Tyhjennä rajaukset</button></div>
+<style>.ms-near-filter{margin:12px 0}.ms-near-filter button{min-height:44px;padding:8px 14px;border:1px solid #287a65;border-radius:12px;background:#e1efe8;color:#104d43;font:inherit;font-weight:700}.ms-near-filter button[aria-pressed="true"]{background:#104d43;color:white}.ms-near-filter p{margin:6px 0}.ms-near-filter p:empty{display:none}</style>  <div class="ms302-results-head"><p id="ms302-count" role="status" aria-live="polite">Haetaan kohteita…</p><button id="ms302-reset" type="button">Tyhjennä rajaukset</button></div>
   <section id="ms302-results" class="ms302-results" aria-label="Hakutulokset"></section>
   <button class="ms302-more" id="ms302-more" type="button" hidden>Näytä lisää kohteita</button>
   <p class="ms302-note">Tarkista aukioloajat ja palvelut kohteesta ennen matkaa.</p>
   <noscript><p>Hakutulosten näyttäminen vaatii JavaScriptin.</p></noscript>
 </main>
 <script defer src="desktop-v339.js?v=348"></script>
-<script>document.getElementById("ms302-search-submit")?.addEventListener("click",()=>{document.activeElement?.blur();document.getElementById("ms302-query")?.dispatchEvent(new Event("input",{bubbles:true}));document.getElementById("ms302-count")?.scrollIntoView({behavior:"smooth",block:"start"});});document.getElementById("ms302-query")?.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();document.getElementById("ms302-search-submit")?.click();}});</script><script defer src="pysahdy-etusivu-v1.js?v=20261105d"></script><script defer src="pysahdy-haku-uudistus-v2.js?v=484"></script><script id="ms-stop-near-direct-20261102">
-document.addEventListener('DOMContentLoaded',()=>{
-const b=document.getElementById('msroute-locate');
-if(!b)return;
-b.textContent='⌖ Lähellä minua';
-b.setAttribute('aria-label','Näytä lähellä olevat pysähdyspaikat');
-b.addEventListener('click',()=>{
-const status=document.getElementById('msroute-status');
-if(status)status.hidden=false;
-},{capture:true});
-});
-</script></body></html>
+<script>document.getElementById("ms302-search-submit")?.addEventListener("click",()=>{document.activeElement?.blur();document.getElementById("ms302-query")?.dispatchEvent(new Event("input",{bubbles:true}));document.getElementById("ms302-count")?.scrollIntoView({behavior:"smooth",block:"start"});});document.getElementById("ms302-query")?.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();document.getElementById("ms302-search-submit")?.click();}});</script><script defer src="pysahdy-etusivu-v1.js?v=20261105d"></script><script defer src="pysahdy-haku-uudistus-v2.js?v=485"></script></body></html>
 

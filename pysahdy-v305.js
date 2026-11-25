@@ -14,6 +14,11 @@
  const params=new URLSearchParams(location.search);
  let category=allowed.has(params.get('tyyppi'))?params.get('tyyppi'):'all';
  let visible=12;
+ let origin=null;
+ const nearButton=document.getElementById('ms-stop-near');
+ const nearby=window.msSijaintihaku;
+ if(nearButton&&nearby)nearby.bind(nearButton,coords=>{origin=coords;visible=12;render();});
+
  const natureName=/kansallispuist|luontopol|retkeil|tuntur|vesiputou|koski|rotko|nakoal|nakotor|jarv|ranta|saari|harju|luola|pitkos|mets|luonto|vaellus|puisto/;
  const natureDesc=/kansallispuist|luontopol|luontokoh|luonnonsuojelualu|retkeilyreit|vaellusreit|nakoalapaik|nakoalatorn|vesiputou|pitkospuu/;
  const foodRx=/kahvil|kahvi|munkki|leipomo|teehetk|vohveli|cafe|paviljonki|ravintol|ruokail|lounas|bistro|illallinen|ruokaa|keittio|konditoria/;
@@ -101,6 +106,11 @@
    const tag=document.createElement('span');tag.className='ms302-tag';tag.textContent=p.city+' · '+label(p);
    const title=document.createElement('strong');title.textContent=p.name;
    card.append(tag,title);
+   if(origin){
+     const distance=document.createElement('p');
+     distance.textContent=nearby.distance(origin,p).toFixed(1).replace('.',',')+' km linnuntietä';
+     card.append(distance);
+   }
    if(p.description){const d=document.createElement('p');d.textContent=p.description;card.append(d);}
    const actions=document.createElement('div');actions.className='ms302-actions';
    action(actions,'Tutustu',p.url);
@@ -117,10 +127,20 @@
  function render(){
    const q=norm(input.value.trim());
    const matches=items.filter(p=>matchesType(p)&&(!municipality?.value||norm(p.city)===norm(municipality.value))&&(!town.value||regionOf(p)===town.value)&&(!q||norm([p.name,p.city,p.region,p.description,p.address].join(' ')).includes(q)));
+   if(origin){
+     for(let i=matches.length-1;i>=0;i--){
+       if(!Number.isFinite(nearby.distance(origin,matches[i])))matches.splice(i,1);
+     }
+     matches.sort((a,b)=>nearby.distance(origin,a)-nearby.distance(origin,b));
+   }
    const uniqueCount=matches.length;
    count.textContent=(town.value||'Koko Suomi')+' · '+uniqueCount+(uniqueCount===1?' kohde':' kohdetta');
    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ms302Category===category)));
    if(categorySelect)categorySelect.value=category;
+   if(nearButton){
+     const name=category==='all'?'Pysähdyskohteet':categorySelect?.selectedOptions[0]?.textContent.replace(/^[^A-Za-zÄÖÅ]+/u,'');
+     nearButton.textContent=(name||'Pysähdyskohteet')+' lähellä minua';
+   }
    results.replaceChildren(...matches.slice(0,visible).map(card));
    if(!matches.length){const empty=document.createElement('p');empty.className='ms302-empty';
      empty.textContent=items.length?'Ei osumia. Kokeile toista hakusanaa tai valitse Kaikki.':'Kohdetietoja ei voitu ladata. Kokeile päivittää sivu.';results.append(empty);}
@@ -135,7 +155,7 @@
  municipality?.addEventListener('change',update);
  input.addEventListener('input',update);town.addEventListener('change',()=>{if(municipality)municipality.value='';populateMunicipalities();update();});
  more.addEventListener('click',()=>{visible+=12;render();});
- reset.addEventListener('click',()=>{category='all';town.value='';if(municipality)municipality.value='';populateMunicipalities();input.value='';update();input.focus();});
+ reset.addEventListener('click',()=>{if(origin)nearButton.click();category='all';town.value='';if(municipality)municipality.value='';populateMunicipalities();input.value='';update();input.focus();});
  render();
 })();
 

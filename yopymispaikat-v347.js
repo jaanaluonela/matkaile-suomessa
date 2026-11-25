@@ -86,6 +86,12 @@
    if(!container||!search||!kindButtons.length)return;
    const urlKind=new URLSearchParams(location.search).get('tyyppi');
    let kind=['camping','park'].includes(urlKind)?urlKind:'all';
+   let origin=null;
+   const nearButton=document.getElementById('ms-stay-near');
+   const nearby=window.msSijaintihaku;
+   const originalOrder=new WeakMap();
+   let nextOrder=0;
+   if(nearButton&&nearby)nearby.bind(nearButton,coords=>{origin=coords;apply();});
    const allPlaces=()=>window.caravanPlaces||[];
    function pagePlaces(){
      const towns=window.municipalityRegions||{};
@@ -206,6 +212,7 @@
      const required=new Set([...q.services,...checked]);
      const index=byUrlName();
      const cards=[...container.querySelectorAll('.stay')];
+     const distances=new Map();
      let visible=0;
      for(const card of cards){
        const p=findCardPlace(card,index);
@@ -218,9 +225,27 @@
        const textOk=q.words.every(w=>text.includes(w));
        const services=servicesFor(p);
        const serviceOk=[...required].every(value=>services.has(value));
-       const show=Boolean(p&&kindOk&&sfcOk&&yearOk&&textOk&&serviceOk);
+       if(!originalOrder.has(card))originalOrder.set(card,nextOrder++);
+       const km=origin?nearby.distance(origin,p):Infinity;
+       distances.set(card,km);
+       const show=Boolean(p&&kindOk&&sfcOk&&yearOk&&textOk&&serviceOk&&(!origin||Number.isFinite(km)));
+       let distance=card.querySelector('.ms-stay-distance');
+       if(show&&origin){
+         if(!distance){
+           distance=document.createElement('p');
+           distance.className='ms-stay-distance';
+           card.querySelector('h2')?.after(distance);
+         }
+         distance.textContent=km.toFixed(1).replace('.',',')+' km linnuntietä';
+       }else distance?.remove();
        card.hidden=!show;card.style.display=show?'':'none';
        if(show)visible++;
+     }
+     const sorted=cards.slice().sort((a,b)=>(origin?distances.get(a)-distances.get(b):0)||originalOrder.get(a)-originalOrder.get(b));
+     if(sorted.some((card,i)=>card!==cards[i]))container.append(...sorted);
+     if(nearButton){
+       const label={camping:'Leirintäalueet',park:'Matkaparkit',all:'Yöpymispaikat'}[kind];
+       nearButton.textContent=label+' lähellä minua';
      }
      const category=kind==='park'?'matkaparkkia':kind==='camping'?'leirintäaluetta':'yöpymispaikkaa';
      if(status)status.textContent=(city?.value||region?.value||'Koko Suomi')+' · '+visible+' '+category;
@@ -250,6 +275,7 @@
      apply();
    });
    document.getElementById('ms318-camp-reset')?.addEventListener('click',()=>{
+     if(origin)nearButton.click();
      kind='all';search.value='';
      for(const box of serviceBoxes)box.checked=false;
      if(parkElectricBox)parkElectricBox.checked=false;
