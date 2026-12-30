@@ -1,11 +1,15 @@
 (() => {
   const maps = window.msMunicipalityMaps2026;
+  const townOverrides={"Jomala":"kuntakortti.html?kunta=Jomala","Kumlinge":"kuntakortti.html?kunta=Kumlinge","Lemland":"kuntakortti.html?kunta=Lemland","Lumparland":"kuntakortti.html?kunta=Lumparland","Maarianhamina - Mariehamn":"kuntakortti.html?kunta=Maarianhamina%20-%20Mariehamn","Saltvik":"kuntakortti.html?kunta=Saltvik","Sottunga":"kuntakortti.html?kunta=Sottunga","Sund":"sund.html","Vårdö":"vardo.html","Humppila":"kuntakortti.html?kunta=Humppila","Janakkala":"kuntakortti.html?kunta=Janakkala","Jokioinen":"kuntakortti.html?kunta=Jokioinen","Loppi":"kuntakortti.html?kunta=Loppi","Riihimäki":"riihimaki.html","Tammela":"kuntakortti.html?kunta=Tammela","Ypäjä":"kuntakortti.html?kunta=Yp%C3%A4j%C3%A4","Kannonkoski":"kuntakortti.html?kunta=Kannonkoski","Kyyjärvi":"kuntakortti.html?kunta=Kyyj%C3%A4rvi","Luhanka":"kuntakortti.html?kunta=Luhanka","Multia":"kuntakortti.html?kunta=Multia","Pihtipudas":"kuntakortti.html?kunta=Pihtipudas","Toivakka":"kuntakortti.html?kunta=Toivakka","Uurainen":"kuntakortti.html?kunta=Uurainen","Viitasaari":"kuntakortti.html?kunta=Viitasaari","Juupajoki":"kuntakortti.html?kunta=Juupajoki","Kuhmoinen":"kuntakortti.html?kunta=Kuhmoinen","Parkano":"parkano.html","Pirkkala":"kuntakortti.html?kunta=Pirkkala","Punkalaidun":"kuntakortti.html?kunta=Punkalaidun","Pälkäne":"kuntakortti.html?kunta=P%C3%A4lk%C3%A4ne","Urjala":"kuntakortti.html?kunta=Urjala","Vesilahti":"kuntakortti.html?kunta=Vesilahti","Pedersören kunta":"pedersore.html","Huittinen":"satakunta-kunta.html?kunta=Huittinen","Jämijärvi":"satakunta-kunta.html?kunta=J%C3%A4mij%C3%A4rvi","Kankaanpää":"satakunta-kunta.html?kunta=Kankaanp%C3%A4%C3%A4","Merikarvia":"satakunta-kunta.html?kunta=Merikarvia","Nakkila":"satakunta-kunta.html?kunta=Nakkila","Pomarkku":"satakunta-kunta.html?kunta=Pomarkku","Pori":"satakunta-kunta.html?kunta=Pori","Rauma":"satakunta-kunta.html?kunta=Rauma","Siikainen":"satakunta-kunta.html?kunta=Siikainen","Säkylä":"satakunta-kunta.html?kunta=S%C3%A4kyl%C3%A4","Ulvila":"satakunta-kunta.html?kunta=Ulvila","Kaarina":"kuntakortti.html?kunta=Kaarina","Koski Tl":"kuntakortti.html?kunta=Koski%20Tl","Kustavi":"kuntakortti.html?kunta=Kustavi","Laitila":"kuntakortti.html?kunta=Laitila","Lieto":"kuntakortti.html?kunta=Lieto","Loimaa":"kuntakortti.html?kunta=Loimaa","Marttila":"kuntakortti.html?kunta=Marttila","Masku":"kuntakortti.html?kunta=Masku","Mynämäki":"mynamaki.html","Nousiainen":"kuntakortti.html?kunta=Nousiainen","Oripää":"kuntakortti.html?kunta=Orip%C3%A4%C3%A4","Pyhäranta":"kuntakortti.html?kunta=Pyh%C3%A4ranta","Pöytyä":"kuntakortti.html?kunta=P%C3%B6yty%C3%A4","Raisio":"kuntakortti.html?kunta=Raisio","Rusko":"kuntakortti.html?kunta=Rusko","Taivassalo":"kuntakortti.html?kunta=Taivassalo","Turku":"kuntakortti.html?kunta=Turku","Uusikaupunki":"kuntakortti.html?kunta=Uusikaupunki","Vehmaa":"kuntakortti.html?kunta=Vehmaa"};
   const toggle = document.querySelector('#map-toggle');
   if (!maps || !toggle) return;
   const panel = toggle.querySelector('.map-content');
   const finland = panel.querySelector('#map-slot');
   const layout = panel.closest('.layout');
   const results = layout.querySelector('.results');
+  const mapPanel = layout.querySelector('.map-panel');
+  const mapButton = document.querySelector('#region-view-map');
+  const listButton = document.querySelector('#region-view-list');
   const overview = document.createElement('div');
   overview.append(...panel.children);
 
@@ -15,11 +19,9 @@
   region.innerHTML = `
     <button type="button" class="ph-back">← Suomen kartta</button>
     <h2 tabindex="-1"></h2>
-    <p>Valitse kunta kartalta tai listalta</p>
+    <p>Valitse kunta kartalta tai listalta.</p>
+    <div class="ph-actions"><details class="ph-list"><summary>Kunnat listana</summary><ul></ul></details><a class="ph-region-link">Maakuntaopas →</a></div>
     <svg role="group"></svg>
-    <div class="ph-town" hidden><h3 aria-live="polite"></h3><a class="ph-open"></a></div>
-    <details class="ph-list"><summary>Kunnat listana</summary><ul></ul></details>
-    <a class="ph-region-link">Avaa maakuntasivu →</a>
     <p class="map-note">Kuntarajat:
       <a href="https://stat.fi/fi/palvelut/tilastodatapalvelut/paikkatietoaineistot/tilastointialueet/kuntapohjaiset-tilastointialueet">Tilastokeskus 2026</a> ·
       <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Yleistetty esitys.
@@ -29,20 +31,46 @@
   const heading = region.querySelector('h2');
   const svg = region.querySelector('svg');
   const list = region.querySelector('.ph-list');
-  const card = region.querySelector('.ph-town');
-  const openTown = card.querySelector('a');
   let returnLink;
   let townLinks;
+  let activeRegion = '';
 
   function setRegionView(open) {
     overview.hidden = open;
     region.hidden = !open;
-    results.hidden = open;
     layout.classList.toggle('ph-region-active', open);
+  }
+  function regionHref(name) {
+    return name==='Päijät-Häme'?'paijat-hame-uusi.html':name.toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/å/g,'a').replace(/ /g,'-')+'.html';
+  }
+  function showMode(mode, name = '') {
+    const isMap=mode==='kartta';
+    mapPanel.hidden=!isMap;
+    results.hidden=isMap;
+    mapButton.setAttribute('aria-pressed',String(isMap));
+    listButton.setAttribute('aria-pressed',String(!isMap));
+    document.body.classList.toggle('ms-map-mode',isMap);
+    layout.classList.add('ms-map-choice');
+    toggle.open=true;
+    activeRegion=isMap&&maps[name]?name:'';
+    setRegionView(Boolean(activeRegion));
+    if(activeRegion)render(activeRegion,regionHref(activeRegion));
+  }
+  function setAddress(mode, name='', push=false){
+    const u=new URL(location.href);
+    u.searchParams.delete('maakunta');
+    if(mode==='kartta')u.searchParams.set('nakyma','kartta');else u.searchParams.delete('nakyma');
+    if(name)u.searchParams.set('karttamaakunta',name);else u.searchParams.delete('karttamaakunta');
+    history[push?'pushState':'replaceState']({},'',u);
+  }
+  function restore(){
+    const q=new URLSearchParams(location.search);
+    const name=q.get('karttamaakunta')||'';
+    showMode(q.get('nakyma')==='kartta'||maps[name]?'kartta':'lista',name);
   }
 
   function focusMap(element, section) {
-    element.focus({ preventScroll: true });
+    element?.focus({ preventScroll: true });
     if (section === region) {
       const safeTop = parseFloat(getComputedStyle(region).scrollMarginTop) || 0;
       window.scrollTo({ top: window.scrollY + region.getBoundingClientRect().top - safeTop, behavior: 'instant' });
@@ -57,7 +85,7 @@
     svg.setAttribute('aria-label', name + ' – kuntakartta');
     svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
     townLinks = new Map(towns.map(([town, page]) => [
-      town, page || 'kuntakortti.html?kunta=' + encodeURIComponent(town)
+      town, townOverrides[town] || page || 'kuntakortti.html?kunta=' + encodeURIComponent(town)
     ]));
     // Draw all boundaries first so neighboring municipalities cannot cover a label.
     svg.innerHTML = towns.map(([town, , , , path]) =>
@@ -114,9 +142,8 @@
     }
 
     list.querySelector('ul').innerHTML = towns.map(([town]) =>
-      `<li><button type="button" data-town="${town}">${town}</button></li>`).join('');
+      `<li><a href="${townLinks.get(town)}" data-town="${town}">${town}</a></li>`).join('');
     list.open = false;
-    card.hidden = true;
     region.querySelector('.ph-region-link').href = href;
   }
 
@@ -125,39 +152,29 @@
   }
 
   finland.addEventListener('click', event => {
-    const link = event.target.closest('[data-region]');
-    if (!link || !maps[link.dataset.region] || modified(event)) return;
+    const link=event.target.closest('[data-region]');
+    if(!link||!maps[link.dataset.region]||modified(event))return;
     event.preventDefault();
-    returnLink = link;
-    setRegionView(true);
-    render(link.dataset.region, link.getAttribute('href'));
-    focusMap(heading, region);
+    returnLink=link;
+    showMode('kartta',link.dataset.region);
+    setAddress('kartta',link.dataset.region,true);
+    focusMap(heading,region);
   });
-
-  region.querySelector('.ph-back').addEventListener('click', () => {
-    setRegionView(false);
-    focusMap(returnLink, panel);
+  region.querySelector('.ph-back').addEventListener('click',()=>{
+    showMode('kartta');
+    setAddress('kartta','',false);
+    focusMap(returnLink||mapButton,panel);
   });
-
-  toggle.addEventListener('toggle', () => {
-    if (!toggle.open && !region.hidden) setRegionView(false);
+  region.addEventListener('click',event=>{
+    const control=event.target.closest('[data-town]');
+    if(!control||modified(event))return;
+    // The paths and list entries are native links; labels also open the municipality directly.
+    if(control.tagName.toLowerCase()==='a')return;
+    const url=townLinks.get(control.dataset.town);
+    if(url){event.preventDefault();location.href=url;}
   });
-
-  region.addEventListener('click', event => {
-    const control = event.target.closest('[data-town]');
-    if (!control || modified(event)) return;
-    event.preventDefault();
-    const name = control.dataset.town;
-    for (const item of region.querySelectorAll('[data-town]')) {
-      const selected = item.dataset.town === name;
-      item.classList.toggle('is-selected', selected);
-      if (selected) item.setAttribute('aria-current', 'true');
-      else item.removeAttribute('aria-current');
-    }
-    card.querySelector('h3').textContent = name;
-    openTown.href = townLinks.get(name);
-    openTown.textContent = 'Avaa ' + name;
-    card.hidden = false;
-    card.scrollIntoView({ block: 'nearest' });
-  });
+  mapButton.addEventListener('click',()=>{showMode('kartta');setAddress('kartta');});
+  listButton.addEventListener('click',()=>{showMode('lista');setAddress('lista');});
+  window.addEventListener('popstate',restore);
+  restore();
 })();

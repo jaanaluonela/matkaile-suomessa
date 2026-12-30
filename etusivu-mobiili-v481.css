@@ -56,3 +56,5 @@ html body.ms375-home .ms480-wide .ms480-copy small{font-size:clamp(12.5px,3.3vw,
 html body.ms375-home .ms480-grid>a.ms480-stop{background:#f9f0e2!important;border-color:#e4d7c3!important}
 html body.ms375-home .ms480-grid>a.ms480-featured{min-height:143px!important}
 }
+
+@media(max-width:1050px){html body.ms375-home .ms480-map-quick{display:flex;align-items:center;gap:11px;min-height:49px;margin:0 0 10px;padding:11px 14px;background:#fff;border:1px solid #c6dbce;border-radius:14px;color:#104d43;text-decoration:none;font:750 16px/1.2 system-ui,sans-serif}html body.ms375-home .ms480-map-quick svg{width:26px;height:26px;flex-shrink:0}html body.ms375-home .ms480-map-quick strong{margin-left:auto;font-size:24px;line-height:1}}

@@ -6,7 +6,7 @@ const colors=["#85a394", "#9cc1d2", "#b0c6b2", "#c9b3d3", "#b2d3eb", "#eacc93", 
 const regions=window.msFinlandRegions2026||{},list=document.querySelector('#regions-list'),input=document.querySelector('#region-search'),all=document.querySelector('#show-all'),status=document.querySelector('#regions-status');
 const norm=s=>s.toLocaleLowerCase('fi').normalize('NFD').replace(/[\u0300-\u036f]/g,'');let expanded=false,selected=new URLSearchParams(location.search).get('maakunta')||'';
 if(selected && order.includes(selected)){location.replace(regionUrl(selected));return;}
-const mapToggle=document.querySelector('#map-toggle');const mq=matchMedia('(min-width:900px)');function adapt(){mapToggle.open=mq.matches}adapt();mq.addEventListener('change',adapt);
+const mapToggle=document.querySelector('#map-toggle');mapToggle.open=true;
 const menu=document.querySelector('.ms375-menu');menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));document.querySelector('#ms375-menu-links').hidden=!open});
 function regionUrl(name){if(name==='Päijät-Häme')return 'paijat-hame-uusi.html';return name.toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/å/g,'a').replace(/ /g,'-')+'.html'}
 function render(){
@@ -33,5 +33,5 @@ document.querySelectorAll('.ms-map-link').forEach(a=>{
  if(i>=0){const shape=a.querySelector('.region');if(shape)shape.style.setProperty('--c',colors[i]);}
  a.setAttribute('href',regionUrl(a.dataset.region));
 });
-input.addEventListener('input',render);document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();render()});render();highlight(selected);
+input.addEventListener('input',render);document.querySelector('form').addEventListener('submit',e=>{if(e.defaultPrevented)return;e.preventDefault();render();if(input.value.trim())document.querySelector('#region-view-list')?.click();});render();highlight(selected);
 })();
