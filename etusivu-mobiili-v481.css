@@ -47,3 +47,12 @@ html body.ms375-home .ms480-card:focus-visible{outline:3px solid #07594c;outline
 @media(min-width:650px) and (max-width:1050px){html body.ms375-home .ms480-grid>a.ms480-card{min-height:123px!important;padding:16px!important;gap:13px!important}html body.ms375-home .ms480-grid>a.ms480-featured{grid-template-rows:70px auto!important;min-height:174px!important}}
 @media(min-width:900px) and (max-width:1050px){html body.ms375-home .ms375-bottom{display:grid!important}}
 @media(min-width:1051px){.ms480-brand{display:none}.ms480-page{display:none!important}}
+
+@media(max-width:1050px){
+html body.ms375-home .ms480-grid>a.ms480-wide{grid-column:1/-1!important;grid-template-columns:52px minmax(0,1fr) 16px!important;grid-template-rows:1fr!important;min-height:77px!important;padding:10px 14px!important;gap:12px!important;background:#e2eee8!important;border-color:#c8ddd0!important}
+html body.ms375-home .ms480-wide>.ms480-icon img{max-height:53px!important}
+html body.ms375-home .ms480-wide .ms480-copy strong{font-size:clamp(17px,4.4vw,23px)!important}
+html body.ms375-home .ms480-wide .ms480-copy small{font-size:clamp(12.5px,3.3vw,16px)!important;margin-top:3px!important}
+html body.ms375-home .ms480-grid>a.ms480-stop{background:#f9f0e2!important;border-color:#e4d7c3!important}
+html body.ms375-home .ms480-grid>a.ms480-featured{min-height:143px!important}
+}

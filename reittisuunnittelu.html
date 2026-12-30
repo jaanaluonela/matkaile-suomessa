@@ -1,61 +1,66 @@
 <!DOCTYPE html>
-<html lang="fi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><title>Suunnittele matka | Matkalla Suomessa</title><link rel="stylesheet" href="tyylit.css"><link rel="stylesheet" href="desktop-v339.css?v=339">
+<html lang="fi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><title>Kohteet reitin varrelta | Matkalla Suomessa</title><link rel="stylesheet" href="tyylit.css"><link rel="stylesheet" href="desktop-v339.css?v=339">
 <link rel="stylesheet" href="desktop-valjempi-v348.css?v=348">
 <link rel="stylesheet" href="alavalikko-v304.css?v=346">
 <script defer src="alavalikko-v304.js?v=346"></script>
 <link rel="stylesheet" href="yhteinen-alavalikko-v1.css?v=1"><script defer src="yhteinen-alavalikko-v1.js?v=1"></script><style>
-.route-page-v90 .bottomnav.simple-bottom { display: none !important; }
-.route-card-v90 [hidden] { display: none !important; }
-.route-card-v90 .route-add-stop { min-height: 44px; padding: 8px 14px; border-radius: 12px; border: 1px solid #9db8ab; background: #edf5ef; color: #155343; font: inherit; font-weight: 700; cursor: pointer; }
-.route-card-v90 .msroute-real-controls { display: grid; gap: 12px; margin-top: 16px; }
-.route-card-v90 .msroute-distance { border: 1px solid #9db8ab; border-radius: 12px; padding: 8px 12px; }
-.route-card-v90 .msroute-distance-options { display: flex; flex-wrap: wrap; gap: 8px 18px; }
-.route-card-v90 .msroute-distance-options label { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 0; }
-.route-card-v90 .msroute-distance-options input { width: auto; min-height: 0; margin: 0; }
-.route-card-v90 select, .route-card-v90 .msroute-primary { width: 100%; min-height: 44px; font: inherit; border-radius: 12px; }
-.route-card-v90 select { border: 1px solid #9db8ab; padding: 8px; }
-.route-card-v90 .msroute-primary { border: 0; background: #146d4b; color: white; font-weight: 750; padding: 12px; cursor: pointer; }
-.route-card-v90 .msroute-primary:disabled { opacity: .7; }
-.route-page-v90 #ms302-results { display: grid; gap: 12px; }
-.route-page-v90 .msroute-result { display: flex; gap: 12px; align-items: center; padding: 14px; border: 1px solid #d9e5d9; border-radius: 16px; background: white; }
-.route-page-v90 .msroute-photo { width: 72px; height: 64px; border-radius: 10px; object-fit: cover; flex: none; }
-.route-page-v90 .msroute-card-body { min-width: 0; overflow-wrap: anywhere; }
-.route-page-v90 .msroute-card-body p { margin: 4px 0; }
+body .route-page-v90{background:#f3f8f5;min-height:100vh;color:#15483e}
+.route-page-v90 .bottomnav.simple-bottom{display:none!important}
+.route-page-v90 [hidden]{display:none!important}
+.route-page-v90 .route-hero-v90{padding:18px 16px 16px;background:#e2eee8;color:#15483e;text-align:left}
+.route-page-v90 .route-hero-v90 .route-back{display:inline-block;color:#155343;font-weight:700;font-size:15px;margin-bottom:12px;text-decoration:none}
+.route-page-v90 .route-hero-v90 h1{font:800 clamp(26px,6.7vw,38px)/1.15 system-ui;margin:0 0 7px;letter-spacing:-.6px}
+.route-page-v90 .route-hero-v90 p{font:500 16px/1.45 system-ui;margin:0}
+.route-page-v90 .route-content-v90{max-width:780px;margin:0 auto;padding:16px 12px 110px}
+.route-page-v90 .route-card-v90{padding:17px;border:1px solid #d0e0d6;background:#fff;border-radius:20px;box-shadow:none}
+.route-page-v90 .msroute-route{display:grid;gap:14px}
+.route-page-v90 .msroute-route label,.route-page-v90 .route-filters label{display:grid;gap:6px;color:#164b3e;font-weight:750;margin:0}
+.route-page-v90 input,.route-page-v90 select{box-sizing:border-box;width:100%;min-height:49px;border:1px solid #b8d2c4;border-radius:12px;background:white;color:#163d34;padding:11px 12px;font:500 16px/1.3 system-ui}
+.route-page-v90 .route-optional{border-top:1px solid #e1ebe4;padding:10px 0 0}
+.route-page-v90 .route-optional summary{cursor:pointer;color:#11594a;font-weight:750;min-height:32px}
+.route-page-v90 .route-optional label{padding-top:7px}
+.route-page-v90 .msroute-primary,.route-page-v90 #routeMore{border:0;border-radius:14px;background:#15584a;color:white;font:750 16px system-ui;min-height:52px;padding:12px;cursor:pointer;width:100%}
+.route-page-v90 .msroute-primary:disabled{opacity:.65}
+.route-page-v90 #msroute-message{margin:0;color:#426459;font:500 14px/1.45 system-ui}
+.route-page-v90 .route-help{margin:12px 0 0;color:#526b60;font-size:13px;line-height:1.45}
+.route-page-v90 .route-results{margin-top:20px}
+.route-page-v90 .route-results h2{font:800 22px/1.2 system-ui;margin:0 0 12px}
+.route-page-v90 .route-filters{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0 0 12px}
+.route-page-v90 .route-filters label{font-size:14px}
+.route-page-v90 #ms302-count{font:600 14px/1.4 system-ui;margin:9px 0}
+.route-page-v90 #ms302-results{display:grid;gap:10px}
+.route-page-v90 .result-card{padding:15px;background:white;border:1px solid #d4e4da;border-radius:15px}
+.route-page-v90 .result-card h3{margin:0 0 4px;font:800 17px/1.3 system-ui;color:#104e41}
+.route-page-v90 .result-card p{margin:3px 0;font:500 14px/1.4 system-ui;color:#405d52}
+.route-page-v90 .result-card a{display:inline-block;margin-top:8px;color:#12624b;font-weight:750;text-decoration:underline}
+.route-page-v90 #routeMore{margin-top:12px;background:#e2eee8;color:#15584a}
+.route-page-v90 .route-alt{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;color:#15584a}
+.route-page-v90 .route-alt a{font-weight:750;color:#15584a}
+@media(min-width:660px){.route-page-v90 .route-hero-v90{padding:30px max(20px,calc((100vw - 750px)/2))}.route-page-v90 .route-card-v90{padding:24px}}
 </style><link rel="stylesheet" href="vuokraopas-v1.css?v=20261231"><script defer src="vuokraopas-v1.js?v=20261231"></script></head>
 <body><div class="app route-page-v90">
-<header class="route-hero-v90"><div class="toprow"><button class="icon-btn" onclick="history.back()">‹</button><button class="icon-btn" onclick="location.href='index.html'">🏠</button></div><div><h1>Suunnittele matka</h1><p>Löydä pysähdyspaikat ajoreittisi läheltä.</p></div></header>
+<header class="route-hero-v90"><a class="route-back" href="index.html">‹ Etusivu</a><h1>Kohteet reitin varrelta</h1><p>Kirjoita mistä lähdet ja minne olet menossa. Saat ehdotuksia yöpaikoista ja pysähdyksistä.</p></header>
 <main class="content route-content-v90">
-<section class="section card route-card-v90 msroute-panel" data-route-planner aria-label="Reittisuunnittelu">
+<section class="section card route-card-v90" aria-label="Hae reitin kohteita">
 <form id="routeForm" class="msroute-route">
-  <label>Lähtöpaikka<input id="msroute-from" name="origin" placeholder="Esim. Vääksy" required></label>
-  <label>Määränpää<input id="msroute-to" name="destination" placeholder="Esim. Kokkola" required></label>
-  <label>Välietappi 1 <small>(valinnainen)</small><input name="waypoint" placeholder="Esim. Jyväskylä"></label>
-  <label data-extra-stop hidden>Välietappi 2<input name="waypoint"></label>
-  <label data-extra-stop hidden>Välietappi 3<input name="waypoint"></label>
-  <button id="addRouteVia" class="route-add-stop" type="button">+ Lisää välietappi</button>
+<label>Lähtöpaikka<input id="msroute-from" name="origin" placeholder="Esim. Vääksy" required autocomplete="off"></label>
+<label>Määränpää<input id="msroute-to" name="destination" placeholder="Esim. Kokkola" required autocomplete="off"></label>
+<details class="route-optional"><summary>Lisää välietappi (valinnainen)</summary><label>Välietappi<input name="waypoint" placeholder="Esim. Jyväskylä" autocomplete="off"></label></details>
+<button type="submit" class="msroute-primary" id="msroute-find">Etsi pysähdykset</button>
+<p id="msroute-message" role="status" aria-live="polite"></p>
 </form>
-<div class="msroute-view" hidden></div>
+<p class="route-help">Haku käyttää ajoreittiä, mutta ei toimi navigaattorina. Kohteiden etäisyys reitistä on likimääräinen ja perustuu tallennettuihin sijainteihin.</p>
 <noscript>Reittihaku tarvitsee JavaScriptin.</noscript>
 </section>
-<section class="section" aria-label="Pysähdysehdotukset">
-  <p id="ms302-count" aria-live="polite"></p>
-  <div id="ms302-results"></div>
-  <div id="ms302-more" hidden></div>
+<section class="route-results" id="routeResults" hidden aria-label="Pysähdysehdotukset">
+<h2>Matkan varrella</h2><div class="route-filters">
+<label>Mitä etsit?<select id="routeKind"><option value="all">Kaikki kohteet</option><option value="stay">Yöpymispaikat</option><option value="visit">Nähtävyydet ja retket</option><option value="stop">Taukopaikat</option></select></label>
+<label>Etäisyys reitistä<select id="routeRadius"><option value="5">Enintään 5 km</option><option value="10" selected>Enintään 10 km</option><option value="20">Enintään 20 km</option></select></label></div>
+<p id="ms302-count" aria-live="polite"></p><div id="ms302-results"></div><button id="routeMore" type="button" hidden>Näytä lisää</button>
+<p class="route-help">Lista näyttää vain kohteet, joilla on sijaintitieto. Etäisyys reittiviivasta ei ole ylimääräinen ajomatka. Tarkista auton kokoon sopiva reitti erikseen.</p>
 </section>
-</main><nav class="bottomnav simple-bottom"><a href="index.html"><span>🏠</span>Koti</a><a href="kartta.html"><span>🗺️</span>Kartta</a><a href="profiili.html"><span>👤</span>Minä</a></nav></div>
-<script>
-(() => {
-  const add = document.getElementById('addRouteVia');
-  const stops = [...document.querySelectorAll('#routeForm [data-extra-stop]')];
-  add.addEventListener('click', () => {
-    const next = stops.find(label => label.hidden);
-    if (!next) return;
-    next.hidden = false;
-    next.querySelector('input').focus();
-    add.hidden = stops.every(label => !label.hidden);
-  });
-})();
-</script>
+<div class="route-alt"><a href="lahella-minua.html">Lähellä minua</a><a href="leirintaalueet.html">Kaikki yöpymispaikat</a></div>
+</main><nav class="bottomnav simple-bottom"><a href="index.html">Koti</a><a href="maakunnat.html">Paikkakunnat</a><a href="pysahdy-matkalla.html">Pysähdy matkalla</a><a href="leirintaalueet.html">Yöpyminen</a></nav></div>
 <script defer src="caravan-data.js"></script>
 <script defer src="leirinta-data-v264.js"></script>
 <script defer src="leirinta-data-v265.js"></script>
@@ -70,5 +75,5 @@
 <script defer src="lasten-kohteet-v364.js?v=364"></script>
 <script defer src="suomi-kunnat-v253.js"></script>
 <script defer src="tehtaanmyymalat-data-v1.js?v=20261106"></script>
-<script defer src="pysahdy-reittikartta-v1.js?v=20261116-planner2"></script><script defer src="desktop-v339.js?v=348"></script>
+<script defer src="leirinta-taydennys-v2027.js?v=1"></script><script defer src="reitin-varrelta-v1.js?v=1"></script><script defer src="desktop-v339.js?v=348"></script>
 </body></html>
