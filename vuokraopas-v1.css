@@ -1,0 +1,3 @@
+/* Matkalla Suomessa – vuokralaisille tarkoitettu matkailuopas. */
+a[href*="paivakirja.html" i],a[href*="omat-matkat.html" i],a[href*="suosikit.html" i],a[href*="profiili.html" i],button[data-visited],a[data-visited],.ms375-visit,.lap-kuhmo-visited,.ms-town-visited,.k416-visit-button,.ms-trip-feedback,.ms375-status,.lap-kuhmo-status,#ms-own-rating,#v253-save,#v253-card-status,#kohde-favorite,#kohde-visited,#kohde-status,.ms302-favorite,.ms301-save-button,.ms302-save-detail,button[onclick*="addTrip(" i],button[onclick*="visited(" i],[data-rental-private]{display:none!important;visibility:hidden!important}
+[data-rental-stay] svg{flex-shrink:0}

@@ -6,6 +6,7 @@ function init(){
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu&&!menu.hidden){menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.focus()}});
  document.querySelectorAll('.ms375-coat img').forEach(img=>{const fallback=()=>{img.hidden=true;img.nextElementSibling.hidden=false};img.addEventListener('error',fallback);if(img.complete&&!img.naturalWidth)fallback()});
  document.querySelectorAll('.ms375-quick a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const el=document.getElementById(a.hash.slice(1));if(el?.tagName==='DETAILS')el.open=true;el?.closest('details')?.setAttribute('open','')}));
+ return; // Vuokraopas: käyntimerkintä ei kuulu julkiseen näkymään.
  const visit=document.querySelector('.ms375-visit');if(!visit)return;
  const {town,slug}=document.body.dataset;const id='kohde-'+slug;
  function read(){const a=JSON.parse(localStorage.getItem('ms_trips_v2')||'[]');if(!Array.isArray(a))throw Error('Invalid trips');return a}
@@ -48,9 +49,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 function apply(){document.querySelectorAll('nav.ms375-quick a,nav.iitti-quick a,nav.ms-town-quick a,nav.k413-grid a,nav.quick a').forEach(a=>{if(a.closest('.pp-travel-icons'))return;const name=(a.textContent||'').replace(/\\s+/g,' ').replace(/^[^\\p{L}]+/u,'').trim();const spec=shapes[name];if(!spec)return;let svg=a.querySelector('svg');let holder=svg?.parentElement;if(a.dataset.msQuickIcon==='v5')return;if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('aria-hidden','true');a.insertBefore(svg,a.firstChild);holder=svg;}svg.setAttribute('viewBox','0 0 48 48');svg.setAttribute('width','48');svg.setAttribute('height','48');svg.innerHTML=spec[1];svg.style.setProperty('background',spec[0],'important');svg.style.setProperty('border-radius','10px','important');svg.style.setProperty('stroke','none','important');svg.style.setProperty('fill','none','important');svg.querySelectorAll('*').forEach(el=>{for(const p of ['stroke','fill'])if(el.hasAttribute(p))el.style.setProperty(p,el.getAttribute(p),'important')});if(holder&&holder!==a&&holder!==svg&&holder.tagName==='SPAN'){holder.style.setProperty('background',spec[0],'important');}a.dataset.msQuickIcon='v5';});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply,{once:true});else apply()})();
 
-/* Henkilökohtainen kuntatähtiarvio, sama tallennus kuin Omat matkat. */
+/* Henkilökohtainen kuntatähtiarvio, ei käytössä vuokraoppaassa. */
 (()=>{
 function init(){
+ return; // Henkilökohtainen tähtiarvio palautetaan vasta omaan versioon.
  if(!document.body.classList.contains('ms375-town')&&!document.body.dataset.town)return;
  const slug=(document.body.dataset.slug||location.pathname.split('/').pop()||'').replace(/\.html$/,'').toLowerCase();
  const title=document.querySelector('main h1');if(!title||!slug)return;

@@ -17,16 +17,7 @@ function init(){
  const raw=pop?.textContent||facts?.textContent||'',m=raw.match(/(?:Asukasluku\s*:?\s*|^)([0-9\s\u00a0]{3,})/i);
  if(m){const txt=document.createElement('span');txt.textContent='Asukkaita '+m[1].trim().replace(/\s+/g,' ')+' · 31.12.2025';box.append(txt)}
  if(box.childNodes.length)intro.append(box);
- const visit=document.createElement('button');visit.type='button';visit.className='lap-kuhmo-visited';
- const status=document.createElement('p');status.className='lap-kuhmo-status';status.setAttribute('role','status');
- function read(){const a=JSON.parse(localStorage.getItem('ms_trips_v2')||'[]');if(!Array.isArray(a))throw Error('Invalid trips');return a}
- function paint(){let saved=false;try{saved=read().some(t=>t&&(t.id==='kohde-'+slug||t.locationId===slug)&&t.visited)||localStorage.getItem('ms_visited_'+slug)==='1'}catch{}
- visit.textContent=saved?'✓ Käyty · Näytä matkamuisto':'○ Olen käynyt täällä';visit.setAttribute('aria-pressed',String(saved))}
- visit.addEventListener('click',()=>{try{const trips=read();let trip=trips.find(t=>t&&(t.id==='kohde-'+slug||t.locationId===slug));
- if(!trip){trip={id:'kohde-'+slug,locationId:slug,name,begin:'',end:'',diary:'',stops:[],rating:0,visited:true,sourceUrl:location.pathname.split('/').pop()};trips.unshift(trip)}else trip.visited=true;
- localStorage.setItem('ms_trips_v2',JSON.stringify(trips));localStorage.setItem('ms_visited_'+slug,'1');location.href='paivakirja.html?matkamuisto='+encodeURIComponent(trip.id)
- }catch{status.textContent='Tallennus ei onnistunut. Tarkista selaimen tallennustila.'}});
- paint();window.addEventListener('pageshow',paint);window.addEventListener('storage',paint);intro.append(visit,status);
+
  const icons={nature:'<path d="m16 2-9 11h5L5 21h8v8h6v-8h8l-7-8h5Z"/>',sight:'<path d="M5 27h22M8 25V12h16v13M5 12l11-7 11 7M11 14v9M16 14v9M21 14v9"/>',camp:'<path d="M3 23V8h18v7h5l4 5v5h-4M10 25h10M3 23v2h2M6 12h6v6H6ZM16 12h5v6h-5Z"/><circle cx="7.5" cy="25" r="3"/><circle cx="23" cy="25" r="3"/>',food:'<path d="M7 13h18v7a9 9 0 0 1-18 0v-7ZM25 15h2a4 4 0 0 1 0 8h-3M5 29h22M10 3c-3 3 3 4 0 7M17 3c-3 3 3 4 0 7M24 3c-3 3 3 4 0 7"/>'};
  const nav=document.createElement('nav');nav.className='lap-kuhmo-grid';nav.setAttribute('aria-label','Kunnan matkailuosiot');
  const first=ids=>ids.find(id=>main.querySelector(id));
@@ -42,7 +33,7 @@ function init(){
  for(const el of [title,pop,lead,facts])el?.remove();
  main.querySelectorAll('.ms375-town-top').forEach(el=>{if(!el.textContent.trim())el.remove()});
  main.prepend(intro);
- if(!document.querySelector('.ms375-bottom,.lap-kuhmo-bottom')){const bottom=document.createElement('nav');bottom.className='lap-kuhmo-bottom';bottom.setAttribute('aria-label','Sivuston päävalikko');bottom.innerHTML='<a href="index.html">⌂<small>Koti</small></a><a href="maakunnat.html" aria-current="page">◎<small>Paikkakunnat</small></a><a href="pysahdy-matkalla.html">⚑<small>Pysähdy matkalla</small></a><a href="paivakirja.html">♡<small>Omat matkat</small></a>';body.append(bottom)}
+ if(!document.querySelector('.ms375-bottom,.lap-kuhmo-bottom')){const bottom=document.createElement('nav');bottom.className='lap-kuhmo-bottom';bottom.setAttribute('aria-label','Sivuston päävalikko');bottom.innerHTML='<a href="index.html">⌂<small>Koti</small></a><a href="maakunnat.html" aria-current="page">◎<small>Paikkakunnat</small></a><a href="pysahdy-matkalla.html">⚑<small>Pysähdy matkalla</small></a><a href="leirintaalueet.html">🚐<small>Yöpyminen</small></a>';body.append(bottom)}
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();

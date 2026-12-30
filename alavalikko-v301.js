@@ -1,4 +1,4 @@
-/* Matkaile Suomessa v303: ONE consistent footer on every page. */
+/* Matkalla Suomessa v303: ONE consistent footer on every page. */
 (() => {
   'use strict';
   const key = 'ms_favorites_v301'; // Keep previously saved favorites.
@@ -43,7 +43,7 @@
     [
       ['index.html','🏡','Koti',isHome],
       ['pysahdy-matkalla.html','🏞️','Pysähdy matkalla',isStops],
-      ['suosikit.html','⭐','Suosikit',isFav]
+      ['leirintaalueet.html','🚐','Yöpyminen',/^(?:leirintaalueet|yopyminen|matkaparkit)/.test(page)]
     ].forEach(([href, emoji, title, current]) => {
       const a=document.createElement('a');
       a.href=url(href);
@@ -108,7 +108,7 @@
     };
     render();window.addEventListener('storage',render);
   }
-  const init=()=>{makeNav();favoritesPage();addSaveButton();};
+  const init=()=>{makeNav();};
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true});
   else init();
 })();

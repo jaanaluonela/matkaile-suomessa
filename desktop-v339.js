@@ -1,4 +1,4 @@
-/* Matkaile Suomessa v339: erillinen tietokoneen ylävalikko, ei mobiilivalikon muutoksia. */
+/* Matkalla Suomessa v339: erillinen tietokoneen ylävalikko, ei mobiilivalikon muutoksia. */
 (()=>{
  'use strict';
  const items=[
@@ -6,7 +6,6 @@
   ['maakunnat.html','Paikkakunnat','⌖'],
   ['pysahdy-matkalla.html','Pysähdy matkalla','✦'],
   ['leirintaalueet.html','Yöpymispaikat','♧'],
-  ['paivakirja.html','Omat matkat','▤'],
   ['reittisuunnittelu.html','Suunnittele reitti','↗']
  ];
  function text(tag,cls,value){const el=document.createElement(tag);if(cls)el.className=cls;el.textContent=value;return el}
@@ -19,7 +18,7 @@
   const top=document.createElement('div');top.className='ms339-toprow';
   const brand=link('index.html','');brand.className='ms339-brand';
   brand.appendChild(text('span','ms339-brand-mark','🧭'));
-  const brandtext=document.createElement('span');brandtext.append(text('strong','','Matkaile Suomessa'),text('small','','Löydä seuraava pysähdys'));brand.append(brandtext);
+  const brandtext=document.createElement('span');brandtext.append(text('strong','','Matkalla Suomessa'),text('small','','Löydä seuraava pysähdys'));brand.append(brandtext);
   top.appendChild(brand);
   const form=document.createElement('form');form.className='ms339-search';form.method='get';form.action='index.html';form.role='search';
   const q=document.createElement('input');q.type='search';q.name='hae';q.placeholder='Hae kuntaa tai kohdetta';q.setAttribute('aria-label','Hae kuntaa tai kohdetta');q.autocomplete='off';
@@ -43,8 +42,8 @@
    section.appendChild(grid);
    const before=main.querySelector('.home-primary-links-v290');if(before)main.insertBefore(section,before);else main.appendChild(section);
   }
-  const footer=document.createElement('footer');footer.className='ms339-end-links';const footshell=document.createElement('div');footshell.className='ms339-shell';footshell.append(text('span','ms339-end-brand','Matkaile Suomessa'),text('span','','Elämyksiä läheltä ja kaukaa'));
-  const endnav=document.createElement('div');endnav.className='ms339-end-list';for(const [url,label] of [['maakunnat.html','Kaikki paikkakunnat'],['leirintaalueet.html','Yöpyminen'],['pysahdy-matkalla.html','Pysähdy matkalla'],['paivakirja.html','Omat matkat']])endnav.appendChild(link(url,label));footshell.appendChild(endnav);footer.appendChild(footshell);document.body.appendChild(footer);
+  const footer=document.createElement('footer');footer.className='ms339-end-links';const footshell=document.createElement('div');footshell.className='ms339-shell';footshell.append(text('span','ms339-end-brand','Matkalla Suomessa'),text('span','','Elämyksiä läheltä ja kaukaa'));
+  const endnav=document.createElement('div');endnav.className='ms339-end-list';for(const [url,label] of [['maakunnat.html','Kaikki paikkakunnat'],['leirintaalueet.html','Yöpyminen'],['pysahdy-matkalla.html','Pysähdy matkalla']])endnav.appendChild(link(url,label));footshell.appendChild(endnav);footer.appendChild(footshell);document.body.appendChild(footer);
   const asked=new URLSearchParams(location.search).get('hae');
   if(asked && file==='index.html'){
    const search=document.getElementById('place-search');if(search){search.value=asked;search.dispatchEvent(new Event('input',{bubbles:true}));search.focus({preventScroll:true});search.scrollIntoView({block:'center',behavior:'instant'});}

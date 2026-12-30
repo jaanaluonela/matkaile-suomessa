@@ -25,6 +25,7 @@
    home:'<path d="m3 10 9-7 9 7v11H3z"/><path d="M9 21v-8h6v8"/>',
    map:'<g transform="scale(.75)"><path d="M26 13c0 8-10 17-10 17S6 21 6 13a10 10 0 1 1 20 0Z"/><circle cx="16" cy="13" r="3.5"/></g>',
    signpost:'<g transform="scale(.75)"><path d="M11 11H6a4 4 0 1 1 5-5v20a4 4 0 1 1-5-5h20a4 4 0 1 1-5 5V6a4 4 0 1 1 5 5Z"/></g>',
+   caravan:'<path d="M3 18V5h14v5h4l2 4v4h-3M8 18h8M3 18h1M5 8h4v4H5zm7 0h3v4h-3Z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>',
    book:'<g transform="scale(.75)"><path d="M16 28 5.5 17.5C-3 8 8-1 16 7c8-8 19 1 10.5 10.5Z"/></g>',
    search:'<circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 6 6"/>'
  };
@@ -38,12 +39,12 @@
    if(main&&main.id!=='ms353-content')skip.href='#'+main.id;
    const header=elt('header','ms353-masthead');
    const inr=elt('div','ms353-bar');
-   const brand=elt('a','ms353-brand');brand.href=href('index.html');brand.setAttribute('aria-label','Matkaile Suomessa – etusivulle');
+   const brand=elt('a','ms353-brand');brand.href=href('index.html');brand.setAttribute('aria-label','Matkalla Suomessa – etusivulle');
    const logo=elt('span','ms353-mark');logo.innerHTML='<svg viewBox="0 0 60 45" aria-hidden="true" focusable="false"><path d="M3 32 16 9l10 18 9-13 15 18Z" fill="#579a74"/><path d="M23 32 38 4l18 28Z" fill="#16543e"/><path d="M3 39c17-8 33 8 54 0" fill="none" stroke="#1689b5" stroke-linecap="round" stroke-width="4"/></svg>';
-   const words=elt('span','ms353-words');words.append(elt('strong','','Matkaile Suomessa'),elt('em','','Vapaus kulkea · Ilo löytää'));brand.append(logo,words);
+   const words=elt('span','ms353-words');words.append(elt('strong','','Matkalla Suomessa'),elt('em','','Vapaus kulkea · Ilo löytää'));brand.append(logo,words);
    const toggle=elt('button','ms353-toggle');toggle.type='button';toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls','ms353-navigation');toggle.textContent='Valikko ☰';
-   const nav=elt('nav','ms353-links');nav.id='ms353-navigation';nav.setAttribute('aria-label','Matkaile Suomessa – sivustovalikko');
-   const links=[['index.html','Koti'],['maakunnat.html','Paikkakunnat'],['leirintaalueet.html','Yöpymispaikat'],['pysahdy-matkalla.html','Pysähdy matkalla'],['saariston-rengastie.html','Saariston rengastie'],['reittisuunnittelu.html','Suunnittele reitti'],['paivakirja.html','Omat matkat']];
+   const nav=elt('nav','ms353-links');nav.id='ms353-navigation';nav.setAttribute('aria-label','Matkalla Suomessa – sivustovalikko');
+   const links=[['index.html','Koti'],['maakunnat.html','Paikkakunnat'],['leirintaalueet.html','Yöpymispaikat'],['pysahdy-matkalla.html','Pysähdy matkalla'],['saariston-rengastie.html','Saariston rengastie'],['reittisuunnittelu.html','Suunnittele reitti']];
    for(const [target,label] of links){const a=elt('a','',label);a.href=href(target);if(file===target || (file==='matkaparkit.html'&&target==='leirintaalueet.html'))a.setAttribute('aria-current','page');nav.append(a);}
    toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('ms353-open',open)});
    nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('ms353-open');toggle.setAttribute('aria-expanded','false');}});
@@ -61,7 +62,7 @@
      ['index.html','home','Koti',home],
      ['maakunnat.html','map','Paikkakunnat',(['maakunnat.html','kunnat.html'].includes(file)||townPage)],
      ['pysahdy-matkalla.html','signpost','Pysähdy matkalla',stopFiles.has(file)],
-     ['paivakirja.html','book','Omat matkat',file==='paivakirja.html']
+     ['leirintaalueet.html','caravan','Yöpyminen',/^(?:leirintaalueet|matkaparkit|yopyminen)/.test(file)]
    ];
    for(const [target,icon,label,active] of links){
       const a=elt('a',active?'ms302-active':'');a.href=href(target);

@@ -23,7 +23,7 @@
    document.querySelectorAll('.site-nav,.bottom-nav,.ms301-nav,.ms302-nav').forEach(el=>el.remove());
    const bar=elt('nav','ms302-nav');bar.setAttribute('aria-label','Sivuston päävalikko');
    const inner=elt('div','ms302-nav-inner');
-   const links=[['index.html','🏡','Koti',home],['pysahdy-matkalla.html','🏞️','Pysähdy matkalla',file==='pysahdy-matkalla.html'],['suosikit.html','⭐','Suosikit',fav]];
+   const links=[['index.html','🏡','Koti',home],['pysahdy-matkalla.html','🏞️','Pysähdy matkalla',file==='pysahdy-matkalla.html'],['leirintaalueet.html','🚐','Yöpyminen',/^(?:leirintaalueet|yopyminen|matkaparkit)/.test(file)]];
    for(const [target,icon,label,active] of links){
       const a=elt('a',active?'ms302-active':'');a.href=href(target);
       if(active)a.setAttribute('aria-current','page');
@@ -102,6 +102,6 @@
      if(save(all))refresh();else alert('Tallennus ei onnistunut tällä selaimella.');
    });h.after(b);refresh();
  }
- function init(){trimRedundancy();breadcrumb();nav();favoritesPage();saveDetail();}
+ function init(){trimRedundancy();breadcrumb();nav();}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();

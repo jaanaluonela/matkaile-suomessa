@@ -1,6 +1,8 @@
-/* Matkailu Suomessa v245: yksi matkalista kaikille paikkakunnille ja päiväkirjalle. */
+/* Matkalla Suomessa v245: yksi matkalista kaikille paikkakunnille ja päiväkirjalle. */
 (function () {
   'use strict';
+  // Vuokraopas: aiempi matkapäiväkirja säilyy selaimessa, mutta sitä ei lueta tässä versiossa.
+  window.visited=()=>{};window.addTrip=()=>{};return;
   const STORE = 'ms_trips_v2';
   const LEGACY = 'ms_trips';
   const visitedKey = id => 'ms_visited_' + id;

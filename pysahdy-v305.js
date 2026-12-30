@@ -116,7 +116,7 @@
    action(actions,'Tutustu',p.url);
    if(p.website)action(actions,'Omat sivut',p.website);
    action(actions,'📍 Kartalle',p.mapUrl||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.city));
-   actions.append(makeFavorite(p));card.append(actions);return card;
+   card.append(actions);return card;
  }
  function saveUrl(){const url=new URL(location.href);
    for(const [k,v] of [['tyyppi',category==='all'?'':category],['maakunta',town.value],['kunta',municipality?.value||''],['haku',input.value.trim()]]){
