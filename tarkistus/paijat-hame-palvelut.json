@@ -4,7 +4,7 @@
   "municipalities": {
     "asikkala": {
       "name": "Asikkala",
-      "pending": "S-marketin sähköautolataus vahvistettu; WC:n ja vesipisteen saatavuutta ei ole vahvistettu, joten niitä ei luvata. Muiden ostosliikkeiden kattavuus tarkistetaan myöhemmässä ryhmässä.",
+      "pending": "S-marketin WC, vesipiste, lataus ja muut matkailijan asiointipalvelut tarkennetaan. Kalkkisten palvelupiste on lisätty.",
       "services": [
         {
           "name": "S-market Vääksy",
@@ -55,20 +55,22 @@
           "address": "Kartanotie 2, 17200 Vääksy",
           "url": "https://www.tokmanni.fi/store/tokmanni-vaaksy",
           "description": "Kodin ja matkailun tarvikkeita",
-          "phone": "",
+          "phone": "0300 472 273",
           "category": "muu",
           "checked": "2026-12-31",
-          "status": "verkkolähteestä tarkistettu"
+          "status": "verkkolähteestä tarkistettu",
+          "phoneLabel": "Asiakaspalvelu: 0300 472 273 (maksullinen)"
         },
         {
           "name": "Alko Asikkala Vääksy",
           "address": "Maakaupantie 1, 17200 Vääksy",
           "url": "https://www.alko.fi/fi/myymalat-palvelut/2428",
           "description": "Alko",
-          "phone": "",
+          "phone": "020 692 771",
           "category": "muu",
           "checked": "2026-12-31",
-          "status": "verkkolähteestä tarkistettu"
+          "status": "verkkolähteestä tarkistettu",
+          "phoneLabel": "Asiakaspalvelu: 020 692 771"
         },
         {
           "name": "Sysmän apteekin palvelupiste – Kalkkinen",
@@ -80,13 +82,11 @@
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty"
+      ]
     },
     "hartola": {
       "name": "Hartola",
-      "pending": "Vehkalahden kaupalla kunnan lähde ja 11/2026 päivitetty hakemisto. Vuorenkylänvalinnan ajankohtainen toiminta ja aukiolo varmistettava soittamalla; julkisessa kortissa on tämä huomautus.",
+      "pending": "Vehkalahden Kaupan ja Vuorenkylänvalinnan ajankohtainen toiminta ja aukiolo vahvistettava suoraan.",
       "services": [
         {
           "name": "S-market Hartola",
@@ -149,13 +149,11 @@
           ],
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty; avoin kohde"
+      ]
     },
     "heinola": {
       "name": "Heinola",
-      "pending": "Heinolan 3. apteekki, Rapakiven kyläkauppa ja Vierumäen apteekin palvelupiste lisätty. Prisma Heinola näkyy ketjun listassa suljettuna; avautuminen tarkistetaan myöhemmin.",
+      "pending": "Mahdolliset uudet ja muut pienkaupat; Prisma Heinola ei vielä ole avoinna.",
       "services": [
         {
           "name": "K-Citymarket Heinola",
@@ -343,13 +341,11 @@
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty"
+      ]
     },
     "hollola": {
       "name": "Hollola",
-      "pending": "Koskikartanon omat lähteet ja kunnan kuvaus tarkistettu; pääapteekki ja Hämeenkosken sivuapteekki mukana.",
+      "pending": "Mahdolliset pienet kylä- ja lähikaupat sekä toimipaikkojen tilanne.",
       "services": [
         {
           "name": "Prisma Hollola",
@@ -456,13 +452,11 @@
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty"
+      ]
     },
     "iitti": {
       "name": "Iitti",
-      "pending": "M-Vuolenkosken nykyinen puhelin vahvistettu M-ketjun hakemistosta; vanha kyläsivu mainitsee apteekin toimipisteen mutta sitä ei ole Fimean 4.3.2026 luettelossa eikä tuoreessa apteekin omassa kuvauksessa, ei lisätty aktiivisena. Iitin Maatilatori lisätty.",
+      "pending": "Vuolenkosken uusi toimija ja kesän 2027 aukiolo vahvistettava.",
       "services": [
         {
           "name": "S-market Kausala",
@@ -529,13 +523,11 @@
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty; avoin kohde"
+      ]
     },
     "karkola": {
       "name": "Kärkölä",
-      "pending": "S-market Järvelä ja Kärkölän apteekki tarkistettu palveluntarjoajilta; muita kyläkauppoja ei löytynyt julkisista lähteistä.",
+      "pending": "Mahdolliset muut pien- ja kyläkaupat.",
       "services": [
         {
           "name": "S-market Järvelä",
@@ -552,18 +544,16 @@
           "address": "Hähkäniementie 3, 16600 Järvelä",
           "url": "https://www.karkolanapteekki.fi/",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 765 1235",
           "category": "apteekki",
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty"
+      ]
     },
     "orimattila": {
       "name": "Orimattila",
-      "pending": "Prisma, K-Supermarket, K-Market Kärrytie, Lidl ja Sale Artjärvi vahvistettu; molemmat apteekit tarkistettu.",
+      "pending": "Pienkauppojen ja kyläkauppojen kattavuus; vanha S-market on korvattu Prismalla.",
       "services": [
         {
           "name": "Prisma Orimattila",
@@ -637,13 +627,11 @@
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty"
+      ]
     },
     "padasjoki": {
       "name": "Padasjoki",
-      "pending": "Auttoisten kyläkauppa lisätty omalta sivulta. K-Market Ruokapata poistettu aiemmin sulkemisen takia.",
+      "pending": "Varmista kylien mahdolliset kausikaupat; suljettu K-Market Ruokapata poistettu.",
       "services": [
         {
           "name": "S-market Padasjoki",
@@ -685,13 +673,11 @@
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty"
+      ]
     },
     "sysma": {
       "name": "Sysmä",
-      "pending": "S-market, K-Supermarket, apteekki tarkistettu. Onkiniemen Rantarysästä ei löytynyt tuoretta vahvistusta ruokakauppana; ei lisätty toimivana.",
+      "pending": "Onkiniemen Rantarysän nykyistä toimintaa ei varmistettu; ei lisätty toimivana.",
       "services": [
         {
           "name": "S-market Sysmä",
@@ -724,13 +710,11 @@
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty; avoin kohde"
+      ]
     },
     "lahti": {
       "name": "Lahti",
-      "pending": "K-Supermarket Hyppyri, ABC Kivimaa ja Ydin Apteekki lisätty. Apteekit verrattu Apteekkariliiton 1. ja 2. hakusivuun sekä YA:n ja Nastolan erillisiin lähteisiin. Ydin Apteekin osoitteessa vanha ristiriitainen Suomi.fi-tieto; käytetty tuoreempaa apteekkihakua. S-market Villähteen kadunumero tarkennettu Postin ja asuinalueen lähteillä. Furat, Siamtori ja Alanya lisätty. Pienet sesonki- ja erikoisliikkeet eivät ole aukottomasti todennettavissa.",
+      "pending": "Vertaa lista vielä virallisiin ketjujen ja apteekkien hakuihin sekä itsenäisiin lähikauppoihin.",
       "services": [
         {
           "name": "K-Citymarket Lahti Paavola",
@@ -1376,9 +1360,7 @@
           "checked": "2026-12-31",
           "status": "verkkolähteestä tarkistettu"
         }
-      ],
-      "checked": "2026-12-31",
-      "status": "verkkokierros tehty"
+      ]
     }
   }
 }

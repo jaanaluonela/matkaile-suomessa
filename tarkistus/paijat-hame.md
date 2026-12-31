@@ -35,3 +35,9 @@ Aloitettu 31.12.2026. **Kaupat ja apteekit: verkkokierros 2 tehty; tarkentamatto
 - Padasjoen K-Market Ruokapata suljettu: https://yle.fi/a/74-20105804
 - Orimattilan Prisma: https://hameenmaa.fi/artikkeli/orimattilasta-saa-nyt-kaikkea-prisma-orimattilan-avajaisia-juhlitaan-tanaan
 - Heinolan Prisma: https://hameenmaa.fi/palvelut/prisma/heinola ja https://www.s-kaupat.fi/myymala/prisma-heinola/726823796 (ketjun myymälähauissa suljettu).
+
+## Julkaisun tarkistus 31.12.2026
+
+- Julkisilla kuntasivuilla varmistettiin 123 palvelukorttia: Asikkala 7, Hartola 5, Heinola 17, Hollola 10, Iitti 6, Kärkölä 2, Orimattila 7, Padasjoki 4, Sysmä 3 ja Lahti 62. Jokaisessa oli sama palvelukorttien tyylitiedosto ja yksi asiointiosio. Työpöytänäkymä tarkistettiin esimerkkisivulla; erillinen puhelinnäkymän testi on vielä tekemättä.
+- Viimeiset täydennykset: Kärkölän apteekin paikallinen puhelin sekä Tokmannin ja Alkon keskitetyt asiakaspalvelunumerot (merkitty erikseen kortteihin, Tokmanni maksullinen).
+- Ravintola- ja kahvilaosio on erikseen Asikkalassa, Heinolassa ja Lahdessa; muissa seitsemässä kunnassa sisältö on osin yhdistelty muihin ryhmiin. Yhtenäistetään seuraavassa tarkistuksessa. Muissa palveluryhmissä ei ole tehty kattavaa lähdetarkistusta.
