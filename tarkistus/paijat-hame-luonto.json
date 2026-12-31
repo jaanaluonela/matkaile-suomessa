@@ -465,123 +465,286 @@
         "Suopellon satama"
       ],
       "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Aurinkovuoren kuntoportaat",
+      "address": "Asikkalantie, Vääksy (Hiihtomaa)",
+      "description": "Valaistut kuntoportaat ja alueen ulkokuntoilupaikat; portailla ei ole talvikunnossapitoa.",
+      "website": "https://asikkala.fi/matkailu-ja-tapahtumat/nahtavyydet-ja-kulttuurikohteet/perhekohteet/hiihtomaa/",
+      "aliases": [
+        "Aurinkovuoren kuntoportaat"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Pasolanharjun kuntoportaat",
+      "address": "Muuntamotie, Vääksy (pohjoiset portaat)",
+      "description": "Harjun ulkoilureitin pohjois- ja eteläpuolen kuntoportaat. Tarkista kulku ja keli.",
+      "website": "https://www.huts.fi/suomi/paijat-hame/asikkala/ulkokuntosalit/pasolanharjun-portaat-pohjoinen",
+      "aliases": [
+        "Pasolanharjun kuntoportaat"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Vääksynjoki ja jokivarsi",
+      "address": "Vääksyn kanavan ja Myllytontun luontopolun seutu",
+      "description": "Joki ja kanavan viereinen jokimaisema, kävelyä ja luonnon tarkkailua.",
+      "website": "https://www.huts.fi/suomi/paijat-hame/asikkala/geokohteet/vaaksynjoki-asikkala",
+      "aliases": [
+        "Vääksynjoki ja jokivarsi"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Norrlinin puisto",
+      "address": "Vääksynjoen ranta, Vanha Vääksy",
+      "description": "Vapaasti tutustuttava metsäpuutarha, paikallisen yhdistyksen ylläpitämä.",
+      "website": "https://vanhavaaksy.fi/vanha-vaaksy/norrlinin-puisto/",
+      "aliases": [
+        "Norrlinin puisto"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Kalmarinranta – Vääksyn Riviera",
+      "address": "Kalmarinpolku 3, Vääksy (pysäköinti)",
+      "description": "Vesijärven matala hiekkaranta sekä ulkoilu- ja liikuntapaikkoja.",
+      "website": "https://asikkala.fi/matkailu-ja-tapahtumat/nahtavyydet-ja-kulttuurikohteet/perhekohteet/kalmarinranta/",
+      "aliases": [
+        "Kalmarinranta – Vääksyn Riviera"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Iso-Äiniön luontokeskus",
+      "address": "Iso-Äiniö, Asikkala",
+      "description": "Noin 0,8 km luontopolku sekä lintutorni ja tulipaikka. Tarkista saapumisohje ja reitin kunto.",
+      "website": "https://asikkala.fi/matkailu-ja-tapahtumat/aktiviteetit-ja-retket/",
+      "aliases": [
+        "Iso-Äiniön luontokeskus"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Kalkkisten satama ja jokimaisema",
+      "address": "Siltatie 69, 17240 Kalkkinen",
+      "description": "Pieni kyläsatama ja Kymenvirran maisema sillan vierellä.",
+      "website": "https://visitpaijanne.fi/palvelut/satamat-ja-veneily/kalkkisten-satama/",
+      "aliases": [
+        "Kalkkisten satama ja jokimaisema"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Kalkkisten silta",
+      "address": "Kalkkisten kylä, Asikkala (sataman vieressä)",
+      "description": "Maantiesilta Kymenvirran yli, järvireitin ja kylän maisemakohde. Pysäköi luvalliselle alueelle.",
+      "website": "https://www.huts.fi/suomi/paijat-hame/asikkala/sillat/kalkkisten-silta-asikkala",
+      "aliases": [
+        "Kalkkisten silta"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Harjupuisto ja näköalamaisemat",
+      "address": "Heinolanharju, Heinola",
+      "description": "Kansalliseen kaupunkipuistoon kuuluva harju, ulkoilureittejä ja jokimaisemia.",
+      "website": "https://kansallisetkaupunkipuistot.fi/hurmaava-harjupuisto/",
+      "aliases": [
+        "Harjupuisto ja näköalamaisemat"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Heinolan Rantapuisto",
+      "address": "Rantapuisto, Heinolan keskusta",
+      "description": "Historiallinen puisto Kymijoen varressa, vanhoja puita ja kävelyväyliä.",
+      "website": "https://www.visitheinola.fi/kohde/rantapuisto/",
+      "aliases": [
+        "Heinolan Rantapuisto"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Maaherranpuisto",
+      "address": "Maaherrankadun ja Kymenkartanonkadun välissä, Heinola",
+      "description": "1700-luvulta peräisin oleva historiallinen kaupunkipuisto.",
+      "website": "https://www.visitheinola.fi/kohde/maaherranpuisto/",
+      "aliases": [
+        "Maaherranpuisto"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Koskensaaren ulkoilualue",
+      "address": "Koskensaari, Heinola",
+      "description": "Noin 3,1 km kierros ja erillinen luontopolku. Alku pysäköinnistä laavulle esteetön; ei talvikunnossapitoa.",
+      "website": "https://www.heinola.fi/hyvinvointi-ja-vapaa-aika/luontoaktiviteetit/ulkoilureitit-ja-luontopolut/koskensaaren-polku-ja-luontopolku/",
+      "aliases": [
+        "Koskensaaren ulkoilualue"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Kylpylän uimaranta ja rantakylpylä",
+      "address": "Maaherrankatu 1a, Heinola",
+      "description": "Yleinen uimaranta keskustassa. Talviuinti erillisillä käyttöehdoilla; tarkista kaupungin tiedot.",
+      "website": "https://www.heinola.fi/hyvinvointi-ja-vapaa-aika/liikunta-ja-ulkoilu/ulkoliikunta/uimarannat-ja-talviuinti/",
+      "aliases": [
+        "Kylpylän uimaranta ja rantakylpylä"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Juustopolku",
+      "address": "Tamppilahdenkatu 35, Heinola",
+      "description": "17 km reitti Heinolasta Vuolenkoskelle. Laavuja ja vaihteleva maasto; tarkista reittikartta.",
+      "website": "https://visitpaijanne.fi/aktiviteetit/retkeilyreitit/juustopolku-17-km/",
+      "aliases": [
+        "Juustopolku"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Vierumäki ja Suomen Urheiluopisto – Lemmenharjun luontopolku",
+      "address": "Vierumäki, Suomen Urheiluopiston alue",
+      "description": "Harju- ja järvimaisemissa kulkevia rengasreittejä: lyhyempi 2,4 km, molemmat yhteensä 4 km.",
+      "website": "https://visitlahti.fi/matkailukohteet/lemmenharjun-luontopolku-in-vierumaki/",
+      "aliases": [
+        "Vierumäki ja Suomen Urheiluopisto – Lemmenharjun luontopolku"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Pirunpesä",
+      "address": "Tiirismaan kierros, Hollola",
+      "description": "Jylhä kalliorotko 4,9 km Tiirismaan kierroksen varrella. Liiku merkityillä reiteillä.",
+      "website": "https://hollola.fi/vapaa-aika/luontoreitit-ja-kohteet/reitit-ja-kohteet/pirunpesa/",
+      "aliases": [
+        "Pirunpesä"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Kirkonkylän ja Vesijärven maisemat",
+      "address": "Rantatie 917, Hollola",
+      "description": "Historiallinen kylämiljöö, järven läheisyys ja rauhallinen päiväretkiympäristö.",
+      "website": "https://visitlahti.fi/matkailukohteet/historiallinen-hollolan-kirkonkyla/",
+      "aliases": [
+        "Kirkonkylän ja Vesijärven maisemat"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Lanu-puisto",
+      "address": "Kariniemenmäki, Lahti",
+      "description": "Metsäinen veistospuisto, jossa 12 Olavi Lanun teosta.",
+      "website": "https://www.lahti.fi/asuminen-ja-ymparisto/kaupunkiympariston-suunnittelu/julkinen-taide/lanupuisto/",
+      "aliases": [
+        "Lanu-puisto"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Pikku-Vesijärven puisto",
+      "address": "Jalkarannantie / Kariniemenkatu, Lahti",
+      "description": "Maisemapuisto kävelyväylineen. Vesiurkujen vuoden 2027 näytösajat tarkistettava.",
+      "website": "https://www.lahti.fi/vapaa-aika/luonto-ja-aktiviteetit/puistot-ja-viheralueet/pikku-vesijarvenpuisto/",
+      "aliases": [
+        "Pikku-Vesijärven puisto"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Salpausselän ulkoilureitit",
+      "address": "Lahden ja Hollolan Salpausselän alue",
+      "description": "Ulkoilu- ja maastoliikuntareitit; kaupungin kartalla eri lähtöpaikat ja levähdysalueet.",
+      "website": "https://www.lahti.fi/uutiset/salpausselan-kesaista-ulkoilukarttaa-paivitettiin/",
+      "aliases": [
+        "Salpausselän ulkoilureitit"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Mukkulan kartanopuisto",
+      "address": "Mukkulan kartano, Lahti",
+      "description": "Historiallinen Vesijärven rantapuisto, luonto- ja kulttuuriympäristö.",
+      "website": "https://www.lahti.fi/vapaa-aika/luonto-ja-aktiviteetit/puistot-ja-viheralueet/mukkulan-kartanonpuisto-ja-lahtienergia-tapahtumapuisto/",
+      "aliases": [
+        "Mukkulan kartanopuisto"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Enonsaari ja kesäretket",
+      "address": "Vesijärven Enonsaari (vesiyhteys)",
+      "description": "Suojeltua lehtometsää, merkitty polku ja tulipaikka. Ei maayhteyttä; vuoden 2027 laiva-aikataulu varmistettava.",
+      "website": "https://www.lahti.fi/luontokohteet/enonsaari/",
+      "aliases": [
+        "Enonsaari ja kesäretket"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Vesijärven ja Päijänteen risteilyt",
+      "address": "Lahden matkustajasatama, Lahti",
+      "description": "Hilden on julkaissut alustavat kesäkauden 2027 aikataulut muun muassa Vääksyn kanavan risteilyille. Tarkista reitit ja varaus.",
+      "website": "https://www.paijanne-risteilythilden.fi/risteilyt/kesa-2027",
+      "aliases": [
+        "Vesijärven ja Päijänteen risteilyt"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Orimattila",
+      "name": "Tönnö–Kaitilan ulkoilureitti",
+      "address": "Päärniläntie 43, Tönnönkoskentie 16 tai Kaitilantie 48, Orimattila",
+      "description": "Noin 2,2 km helppokulkuinen reitti Porvoonjoen varressa. Pyörätuolilla suositellaan avustajaa; tarkista talvikäyttö.",
+      "website": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/liikuntapalvelut/liikuntapaikat/ulkoliikuntapaikat/luontopolut/",
+      "aliases": [
+        "Tönnö–Kaitilan ulkoilureitti"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Iitti",
+      "name": "Juustopolku – Vuolenkosken lähtöpiste",
+      "address": "Vuolenkoskentie 1298 tai Herrojentie 12, Iitti",
+      "description": "17 km vaellusreitti Heinolaan; tarkista reittikartasta etapit ja taukopaikat.",
+      "website": "https://visitpaijanne.fi/aktiviteetit/retkeilyreitit/juustopolku-17-km/",
+      "aliases": [
+        "Juustopolku – Vuolenkosken lähtöpiste"
+      ],
+      "checked": "2026-12-31"
     }
   ],
-  "legacyPending": {
-    "Asikkala": [
-      {
-        "name": "Aurinkovuoren kuntoportaat",
-        "href": "asikkala-v241-aurinkovuoren-portaat.html"
-      },
-      {
-        "name": "Pasolanharjun kuntoportaat",
-        "href": "asikkala-v241-pasolanharjun-portaat.html"
-      },
-      {
-        "name": "Vääksynjoki ja jokivarsi",
-        "href": "asikkala-v241-vaaksynjoki.html"
-      },
-      {
-        "name": "Norrlinin puisto",
-        "href": "asikkala-v241-norrlinin-puisto.html"
-      },
-      {
-        "name": "Kalmarinranta – Vääksyn Riviera",
-        "href": "asikkala-v241-kalmarinranta.html"
-      },
-      {
-        "name": "Iso-Äiniön luontokeskus",
-        "href": "asikkala-v241-iso-ainion-luontokeskus.html"
-      },
-      {
-        "name": "Asikkalan viralliset retkikohteet ↗",
-        "href": "https://asikkala.fi/matkailu-ja-tapahtumat/aktiviteetit-ja-retket/"
-      },
-      {
-        "name": "Kalkkisten satama ja jokimaisema",
-        "href": "asikkala-v241-kalkkisten-satama.html"
-      },
-      {
-        "name": "Kalkkisten silta",
-        "href": "asikkala-v241-kalkkisten-silta.html"
-      }
-    ],
-    "Hartola": [],
-    "Heinola": [
-      {
-        "name": "Harjupuisto ja näköalamaisemat",
-        "href": "heinola-harjupuisto.html"
-      },
-      {
-        "name": "Heinolan Rantapuisto",
-        "href": "heinola-rantapuisto.html"
-      },
-      {
-        "name": "Maaherranpuisto",
-        "href": "heinola-maaherranpuisto.html"
-      },
-      {
-        "name": "Koskensaaren ulkoilualue",
-        "href": "heinola-koskensaari.html"
-      },
-      {
-        "name": "Kylpylän uimaranta ja rantakylpylä",
-        "href": "heinola-kylpylanranta.html"
-      },
-      {
-        "name": "Juustopolku",
-        "href": "heinola-juustopolku.html"
-      },
-      {
-        "name": "Vierumäki ja Suomen Urheiluopisto",
-        "href": "heinola-vierumaki.html"
-      }
-    ],
-    "Hollola": [
-      {
-        "name": "Pirunpesä",
-        "href": "hollola-pirunpesa.html"
-      },
-      {
-        "name": "Kirkonkylän ja Vesijärven maisemat",
-        "href": "hollola-kirkonkyla.html"
-      }
-    ],
-    "Iitti": [],
-    "Kärkölä": [],
-    "Lahti": [
-      {
-        "name": "Lanu-puisto",
-        "href": "lahti-lanu-puisto.html"
-      },
-      {
-        "name": "Pikku-Vesijärven puisto",
-        "href": "lahti-pikku-vesijarvi.html"
-      },
-      {
-        "name": "Salpausselän ulkoilureitit",
-        "href": "lahti-salpausselka.html"
-      },
-      {
-        "name": "Mukkulan kartanopuisto",
-        "href": "lahti-mukkulanpuisto.html"
-      },
-      {
-        "name": "Enonsaari ja kesäretket",
-        "href": "lahti-enonsaari.html"
-      },
-      {
-        "name": "Vesijärven ja Päijänteen risteilyt",
-        "href": "lahti-risteilyt.html"
-      }
-    ],
-    "Orimattila": [
-      {
-        "name": "Tönnö–Kaitilan ulkoilureitti",
-        "href": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/liikuntapalvelut/liikuntapaikat/ulkoliikuntapaikat/luontopolut/"
-      }
-    ],
-    "Padasjoki": [],
-    "Sysmä": []
-  }
+  "legacyPending": {},
+  "notes": [
+    "Kaikki ensimmäisellä kierroksella sivuilla säilytetyt 24 aiempaa kohdetta lähdetarkistettu; yksi alkuperäinen yleislinkki säilytetty Asikkalan sivulla.",
+    "Osa osoitteista on alueita; käytä kohteen saapumisohjetta. Kesäkauden 2027 palveluajat voivat vielä tarkentua."
+  ]
 }

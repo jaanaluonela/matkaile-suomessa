@@ -102,3 +102,18 @@ Kaksi vanhaa yhteisen yöpymishaun merkintää jätetty pois hakutuloksista, kos
 | Yhteensä | 45 | 25 |
 
 Kaikilla kuntasivuilla on yhtenäinen luonto-osio. Päijänteen kansallispuisto löytyvissä maakunnan luontosivun alussa, kunkin kolmen kunnan kulkuyhteydet eritelty. Pulkkilanharjun reittipituus täsmennetty, Päijätsalon näkötornin sulku ja Mallusjoen heikentynyt polkukunto kerrottu. Karttalinkki on karttahaku (ei automaattinen ajo-ohjaus todennettua pysäköintiosoitetta vailla olevaan paikkaan). Aiemmat muut kohteet säilytetty ja merkitty lisätarkistusta vaativiksi. Valtakunnallisen Pysähdy matkalla -hakemiston luontotiedot ja lopullinen kattavuus tarkistamatta. [Tiedot ja lähteet](paijat-hame-luonto.json).
+
+### Luontokohteiden täydentävä tarkistus
+
+Tarkistettu nyt myös kaikki 24 ensimmäisen kierroksen aiempaa yksittäistä luontokohdetta. Asikkalan yleinen aktiviteettilinkki säilytetty erikseen. Juustopolku lisätty myös Iitin lähtöpaikasta. Yhteensä 70 kuntakohtaista luontokorttia:
+- Asikkala: 14
+- Hartola: 3
+- Heinola: 10
+- Hollola: 5
+- Iitti: 4
+- Kärkölä: 3
+- Lahti: 11
+- Orimattila: 6
+- Padasjoki: 8
+- Sysmä: 6
+Kunkin kohteen lähde, sijainti tai käyntialue ja olosuhteiden rajaukset aineistossa. Luonnon ja reittien kattavuus on edelleen arvio, ei kaikkien maakunnan polkujen rekisteri. Valtakunnallinen yleishakemisto tarkistettava erikseen.
