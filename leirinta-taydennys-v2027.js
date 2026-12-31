@@ -2892,45 +2892,47 @@ const rows=[
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=Lemmenjoki%20Camping%20%E2%80%93%20Lemmenjoen%20Lumo%2C%20Lemmenjoentie%201020%2C%2099885%20Lemmenjoki%2C%20Inari%2C%20Suomi"
   },
   {
-    "id": "taydennys27-camping-kiviniemi",
-    "name": "Camping Kiviniemi",
-    "city": "Kangasniemi",
-    "region": "Etelä-Savo",
-    "address": "Kiviniementie 5, 51200 Kangasniemi",
-    "website": "https://campingkiviniemi.fi/Camping/",
-    "source": "https://campingkiviniemi.fi/Camping/",
-    "operatorWebsite": "https://campingkiviniemi.fi/Camping/",
-    "type": "camping",
-    "description": "Leirintäalue tai caravanalue. Tarkista aukiolo, saatavuus ja palvelut ennen saapumista.",
-    "verifiedServices": [
-      "electric",
-      "shower",
-      "wc",
-      "kitchen",
-      "water",
-      "cafe",
-      "beach",
-      "cottages"
-    ],
-    "services": {
-      "caravan": true,
-      "electric": true,
-      "shower": true,
-      "wc": true,
-      "kitchen": true,
-      "water": true,
-      "food": true,
-      "beach": true,
-      "cabins": true
-    },
-    "openingStatus": "unknown",
-    "verifiedOpeningStatus": "unknown",
-    "season": "Tarkista aukiolo kohteelta.",
-    "checked": "2026-12-30",
-    "url": "leirintakohde-v274.html?kohde=taydennys27-camping-kiviniemi",
-    "map": "https://www.google.com/maps/search/?api=1&query=Camping%20Kiviniemi%2C%20Kiviniementie%205%2C%2051200%20Kangasniemi%2C%20Kangasniemi%2C%20Suomi",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Camping%20Kiviniemi%2C%20Kiviniementie%205%2C%2051200%20Kangasniemi%2C%20Kangasniemi%2C%20Suomi"
-  }
+  "id": "taydennys27-camping-kiviniemi",
+  "name": "Camping Kiviniemi",
+  "city": "Kangasniemi",
+  "region": "Etelä-Savo",
+  "address": "Kiviniementie 5, 51200 Kangasniemi",
+  "website": "https://campingkiviniemi.fi/Camping/",
+  "source": "https://campingkiviniemi.fi/Camping/",
+  "operatorWebsite": "https://campingkiviniemi.fi/Camping/",
+  "type": "camping",
+  "description": "Leirintäalue tai caravanalue. Tarkista aukiolo, saatavuus ja palvelut ennen saapumista.",
+  "verifiedServices": [
+    "electric",
+    "shower",
+    "wc",
+    "kitchen",
+    "water",
+    "cafe",
+    "beach",
+    "cottages"
+  ],
+  "services": {
+    "caravan": true,
+    "electric": true,
+    "shower": true,
+    "wc": true,
+    "kitchen": true,
+    "water": true,
+    "food": true,
+    "beach": true,
+    "cabins": true
+  },
+  "openingStatus": "seasonal",
+  "verifiedOpeningStatus": "seasonal",
+  "season": "Avataan viimeistään 1.5.2027",
+  "checked": "2026-12-30",
+  "url": "leirintakohde-v274.html?kohde=taydennys27-camping-kiviniemi",
+  "map": "https://www.google.com/maps/search/?api=1&query=Camping%20Kiviniemi%2C%20Kiviniementie%205%2C%2051200%20Kangasniemi%2C%20Kangasniemi%2C%20Suomi",
+  "navigate": "https://www.google.com/maps/dir/?api=1&destination=Camping%20Kiviniemi%2C%20Kiviniementie%205%2C%2051200%20Kangasniemi%2C%20Kangasniemi%2C%20Suomi",
+  "openingSource": "https://campingkiviniemi.fi/",
+  "openingChecked": "2026-12-31"
+}
 ];
 const townPaths={"Eckerö":"eckero.html","Enontekiö":"enontekio.html","Haapavesi":"haapavesi.html","Hamina":"hamina.html","Hankasalmi":"hankasalmi.html","Hartola":"hartola.html","Ii":"ii.html","Inari":"inari.html","Juuka":"juuka.html","Jämsä":"jamsa.html","Kangasniemi":"kangasniemi.html","Kauhajoki":"kauhajoki.html","Kauhava":"kauhava.html","Kaustinen":"kaustinen.html","Keitele":"keitele.html","Kemi":"kemi.html","Keminmaa":"keminmaa.html","Kemiönsaari":"kemionsaari.html","Kitee":"kitee.html","Kittilä":"kittila.html","Konnevesi":"konnevesi.html","Kouvola":"kouvola.html","Kristiinankaupunki":"kristiinankaupunki.html","Kuopio":"kuopio.html","Kuusamo":"kuusamo.html","Kökar":"kokar.html","Lappajärvi":"lappajarvi.html","Lieksa":"lieksa.html","Lohja":"lohja.html","Mikkeli":"mikkeli.html","Muonio":"muonio.html","Mustasaari":"mustasaari.html","Mynämäki":"mynamaki.html","Naantali":"naantali.html","Outokumpu":"outokumpu.html","Parainen":"parainen.html","Parikkala":"parikkala.html","Parkano":"parkano.html","Pelkosenniemi":"pelkosenniemi.html","Pello":"pello.html","Pieksämäki":"pieksamaki.html","Pietarsaari":"pietarsaari.html","Posio":"posio.html","Pudasjärvi":"pudasjarvi.html","Puumala":"puumala.html","Pyhäjärvi":"pyhajarvi.html","Raahe":"raahe.html","Rantasalmi":"rantasalmi.html","Ranua":"ranua.html","Riihimäki":"riihimaki.html","Rovaniemi":"rovaniemi.html","Saarijärvi":"saarijarvi.html","Salo":"salo.html","Savitaipale":"savitaipale.html","Savonlinna":"savonlinna.html","Sievi":"sievi.html","Siikainen":"siikainen.html","Simo":"simo.html","Sodankylä":"sodankyla.html","Somero":"somero.html","Sonkajärvi":"sonkajarvi.html","Sund":"sund.html","Suonenjoki":"suonenjoki.html","Säkylä":"sakyla.html","Utsjoki":"utsjoki.html","Uusikaarlepyy":"uusikaarlepyy.html","Vaala":"vaala.html","Valkeakoski":"valkeakoski.html","Vimpeli":"vimpeli.html","Vårdö":"vardo.html","Vöyri":"voyri.html","Ylitornio":"ylitornio.html"};
 const duplicateIds=[["v265-sf-caravan-hiilimutka","guide-2026-hiilimutka"],["v265-sfc-hopeapera","guide-2026-hopeapera"],["sfc-v292-hameenhelmi","guide-2026-hameenhelmi"],["sfc-v292-valasranta","opas26-valasranta"],["sfc-v292-vankkuri-vehmas","opas26-vankkurivehmas"],["sfc-v292-vantaan-talli","opas26-vantaantalli"],["guide-2026c-vilppulankoskencaravanalue","opas26-vilppulankoskencaravanalue"],["guide-2026c-vuokatinranta","opas26-vuokatinranta"],["guide-2026c-campingvuotso","opas26-campingvuotso"],["guide-2026c-campingwanhamannila","opas26-campingwanhamannila"],["guide-2026c-yllaksenykkoscaravan","opas26-yllaksenykkoscaravan"]];
