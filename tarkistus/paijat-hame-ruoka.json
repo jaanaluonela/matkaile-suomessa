@@ -1,0 +1,1686 @@
+{
+  "date": "2026-12-31",
+  "status": "Ravintoloiden ja kahviloiden ensimmäinen maakunnallinen verkkokierros; yksittäiset vahvistamattomat kohteet erillään. Käynti- ja kausitiedon tarkennukset sekä ketjujen ja kaupunkien pienkohteiden täydentäminen kesken.",
+  "municipalities": {
+    "asikkala": {
+      "name": "Asikkala",
+      "services": [
+        {
+          "name": "Ravintola Jalmar",
+          "address": "Anianpellontie 17, 17200 Vääksy",
+          "phone": "044 978 7812",
+          "url": "https://www.ravintolajalmar.fi/",
+          "description": "Ravintola, lounas ja kiviuunipizzat",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ranskalainen Kyläkauppa",
+          "address": "Vesijärventie 1, 17200 Vääksy",
+          "phone": "040 060 3346",
+          "url": "https://ranskalainenkylakauppa.fi/pages/yhteystiedot",
+          "description": "Kahvila ja puoti",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Majakkapaviljonki",
+          "address": "Ämmäläntie 20, 17200 Vääksy",
+          "phone": "",
+          "url": "https://majakkapaviljonki.fi/yhteystiedot/",
+          "description": "Kanavan rantaravintola ja lounas",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kanavan Helmi",
+          "address": "Kanavatie 21, 17200 Vääksy",
+          "phone": "044 029 0100",
+          "url": "https://kanavanhelmi.fi/",
+          "description": "Kesäjäätelöä ja kahvilatuotteita",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Wine & Café Jokiranta",
+          "address": "Melakuja 3, 17200 Vääksy",
+          "phone": "",
+          "url": "https://www.winecafejokiranta.fi/otayhteytta/",
+          "description": "Jokivarren kahvila ja ruokaa",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kanavan Kruunu",
+          "address": "Kanavatie 17, 17200 Vääksy",
+          "phone": "050 595 3771",
+          "url": "https://asikkala.fi/kohteet/kanavan-kunkku/",
+          "description": "Ravintola kanavan tuntumassa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Viipurilainen Kotileipomo",
+          "address": "Pasolanharjuntie 1, 17200 Vääksy",
+          "phone": "046 923 4551",
+          "url": "https://viipurilainen.fi/kahvila-vaaksy/",
+          "description": "Leipomokahvila ja myymälä",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kartanon kahvila Hugo & Lilly",
+          "address": "Kartanontie, 17150 Urajärvi",
+          "phone": "044 977 4487",
+          "url": "https://asikkala.fi/kohteet/kartanon-kahvila-hugo-lilly/",
+          "description": "Kartanon kesäkahvila",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Manibaari",
+          "address": "Nuoramoistentie 2, 17240 Kalkkinen",
+          "phone": "03 767 1247",
+          "url": "https://asikkala.fi/kohteet/manibaari/",
+          "description": "Kyläravintola ja kahvila",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Oinas",
+          "address": "Kustaankuja 3, 17200 Vääksy",
+          "phone": "",
+          "url": "https://www.oinasravintola.fi/",
+          "description": "Pizza ja kebab; kunnan vanhassa listassa samalla osoitteella Keskuskebab",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kanavan Kotileipomo",
+          "address": "Aleksintie 1, 17200 Vääksy",
+          "phone": "",
+          "url": "https://www.kanavankotileipomo.fi/",
+          "description": "Leipomokahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Grilli-Kahvio Elvi’s",
+          "address": "Asikkalantie 1, 17200 Vääksy",
+          "phone": "",
+          "url": "https://vanhavaaksy.fi/matkailijalle/yrityksia/",
+          "description": "Grilliruokaa ja kahvila",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Vääksyn Olkkari",
+          "address": "Vääksyntie 4, 17200 Vääksy",
+          "phone": "050 350 2588",
+          "url": "https://www.google.com/maps/search/?api=1&query=V%C3%A4%C3%A4ksyn+Olkkari",
+          "description": "Yhteisökahvila – aukiolo varmistettava",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Lehmonkärjen Rantaravintola",
+          "address": "Lehmonkärjentie 180, 17320 Asikkala",
+          "phone": "03 766 6330",
+          "url": "https://visitlahti.fi/matkailukohteet/lehmonkarjen-rantaravintola-asikkala/",
+          "description": "Ravintola, sesonkitarjonta ja tilaisuudet",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Viini-Pihamaan kahvila",
+          "address": "Siltatie 12, 17240 Kalkkinen",
+          "phone": "03 767 1140",
+          "url": "https://www.viini-pihamaa.fi/",
+          "description": "Tilakahvila, tilapuoti ja terassi",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Pikku-Hugo",
+          "address": "Meijeritie 1, 17200 Vääksy",
+          "phone": "",
+          "url": "https://vanhavaaksy.fi/matkailijalle/yrityksia/",
+          "description": "Panimon kesäravintola",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Toivon talo",
+          "address": "Kanavatie 14, 17200 Vääksy",
+          "phone": "040 820 1010",
+          "url": "https://toivontekijat.fi/",
+          "description": "Kulttuurikahvila ja ruokaa vanhassa puukoulussa",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Torikahvila Titta",
+          "address": "Kustaantori, 17200 Vääksy",
+          "phone": "",
+          "url": "https://asikkala.fi/kohteet/torikahvila-titta/",
+          "description": "Torin kesäkahvila",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kansallispuiston Helmi",
+          "address": "Pulkkilantie 960, Asikkala",
+          "phone": "",
+          "url": "https://asikkala.fi/kohteet/kansallispuiston-helmi/",
+          "description": "Jäätelö ja kahvila järvimaisemassa",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Niemimäen tila – museokahvila",
+          "address": "Kukkuramäentie 14, 17450 Iso-Äiniö",
+          "phone": "",
+          "url": "https://asikkala.fi/kohteet/niemimaen-juhla-ja-majoitustila-2/",
+          "description": "Kahvila mansikkasesongissa",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kesäkahvila Mummola",
+          "address": "Häggintie 28, 17150 Urajärvi",
+          "phone": "",
+          "url": "https://asikkala.fi/kohteet/kesakahvila-mummola/",
+          "description": "Häggin museon kesäkahvila",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "HilleRin",
+          "address": "Kurhilantie 275, 17430 Kurhila",
+          "phone": "045 214 0102",
+          "url": "https://www.hillerin.fi/",
+          "description": "Pieni kyläkahvila ja puoti, yhteydenotot viestillä",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Sisustuskahvila Kardemumma",
+          "address": "Melakuja 4, 17200 Vääksy",
+          "phone": "",
+          "url": "https://www.cylex.fi/yritys/sisustuskahvila-kardemumma-avoin-yhti%C3%B6-14030008.html",
+          "description": "Vanhan oppaan kohde – nykyistä toimintaa ei vielä vahvistettu",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Paronin Saluuna / Route 24",
+          "address": "Joenkulmantie 2, Vesivehmaa",
+          "phone": "",
+          "url": "https://www.google.com/maps/search/?api=1&query=Route+24+Joenkulmantie+2+Asikkala",
+          "description": "Nimi ja nykyinen toiminta varmistettava ennen käyntiä",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Tallukka – ravintola",
+          "address": "Tallukantie 1, 17200 Vääksy",
+          "phone": "",
+          "url": "https://yle.fi/a/74-20259055",
+          "description": "Omistajanvaihdos; ravintolan nykyinen julkinen palvelu varmistettava",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "hartola": {
+      "name": "Hartola",
+      "services": [
+        {
+          "name": "Jari-Pekka Hartola",
+          "address": "Yhdystie 2, 19600 Hartola",
+          "phone": "040 189 7522",
+          "url": "https://jari-pekka.fi/hartola/",
+          "description": "Liikenneaseman monipuolinen ruokailu ja kahvila",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kuninkaan Portti",
+          "address": "Keskustie 2, 19600 Hartola",
+          "phone": "050 355 2241",
+          "url": "https://www.kuninkaanportti.fi/yhteydenotto/",
+          "description": "Tainionvirran taukopaikka, lounas ja kahvila",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Hartola Golf – klubiravintola",
+          "address": "Kaikulantie 79, 19600 Hartola",
+          "phone": "",
+          "url": "https://hartolagolf.com/fi-fi/palvelut/klubitalo-ja-ravintola/165/",
+          "description": "Golfkentän kahvila ja ravintola",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Keskustien Kotikahvila",
+          "address": "Keskustie 48, 19600 Hartola",
+          "phone": "050 384 9724",
+          "url": "https://visithartola.fi/syo-ja-juo/",
+          "description": "Kahvila ja leivonnaisia",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "La Kar de Mumman Herkkukammari",
+          "address": "Yhdystie 3, 19600 Hartola",
+          "phone": "",
+          "url": "https://visithartola.fi/syo-ja-juo/",
+          "description": "Kahvila; puhelimesta eri lähteissä ristiriita",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kivibaari",
+          "address": "Vuorenkyläntie 2108, 19850 Putkijärvi",
+          "phone": "050 428 5800",
+          "url": "https://visithartola.fi/syo-ja-juo/",
+          "description": "Kyläkahvila ja tilausruokailu",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Pohjolan Kartano",
+          "address": "Pohjolantie 35, 19620 Pohela",
+          "phone": "040 558 3263",
+          "url": "https://www.pohjolankartano.fi/",
+          "description": "Tilakahvila ja myymälä; tarkista sesonki",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Koitin Kuppila",
+          "address": "Koitintie 1239, 19540 Hartola",
+          "phone": "03 716 9154",
+          "url": "https://visithartola.fi/syo-ja-juo/",
+          "description": "Kyläkuppila ja pitopalvelu",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Gasthaus Camping Koskenniemi",
+          "address": "Koskenniementie 66, 19600 Hartola",
+          "phone": "03 716 1135",
+          "url": "https://visithartola.fi/syo-ja-juo/",
+          "description": "Majoituksen yhteydessä ravintolapalvelut; tarkista ruokailu etukäteen",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Krouvin lava – Sahtikrouvi",
+          "address": "Kalhontie 459, 19600 Hartola",
+          "phone": "040 049 7768",
+          "url": "https://visithartola.fi/syo-ja-juo/",
+          "description": "Kesäkrouvi; ryhmien ruokailu tilauksesta",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "OMA Kyläkahvila – Metsopirtti",
+          "address": "Tarhalantie 402, 19600 Hartola",
+          "phone": "",
+          "url": "https://visithartola.fi/syo-ja-juo/",
+          "description": "Kyläkahvila; käyntiosoitteesta ristiriita, varmista palveluntarjoajalta",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Wanha Marttala",
+          "address": "Keskustie 56, 19600 Hartola",
+          "phone": "040 140 3403",
+          "url": "https://www.google.com/maps/search/?api=1&query=Wanha+Marttala+Hartola",
+          "description": "Hakemistossa; ajantasainen aukiolo varmistettava",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Hartolan Kebab Pizzeria",
+          "address": "Keskustie 52, 19600 Hartola",
+          "phone": "044 970 4016",
+          "url": "https://www.google.com/maps/search/?api=1&query=Hartolan+Kebab+Pizzeria",
+          "description": "Pizza ja kebab; varmista aukiolo",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "heinola": {
+      "name": "Heinola",
+      "services": [
+        {
+          "name": "Harjupaviljonki",
+          "address": "Kauppakatu 30, 18100 Heinola",
+          "phone": "",
+          "url": "https://harjupaviljonki.fi/",
+          "description": "Historiallinen kahvila ja vohveleita",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Heinolan Siltasaari",
+          "address": "Siltasaari 1, 18100 Heinola",
+          "phone": "",
+          "url": "https://heinolansiltasaari.fi/",
+          "description": "Saaren kahvila ja ravintola; tarkista sesonki",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Heila",
+          "address": "Työmiehentie 35, 18200 Heinola",
+          "phone": "",
+          "url": "https://heilan.fi/ravintola/",
+          "description": "Lähiruokaravintola ja kahvila",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kettu ja Kana – Ketun Olohuone",
+          "address": "Torikatu 5, 18100 Heinola",
+          "phone": "03 715 7921",
+          "url": "https://www.kettujakana.fi/",
+          "description": "Ravintola ja kahvila",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Bistro Tango & Matto",
+          "address": "Piestanyn Rantatie 5, 18100 Heinola",
+          "phone": "044 744 9900",
+          "url": "https://www.tangomatto.fi/",
+          "description": "Bistro joen rannalla",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila Tyyrpuuri",
+          "address": "Maaherrankatu 1, 18100 Heinola",
+          "phone": "044 983 1448",
+          "url": "https://www.tyyrpuuri.fi/",
+          "description": "Sataman kesäkahvila",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila Käki",
+          "address": "Kauppakatu 9, 18100 Heinola",
+          "phone": "",
+          "url": "https://heinolansiltasaari.fi/kahvila-kaki",
+          "description": "Keskustan kahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahden Muijan Kahvila",
+          "address": "Savontie 4, 18100 Heinola",
+          "phone": "040 221 3477",
+          "url": "https://www.visitheinola.fi/kohde/kahden-muijan-kahvila/",
+          "description": "Torin laidalla sijaitseva kahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Eevan Herkut",
+          "address": "Savontie 9, 18100 Heinola",
+          "phone": "",
+          "url": "https://eevanherkut.asiakassivu.fi/1_4_yhteystiedot.html",
+          "description": "Konditoriakahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Pekan Leipä – leipomomyymälä",
+          "address": "Villenkatu 43, 18200 Heinola",
+          "phone": "03 877 330",
+          "url": "https://pekanleipa.fi/yhteystiedot/",
+          "description": "Leipomotuotteita ja kahvipysähdys; tarkista palvelut",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kyläpirtin kahvila",
+          "address": "Vanhatie 34, 18300 Heinola",
+          "phone": "050 568 1417",
+          "url": "https://visitlahti.fi/matkailukohteet/kylapirtin-kahvila-heinola-kk/",
+          "description": "Kirkonkylän kyläkahvila",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Kymenkartano",
+          "address": "Konsulinkatu 2, 18100 Heinola",
+          "phone": "044 797 2438",
+          "url": "https://jyrankola.fi/ravintola-kymenkartano/",
+          "description": "Lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Lily",
+          "address": "Savontie 10, 18100 Heinola",
+          "phone": "",
+          "url": "https://www.ravintolalily.com/lounas",
+          "description": "Kiinalainen ravintola ja lounasbuffet",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola V – Vierumäki",
+          "address": "Pihkalantie 3, 19120 Heinola",
+          "phone": "",
+          "url": "https://vierumaki.fi/ravintolat",
+          "description": "Urheiluopiston ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Robert's Coffee – Vierumäki",
+          "address": "Urheiluopistontie 400, 19120 Heinola",
+          "phone": "",
+          "url": "https://robertscoffee.info/cafe/roberts-coffee-vierumaki/",
+          "description": "Kahvila Holiday Clubissa",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Vierumäen muut ravintolat ja kahvilat",
+          "address": "Vierumäen urheiluopisto, Heinola",
+          "phone": "",
+          "url": "https://vierumaki.fi/ravintolat",
+          "description": "Ravintoloita ja kahviloita; katso ajantasainen valikoima",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Heikku – Heinäsaaren kahvila-ravintola",
+          "address": "Heinäsaarentie 101, 18100 Heinola",
+          "phone": "020 767 0240",
+          "url": "https://www.visitheinola.fi/kohde/heinolan-heinasaari/",
+          "description": "Leirintäalueen kahvila ja ravintola",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Kisälli",
+          "address": "Opintie 1, 18200 Heinola",
+          "phone": "044 708 1614",
+          "url": "https://www.salpaus.fi/salpaus/ravintolat-ja-lounaslistat/",
+          "description": "Oppilaitoksen lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "ABC Heinola",
+          "address": "Työmiehentie 33, 18200 Heinola",
+          "phone": "",
+          "url": "https://www.abcasemat.fi/asemat/abc-heinola-660962135/aukioloajat",
+          "description": "Liikenneaseman ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Heinolan tori",
+          "address": "Torikatu, 18100 Heinola",
+          "phone": "",
+          "url": "https://www.heinola.fi/welcome/eat-and-drink/",
+          "description": "Torin vaihtuvat kesäiset kahvi- ja jäätelömyyjät",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "hollola": {
+      "name": "Hollola",
+      "services": [
+        {
+          "name": "Camping Messilä – Rantaravintola",
+          "address": "Rantatie 5, Hollola",
+          "phone": "",
+          "url": "https://visitlahti.fi/matkailukohteet/rantaravintola-camping-messila-hollola/",
+          "description": "Rantaravintola kesäkaudella",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Messilän ravintolat",
+          "address": "Messiläntie 308, 15980 Messilä",
+          "phone": "",
+          "url": "https://messila.fi/yhteystiedot/",
+          "description": "Kartanoravintola, Bistro ja Laaso; painottuvat laskettelukauteen, muu aika tilauksesta",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Vanha Kunnantupa",
+          "address": "Rantatie 918, Hollolan kirkonkylä",
+          "phone": "",
+          "url": "https://vanhakunnantupa.fi/restaurant-and-kiosk-in-hollola/",
+          "description": "Kahvila ja ravintola historiallisessa rakennuksessa",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Hollolan Pappila",
+          "address": "Särkäntie 1, 16710 Hollola kk",
+          "phone": "050 572 1819",
+          "url": "https://visitlahti.fi/matkailukohteet/hollolan-pappila-kahvila-ravintola/",
+          "description": "Kesäkahvila, brunssit ja tilausravintola",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Katinhäntä",
+          "address": "Tuomalantie 2, Hollolan kirkonkylä",
+          "phone": "",
+          "url": "https://www.ravintolakatinhanta.fi/",
+          "description": "Siipiravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kinnarin Tila",
+          "address": "Soramäentie 1, Hollola",
+          "phone": "",
+          "url": "https://visitlahti.fi/matkailukohteet/kinnarin-tila-kahvila/",
+          "description": "Tilakahvila ja myymälä",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Hollolan Hirvi",
+          "address": "Aikkalantie 37, Hollola",
+          "phone": "",
+          "url": "https://hollola.fi/matkailijoille/",
+          "description": "Kesäkahvila ja tapahtumapaikka",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Hollolan Matkakeidas",
+          "address": "Hopeakalliontie 2, 15880 Hollola",
+          "phone": "044 722 4044",
+          "url": "https://matkakeidas.fi/hollola/",
+          "description": "Liikenneaseman ravintola ja kahvila",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Bus Burger",
+          "address": "Erämiehentie 1, Hollola",
+          "phone": "",
+          "url": "https://hollola.fi/matkailijoille/",
+          "description": "Diner-tyylinen ruokapaikka",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Pulla-Pojat",
+          "address": "Tarmontie 1, 15860 Hollola",
+          "phone": "03 880 860",
+          "url": "https://www.pulla-pojat.fi/lounaskahvila/",
+          "description": "Leipomo, lounaskahvila ja myymälä",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila Kulma",
+          "address": "Terveystie 2, Hollola",
+          "phone": "",
+          "url": "https://kahvilakulma.fi/hollola/",
+          "description": "Lounas ja kahvila sote-keskuksessa",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Lounasravintola Mänty",
+          "address": "Kansankatu 8, Hollola",
+          "phone": "",
+          "url": "https://hollola.fi/matkailijoille/",
+          "description": "Lounas ja kahvila Prismassa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Sovituksenkirkon lounasravintola",
+          "address": "Keskuskatu 2, 15870 Hollola",
+          "phone": "044 524 6236",
+          "url": "https://hollola.fi/matkailijoille/",
+          "description": "Lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Takami Sushi",
+          "address": "Televisiotie 2, Hollola",
+          "phone": "",
+          "url": "https://www.takamisushi.fi/",
+          "description": "Sushi ja lounas",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Koskikartano",
+          "address": "Tampereentie 632, 16800 Hämeenkoski",
+          "phone": "",
+          "url": "https://www.koskikartano.fi/viikon-lounaslista.html",
+          "description": "Ravintola ja kahvila valtatie 12:n varrella",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Lounasravintola Huili",
+          "address": "Terveystie 25, 15870 Hollola",
+          "phone": "03 875 8207",
+          "url": "https://lounasravintolahuili.fi/lounas/",
+          "description": "Lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Soramäen Pirtti",
+          "address": "Tiilikankaantie 1, 15880 Hollola",
+          "phone": "03 780 1130",
+          "url": "https://www.soramaenpirtti.com/",
+          "description": "Ruoka- ja seurusteluravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "iitti": {
+      "name": "Iitti",
+      "services": [
+        {
+          "name": "Iitin kirkonkylän kesäkahvila",
+          "address": "Kymentaantie 1, 47520 Iitti",
+          "phone": "040 483 3781",
+          "url": "https://www.iitti.fi/vapaa-aika-ja-hyvinvointi/kulttuuri/kirkonkylan-kylatalo/",
+          "description": "Kylätalon kesäkahvila",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Iitin Rantamakasiini",
+          "address": "Sitikkalantie 105, 47400 Iitti",
+          "phone": "040 174 2470",
+          "url": "https://visitlahti.fi/matkailukohteet/iitin-rantamakasiini-rantakahvila-iitti/",
+          "description": "Rantakahvila ja taidenäyttelyt",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kilkkilän Farmi – grillikahvila",
+          "address": "Ojassuontie 68, 19160 Huutotöyry",
+          "phone": "040 752 2207",
+          "url": "https://kilkkilanfarmi.fi/",
+          "description": "Kotieläintilan kahvila",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Iitin Maatilatori",
+          "address": "Kymenrannantie 1, 47400 Kausala",
+          "phone": "0400 721 202",
+          "url": "https://www.iitinmaatilatori.fi/kahvila",
+          "description": "Lähiruokapuoti ja kahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Iitti Golf – Niskaportin kesäkahvila",
+          "address": "Iitintie 684, 47400 Kausala",
+          "phone": "",
+          "url": "https://iittigolf.com/klubikahvila",
+          "description": "Klubikahvila",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kartanoravintola Balladi – Radalla Resort",
+          "address": "Uimarintie 1, 47400 Iitti",
+          "phone": "044 066 7053",
+          "url": "https://radallaresort.fi/ravintola/",
+          "description": "Kartanoravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Vanha Sampo",
+          "address": "Rieskantie 24, 47400 Kausala",
+          "phone": "040 163 4355",
+          "url": "https://www.vanhasampo.net/",
+          "description": "Lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Antell Huuva",
+          "address": "Haltonintie 1–3, 47400 Iitti",
+          "phone": "040 179 0322",
+          "url": "https://antell.fi/lounas/iitti/",
+          "description": "Lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "ABC Kausala Iitti",
+          "address": "Hallitie 1, 47400 Kausala",
+          "phone": "010 762 4940",
+          "url": "https://www.abcasemat.fi/asemat/abc-kausala-503218182/aukioloajat",
+          "description": "Liikenneaseman ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Riemuralli",
+          "address": "Kauppakatu 25, 47400 Iitti",
+          "phone": "045 186 2344",
+          "url": "https://www.google.com/maps/search/?api=1&query=Ravintola+Riemuralli+Iitti",
+          "description": "Pizza ja ravintola; aukiolo varmistettava",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kausalan Asema",
+          "address": "Asemantie 3, 47400 Kausala",
+          "phone": "040 705 0493",
+          "url": "https://www.kaykotihin.com/",
+          "description": "Aseman kahvila ja puoti; palveluntarjoajan osoite",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "karkola": {
+      "name": "Kärkölä",
+      "services": [
+        {
+          "name": "Huovilan puiston kesäkahvila",
+          "address": "Museontie 17, 16610 Kärkölä",
+          "phone": "044 770 2228",
+          "url": "https://www.huovilanpuisto.fi/kesakahvila/",
+          "description": "Puiston kesäkahvio ja infopiste",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila Tähkä",
+          "address": "Kirkkotie 20, 16610 Kärkölä",
+          "phone": "040 483 8542",
+          "url": "https://www.cylex.fi/yritys/kahvila-t%C3%A4hk%C3%A4-12327765.html",
+          "description": "Kahvila ja lounas; varmista aukiolo puhelimitse",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Grilli-Kahvila 54",
+          "address": "Hähkäniementie 225, Kärkölä",
+          "phone": "044 954 2147",
+          "url": "https://grilli-kahvila54.fi/",
+          "description": "Grilli ja kahvila kantatien varrella",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Maukas Hetki",
+          "address": "Mäntsäläntie 64, 16600 Järvelä",
+          "phone": "040 523 1444",
+          "url": "https://maukashetki.fi/",
+          "description": "Kahvila ja lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Taivaansininen",
+          "address": "Hähkäniementie 8, 16600 Kärkölä",
+          "phone": "040 440 8054",
+          "url": "https://ravintolataivaansininen.fi/",
+          "description": "Ravintola Järvelässä",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Cafe Valoisa",
+          "address": "Kauppatie 2, 16600 Järvelä",
+          "phone": "044 923 4440",
+          "url": "https://karkola.fi/2026/06/08/kesa-karkola-2026-lehti-on-ilmestynyt/",
+          "description": "Kahvila ja lounas; kunnan vuoden 2026 listalla",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Järvelä",
+          "address": "Kauppatie 2, 16600 Järvelä",
+          "phone": "041 572 9805",
+          "url": "https://karkola.fi/2026/06/08/kesa-karkola-2026-lehti-on-ilmestynyt/",
+          "description": "Kunnan vuoden 2026 listalla erillisenä ravintolana",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "orimattila": {
+      "name": "Orimattila",
+      "services": [
+        {
+          "name": "Kyöstilän farmipuoti ja kahvila",
+          "address": "Orimattilantie 259, 16270 Villikkala",
+          "phone": "",
+          "url": "https://kyostilantila.fi/farmipuoti/",
+          "description": "Tilakahvila ja luomutilan puoti",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Niinan Kahvila Kuumakuppi",
+          "address": "Kärrytie 4, 16300 Orimattila",
+          "phone": "044 989 3878",
+          "url": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/matkailu-2/pyoraile-orimattilassa/",
+          "description": "Kahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila-konditoria Marenki",
+          "address": "Erkontie 16, 16300 Orimattila",
+          "phone": "044 755 0052",
+          "url": "https://www.kahvilakonditoriamarenki.fi/",
+          "description": "Konditoriakahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Cafe Jade",
+          "address": "Kärrytie 3, 16300 Orimattila",
+          "phone": "",
+          "url": "https://cafejade.fi/",
+          "description": "Kahvila kauppakeskus Riossa",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Tehdas",
+          "address": "Erkontie 11, 16300 Orimattila",
+          "phone": "010 327 4400",
+          "url": "https://ravintolatehdas.fi/",
+          "description": "Lounas ja à la carte",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Ola",
+          "address": "Pakaantie 1 A, 16300 Orimattila",
+          "phone": "044 240 9090",
+          "url": "https://www.ravintolaola.fi/",
+          "description": "Lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Violetta",
+          "address": "Erkontie 2, 16300 Orimattila",
+          "phone": "041 318 9442",
+          "url": "https://www.violetta.fi/yhteystiedot/",
+          "description": "Ravintola keskustassa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Pizzeria Arena",
+          "address": "Erkontie 18, 16300 Orimattila",
+          "phone": "03 777 6555",
+          "url": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/matkailu-2/pyoraile-orimattilassa/",
+          "description": "Pizzeria",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Dalal",
+          "address": "Pakaantie 1, 16300 Orimattila",
+          "phone": "044 971 1522",
+          "url": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/matkailu-2/pyoraile-orimattilassa/",
+          "description": "Ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Karuwa",
+          "address": "Erkontie 4, 16300 Orimattila",
+          "phone": "041 311 1956",
+          "url": "https://www.karuwa.fi/orimattila/index.html",
+          "description": "Nepalilainen ja intialainen ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Koivulan Kioski",
+          "address": "Seulakuja 1, 16300 Orimattila",
+          "phone": "",
+          "url": "https://koivulankioski.net/",
+          "description": "Grillikioski",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Leipurinkulma ja Ykkösleipurit",
+          "address": "Erkontie 12, 16300 Orimattila",
+          "phone": "",
+          "url": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/matkailu-2/pyoraile-orimattilassa/",
+          "description": "Kunnan listalla, varmista toimipiste ja aukiolo",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Aurinkomaja",
+          "address": "Käkeläntie 2, 16300 Orimattila",
+          "phone": "",
+          "url": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/matkailu-2/pyoraile-orimattilassa/",
+          "description": "4H:n kesäkahvila; toiminta kesällä 2027 varmistettava",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola La Casa",
+          "address": "Kankaantie 13, 16300 Orimattila",
+          "phone": "",
+          "url": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/matkailu-2/pyoraile-orimattilassa/",
+          "description": "Pizzeria; kunnan listalla, varmista aukiolo",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "padasjoki": {
+      "name": "Padasjoki",
+      "services": [
+        {
+          "name": "Ravintola Modetti",
+          "address": "Keskustie 14, 17500 Padasjoki",
+          "phone": "03 556 2045",
+          "url": "https://modetti.fi/",
+          "description": "Lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Laivaranta Palas",
+          "address": "Laivarannantie 41, 17500 Padasjoki",
+          "phone": "040 540 0884",
+          "url": "https://www.palas.fi/ravintola",
+          "description": "Sataman kesäravintola; entinen Kiuasniemen ravintolapaikka",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila-ravintola Kelossi",
+          "address": "Kellosalmen Siltapuisto, 17500 Padasjoki",
+          "phone": "040 779 6372",
+          "url": "https://modetti.fi/kelossi-palvelut/",
+          "description": "Kellosalmen kesäravintola",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kievari Aijakka",
+          "address": "Kylänraitti 22, 17610 Auttoinen",
+          "phone": "03 556 5214",
+          "url": "https://aijakka.fi/",
+          "description": "Kyläravintola ja kauppa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Keinuhongan Kahvila & Deli",
+          "address": "Keinuhongantie 54, 17610 Auttoinen",
+          "phone": "",
+          "url": "https://www.keinuhonka.fi/keinuhongan-deli",
+          "description": "Tilakahvila ja lähiruokapuoti",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "ABC Padasjoki",
+          "address": "Tauluntie 124, 17500 Padasjoki",
+          "phone": "03 551 3440",
+          "url": "https://www.abcasemat.fi/asemat/abc-padasjoki-552111569/ravintola",
+          "description": "Liikenneaseman ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kotiseututalon kesäkahvila",
+          "address": "Koulukuja 2, 17500 Padasjoki",
+          "phone": "",
+          "url": "https://padasjoki.4h.fi/kahvila/",
+          "description": "4H:n kesätoiminta; seuraavan kauden tiedot tarkistettava",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Mörkö",
+          "address": "Keskustie 25, 17500 Padasjoki",
+          "phone": "",
+          "url": "https://padasjoensanomat.fi/2026/09/24/morko-vaihtaa-yrittajaa/",
+          "description": "Yrittäjä vaihtunut syksyllä 2026; nimi ja aukiolo varmistettava",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Taidekahvila Pikantti",
+          "address": "Keskustie 16, 17500 Padasjoki",
+          "phone": "040 961 1689",
+          "url": "https://www.huts.fi/suomi/paijat-hame/padasjoki/kahvilat/taidekahvila-pikantti",
+          "description": "Taidekahvila; seuraavan kesän palvelu varmistettava",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "sysma": {
+      "name": "Sysmä",
+      "services": [
+        {
+          "name": "Hotelli-ravintola Uoti",
+          "address": "Keskustie 1, 19700 Sysmä",
+          "phone": "03 876 250",
+          "url": "https://www.hotelliravintolauoti.fi/",
+          "description": "Lounas, ravintola ja hotelli",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ilola Inn",
+          "address": "Suopellontie 703, 19700 Sysmä",
+          "phone": "0400 469 797",
+          "url": "https://www.ilolainn.fi/",
+          "description": "Ravintolakahvila ja terassi kesäisin, muu aika tilauksesta",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Lintan Kammari",
+          "address": "Sysmäntie 16, 19700 Sysmä",
+          "phone": "0400 497 102",
+          "url": "https://www.lintankammari.fi/",
+          "description": "Sisustuskahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila Avilla",
+          "address": "Sysmäntie 42, 19700 Sysmä",
+          "phone": "050 341 2412",
+          "url": "https://www.sysmaopas.fi/syo-juo",
+          "description": "Kahvila ja leivonnaisia",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Camping Sysmä – kahvila-ravintola",
+          "address": "Huitilantie 3, 19700 Sysmä",
+          "phone": "044 974 9378",
+          "url": "https://www.campingsysma.fi/",
+          "description": "Kesäruokailu rannalla",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Meijerin Maitobaari",
+          "address": "Sysmäntie 16, 19700 Sysmä",
+          "phone": "044 977 6261",
+          "url": "https://www.sysmaopas.fi/syo-juo",
+          "description": "Kesäravintola ja terassi",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Pizza & Kebab Fantasia",
+          "address": "Sysmäntie 43, 19700 Sysmä",
+          "phone": "03 717 2877",
+          "url": "https://www.sysmaopas.fi/syo-juo",
+          "description": "Pizza ja kebab",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "SEO Sysmä",
+          "address": "Keskustie 17, 19700 Sysmä",
+          "phone": "03 717 1008",
+          "url": "https://www.seosysma.fi/",
+          "description": "Kahvio ja grilliruokaa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Suvi-Pinx",
+          "address": "Suopellontie 644, 19700 Sysmä",
+          "phone": "041 315 1166",
+          "url": "https://suvi-pinx.fi/fi_FI/ravintola",
+          "description": "Kesäravintola ja taide; toimija kertoo palaavansa keväällä",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Sysmän Grilli & Kioski",
+          "address": "Uotintie 17, 19700 Sysmä",
+          "phone": "03 717 2172",
+          "url": "https://www.sysmaopas.fi/syo-juo",
+          "description": "Grilli; tarkista aukiolo",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Sysmän Matkabaari",
+          "address": "Sysmäntie 51, 19700 Sysmä",
+          "phone": "03 717 1703",
+          "url": "https://www.sysmaopas.fi/syo-juo",
+          "description": "Kahvi- ja taukopaikka",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Sysmän Pulina",
+          "address": "Vellamontie 4, 19700 Sysmä",
+          "phone": "040 558 1917",
+          "url": "https://sysmanpulina.fi/",
+          "description": "Kesäravintola satamassa",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Uimahallin kahvio",
+          "address": "Toivolantie 8, 19700 Sysmä",
+          "phone": "044 713 4577",
+          "url": "https://sysma.fi/uimahalli/",
+          "description": "Kahvio; ruokailutiedot tarkista ennen käyntiä",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Yhden Lehmän Navetan pubi",
+          "address": "Moiskantie 12, Vintturi",
+          "phone": "",
+          "url": "https://visitlahti.fi/matkailukohteet/yhden-lehman-navetan-pubi/",
+          "description": "Kyläpubi, kahvia ja pizzaa",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila Mahis",
+          "address": "Uotintie 8, 19700 Sysmä",
+          "phone": "",
+          "url": "https://www.sysmaopas.fi/syo-juo",
+          "description": "Yhdistyksen kahvila; aukiolo varmistamatta",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Lintan Koskikahvila",
+          "address": "Virtaankoski, Sysmä",
+          "phone": "",
+          "url": "https://www.huts.fi/suomi/paijat-hame/sysma/kahvilat/lintan-koskikahvila-sysma",
+          "description": "Kesäkahvilasta hakemistotieto; kauden vahvistus puuttuu",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    "lahti": {
+      "name": "Lahti",
+      "services": [
+        {
+          "name": "Kahvila Kariranta",
+          "address": "Satamakatu 9, 15140 Lahti",
+          "phone": "044 973 7349",
+          "url": "https://www.kariranta.fi/",
+          "description": "Sataman historiallinen kahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila Oskari",
+          "address": "Hämeenkatu 17, 15110 Lahti",
+          "phone": "041 700 0735",
+          "url": "https://kahvilaoskari.fi/in-english/",
+          "description": "Kahvila vanhassa puutalossa",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahiwa Cafe & Bakery",
+          "address": "Päijänteenkatu 9 B 1, 15140 Lahti",
+          "phone": "050 327 6110",
+          "url": "https://visitlahti.fi/matkailukohteet/kahiwa-cafe-bakery-2/",
+          "description": "Paahtimon leipomokahvila Malskissa",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Asemapäällikön kahvila",
+          "address": "Askonkatu 3 A, 15100 Lahti",
+          "phone": "044 748 3454",
+          "url": "https://www.asemapaallikko.com/contact-us.html",
+          "description": "Kahvila matkakeskuksen vieressä",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Mamma Maria",
+          "address": "Vapaudenkatu 10, 15110 Lahti",
+          "phone": "",
+          "url": "https://mammamaria.fi/yhteys/",
+          "description": "Italialainen ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Taivaanranta",
+          "address": "Rautatienkatu 13, 15110 Lahti",
+          "phone": "",
+          "url": "https://taivaanranta.com/yhteystiedot-ravintolan-aukioloajat-yritys/",
+          "description": "Keskustaravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Malskin Bistro",
+          "address": "Päijänteenkatu 9, 15140 Lahti",
+          "phone": "",
+          "url": "https://malskinbistro.fi/yhteystiedot/",
+          "description": "Ravintola kulttuurikorttelissa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Lahden kauppahallin ruokapaikat",
+          "address": "Torikatu 3, Lahti",
+          "phone": "",
+          "url": "https://visitlahti.fi/etusivu/ravintolat/makureitit/lahden-makukierros/",
+          "description": "Kauppahalli ja vaihtuvat ruokapalvelut",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Lokki",
+          "address": "Jalkarannantie 19, 15900 Lahti",
+          "phone": "03 781 0220",
+          "url": "https://ravintolalokki.fi/ravintola-lokki-lahdessa-5/",
+          "description": "Rantaravintola Teivaan satamassa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Roux",
+          "address": "Rautatienkatu 7, 15100 Lahti",
+          "phone": "010 279 2939",
+          "url": "https://roux.fi/yhteystiedot/",
+          "description": "Illallisravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Wine Café Olavi",
+          "address": "Aleksanterinkatu 10, 15110 Lahti",
+          "phone": "040 754 2220",
+          "url": "https://winecafeolavi.com/yhteystiedot/",
+          "description": "Kahvila ja viinibaari",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kaarlo Social",
+          "address": "Kartanonkatu 2, 15110 Lahti",
+          "phone": "041 312 0010",
+          "url": "https://www.kaarlosocial.fi/",
+          "description": "Buffet ja brunssi vanhalla linja-autoasemalla",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Lahden Nosturi",
+          "address": "Jalkarannantie 23, 15900 Lahti",
+          "phone": "",
+          "url": "https://www.ravintolanosturi.fi/yhteystiedot/",
+          "description": "Ravintola ja sauna satamassa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kaunis Veera",
+          "address": "Vesijärven matkustajasatama, Lahti",
+          "phone": "",
+          "url": "https://www.kaunisveera.fi/yhteystiedot/",
+          "description": "Laivaravintola kesäkaudella",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Immilän myllykahvila",
+          "address": "Arrajoentie 84, 16100 Lahti",
+          "phone": "",
+          "url": "https://pisarateatteri.fi/",
+          "description": "Myllymiljöön kesäkahvila; tarkista kausi",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "ABC Nastola",
+          "address": "Majakkatie 2, 15540 Lahti",
+          "phone": "050 540 1532",
+          "url": "https://visitlahti.fi/matkailukohteet/abc-nastola/",
+          "description": "Liikenneaseman ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "TeePaja",
+          "address": "Aleksanterinkatu 27, 15140 Lahti",
+          "phone": "044 902 9656",
+          "url": "https://www.google.com/maps/search/?api=1&query=TeePaja+Lahti",
+          "description": "Teekahvila; ajantasainen aukiolo kartasta",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Viet Bao Lahti",
+          "address": "Hämeenkatu 16 B, 15110 Lahti",
+          "phone": "044 919 6377",
+          "url": "https://www.google.com/maps/search/?api=1&query=Viet+Bao+Lahti",
+          "description": "Vietnamilainen ravintola; tarkista aukiolo",
+          "category": "Tiedot vielä varmistettava",
+          "status": "vaatii lisävahvistusta",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Seurahuoneen aamiainen",
+          "address": "Aleksanterinkatu 14, 15110 Lahti",
+          "phone": "",
+          "url": "https://www.raflaamo.fi/fi/uutinen/1698-tervetuloa-aamiaiselle-lahden-seurahuoneelle",
+          "description": "Hotelliaamiainen myös ilman yöpymistä",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Trattoria Seurahuone",
+          "address": "Aleksanterinkatu 14, 15110 Lahti",
+          "phone": "",
+          "url": "https://visitlahti.fi/matkailukohteet/trattoria-seurahuone-lahti/",
+          "description": "Italialainen ravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Bistro Popot",
+          "address": "Rautatienkatu 26, 15140 Lahti",
+          "phone": "010 279 2935",
+          "url": "https://bistropopot.fi/yhteystiedot/",
+          "description": "Keskustan bistro",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Café Minelli",
+          "address": "Vieterikatu 2, 15700 Lahti",
+          "phone": "",
+          "url": "https://cafeminelli.fi/yhteystiedot/",
+          "description": "Lounasravintola ja kahvila",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kahvila Nappikulma",
+          "address": "Vapaudenkatu 2, 15100 Lahti",
+          "phone": "",
+          "url": "https://nappikulma.fi/yhteystiedot-kahvila-nappikulma/",
+          "description": "Kahvila ja lounas",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Kanttis",
+          "address": "Niemenkatu 73, 15140 Lahti",
+          "phone": "",
+          "url": "https://www.kanttis.fi/yhteystiedot/",
+          "description": "Lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Limette",
+          "address": "Kauppiaankatu 2, 15160 Lahti",
+          "phone": "",
+          "url": "https://limette.fi/",
+          "description": "Ravintola ja kahvila",
+          "category": "Kahvilat ja leipomokahvilat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Eliel",
+          "address": "Harjukatu 31 B, 15110 Lahti",
+          "phone": "",
+          "url": "https://ravintolaeliel.fi/",
+          "description": "Kaupungintalon kahvila ja lounas",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Koti",
+          "address": "Salpausselänkatu 7, 15110 Lahti",
+          "phone": "",
+          "url": "https://www.tolvanen.fi/ravintola-koti/",
+          "description": "Lounasravintola urheilu- ja messukeskuksessa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Ravintola Santa Fé",
+          "address": "Aleksanterinkatu 10, 15110 Lahti",
+          "phone": "",
+          "url": "https://santafelahti.fi/yhteystiedot/",
+          "description": "Latinalaisamerikkalaista ruokaa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Pancho Villa Syke",
+          "address": "Kauppakeskus Syke, Lahti",
+          "phone": "",
+          "url": "https://panchovilla.fi/ravintolat/lahti-syke/",
+          "description": "Ravintola kauppakeskuksessa",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Piano Paviljonki",
+          "address": "Vesijärven satama, 15140 Lahti",
+          "phone": "050 382 7484",
+          "url": "https://pianopaviljonki.fi/fin/yhteystiedot/",
+          "description": "Sataman kahvila ja ravintola; tarkista kausi",
+          "category": "Kesä- ja kausikohteet",
+          "status": "kausikohde, kesä 2027 tarkistettava",
+          "checked": "2026-12-31"
+        },
+        {
+          "name": "Pajulahden ravintola",
+          "address": "Pajulahdentie 167, 15560 Nastola",
+          "phone": "",
+          "url": "https://kanresta.fi/ravintolat/kolmen-kampuksen-urheiluopisto-pajulahtl/",
+          "description": "Urheiluopiston lounasravintola",
+          "category": "Ravintolat ja lounaspaikat",
+          "status": "verkkolähteestä tarkistettu",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  }
+}

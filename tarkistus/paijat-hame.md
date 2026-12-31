@@ -41,3 +41,25 @@ Aloitettu 31.12.2026. **Kaupat ja apteekit: verkkokierros 2 tehty; tarkentamatto
 - Julkisilla kuntasivuilla varmistettiin 123 palvelukorttia: Asikkala 7, Hartola 5, Heinola 17, Hollola 10, Iitti 6, Kärkölä 2, Orimattila 7, Padasjoki 4, Sysmä 3 ja Lahti 62. Jokaisessa oli sama palvelukorttien tyylitiedosto ja yksi asiointiosio. Työpöytänäkymä tarkistettiin esimerkkisivulla; erillinen puhelinnäkymän testi on vielä tekemättä.
 - Viimeiset täydennykset: Kärkölän apteekin paikallinen puhelin sekä Tokmannin ja Alkon keskitetyt asiakaspalvelunumerot (merkitty erikseen kortteihin, Tokmanni maksullinen).
 - Ravintola- ja kahvilaosio on erikseen Asikkalassa, Heinolassa ja Lahdessa; muissa seitsemässä kunnassa sisältö on osin yhdistelty muihin ryhmiin. Yhtenäistetään seuraavassa tarkistuksessa. Muissa palveluryhmissä ei ole tehty kattavaa lähdetarkistusta.
+
+## Ravintolat ja kahvilat – verkkokierros 1 (31.12.2026)
+
+Kaikissa kymmenessä kunnassa on nyt oma yhtenäinen ruokaosio. Kortit sisältävät nimen, osoitteen (puuttuvat tai ristiriitaiset osoitteet merkitty), lähdelinkin, kartan, lyhyen kuvauksen ja lähteestä löytyvän luotettavan puhelimen. Kesä- ja kausikohteet sekä vahvistamattomat kohteet on eroteltu. Kausikohteiden kesän 2027 aukiolo vahvistetaan myöhemmin.
+
+| Kunta | Kortteja | Tarkennettavia |
+|---|---:|---:|
+| Asikkala | 25 | 4 |
+| Hartola | 13 | 3 |
+| Heinola | 20 | 0 |
+| Hollola | 17 | 0 |
+| Iitti | 11 | 1 |
+| Kärkölä | 7 | 1 |
+| Orimattila | 14 | 3 |
+| Padasjoki | 9 | 2 |
+| Sysmä | 16 | 2 |
+| Lahti | 31 | 2 |
+| Yhteensä | 163 | 18 |
+
+- Ensimmäinen verkkokierros tehty kunta- ja Visit-sivuilta, paikallisista yrittäjähakemistoista, yritysten omista sivuista sekä täydentävästä yrityshausta. Toinen kattavuuskierros, etenkin Lahti ja ketjujen toimipisteet, on vielä tekemättä. Avoimet kohteet eivät ole aktiiviseksi vahvistettuja.
+- Toivon talon kuvaus ja osoite täsmennetty kulttuurikahvilaksi (Kanavatie 14); Lehmonkärjen ravintolan osoite korjattu VisitLahti-toimijatietoon; Ravintola Oinas ja Keskuskebab eivät ole kaksoiskortteina, koska osoite sama. Padasjoen sataman ravintola on Laivaranta Palas, vanha Laakeri Thai ei ole lisätty toimintaa vaihtaneena. Uotin osoite korjattu Keskustie 1:een. Cafe Valoisa ja Ravintola Järvelä listattu kunnan vuoden 2026 listassa erikseen samassa osoitteessa.
+- Palvelukohtaiset lähteet ja tiedot: [paijat-hame-ruoka.json](paijat-hame-ruoka.json). Seuraavaksi täydentävä ravintolakierros, luonto- ja nähtävyysryhmät, yöpymiset ja karavaanaripalvelut sekä yhtenäisyys- ja mobiilitesti.
