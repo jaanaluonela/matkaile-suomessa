@@ -1,0 +1,1118 @@
+{
+  "checked": "2026-12-31",
+  "scope": "148 kuntaa, joissa aiemmassa aineistossa ei ollut matkaparkkia",
+  "note": "Hakemistojen ja matkailu-/toimijasivujen selvitys. Ei vahvistettua kohdetta ei tarkoita, ettei kunnassa olisi matkaparkkia. Toiminta, palvelut ja saatavuus on tarkistettava kohteelta.",
+  "municipalities": [
+    {
+      "region": "Ahvenanmaa",
+      "city": "Brändö",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Finström",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Föglö",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Degerbyn matkaparkki",
+          "source": "https://visitfoglo.ax/boende"
+        }
+      ]
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Geta",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Hällö ställplats",
+          "source": "https://book.visitaland.com/hallo-camping-geta"
+        }
+      ]
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Hammarland",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Jomala",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Kumlinge",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Lemland",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Amalias Limonadfabrik – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/amalias-limonadfabrik/"
+        }
+      ]
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Lumparland",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Maarianhamina - Mariehamn",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Saltvik",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Sottunga",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Sund",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Ålands Golfklubb – matkaparkki (golfasiakkaille)",
+          "source": "https://www.agk.ax/fi/node/1314"
+        }
+      ]
+    },
+    {
+      "region": "Ahvenanmaa",
+      "city": "Vårdö",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Karjala",
+      "city": "Lemi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Karjala",
+      "city": "Rautjärvi",
+      "status": "listed",
+      "found": [
+        {
+          "name": "B&B Hiitolanjoki – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/bb-hiitolanjoki/"
+        }
+      ]
+    },
+    {
+      "region": "Etelä-Karjala",
+      "city": "Ruokolahti",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Karjala",
+      "city": "Savitaipale",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Karjala",
+      "city": "Taipalsaari",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Pohjanmaa",
+      "city": "Evijärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Pohjanmaa",
+      "city": "Isojoki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Pohjanmaa",
+      "city": "Isokyrö",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Pohjanmaa",
+      "city": "Karijoki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Pohjanmaa",
+      "city": "Kauhajoki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Pohjanmaa",
+      "city": "Kuortane",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Rinkiranta",
+          "source": "https://www.huts.fi/suomi/etela-pohjanmaa/kuortane/matkaparkit/rinkiranta"
+        }
+      ]
+    },
+    {
+      "region": "Etelä-Pohjanmaa",
+      "city": "Soini",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Savo",
+      "city": "Enonkoski",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Savo",
+      "city": "Hirvensalmi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Savo",
+      "city": "Kangasniemi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Etelä-Savo",
+      "city": "Puumala",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Nestorinranta – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/nestorinranta/"
+        },
+        {
+          "name": "Mäntyniemi – matkaparkki",
+          "source": "https://app.matkaparkki.com/matkaparkit/St5jQkH8GXqY0PjP1AWI"
+        }
+      ]
+    },
+    {
+      "region": "Kainuu",
+      "city": "Hyrynsalmi",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Hyryn Matkaparkki",
+          "source": "https://campio.no/fi/campsite/hyryn-matkaparkki"
+        }
+      ]
+    },
+    {
+      "region": "Kainuu",
+      "city": "Ristijärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Kanta-Häme",
+      "city": "Hattula",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Kanta-Häme",
+      "city": "Hausjärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Kanta-Häme",
+      "city": "Humppila",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Kanta-Häme",
+      "city": "Riihimäki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Pohjanmaa",
+      "city": "Halsua",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Pohjanmaa",
+      "city": "Kannus",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Pohjanmaa",
+      "city": "Lestijärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Pohjanmaa",
+      "city": "Perho",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Pohjanmaa",
+      "city": "Toholampi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Hankasalmi",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Matkaparkki Hankasalmi",
+          "source": "https://leirintaopas.fi/de/campingplatze/matkaparkki-hankasalmi"
+        }
+      ]
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Joutsa",
+      "status": "listed",
+      "found": [
+        {
+          "name": "ABC Joutsa – matkaparkki",
+          "source": "https://www.joutsa.fi/elinkeinot-ja-yrittajyys/yrityshakemisto/abc-joutsa/"
+        }
+      ]
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Kannonkoski",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Karstula",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Konnevesi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Luhanka",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Multia",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Muurame",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Riihivuori Caravan",
+          "source": "https://matkaparkki.com/matkaparkit/riihivuori-caravan/"
+        }
+      ]
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Pihtipudas",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Saarijärvi",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Konttimäen vanha koulu",
+          "source": "https://matkaparkki.com/matkaparkit/konttimaen-vanha-koulu/"
+        }
+      ]
+    },
+    {
+      "region": "Keski-Suomi",
+      "city": "Toivakka",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Kymenlaakso",
+      "city": "Kotka",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Kymenlaakso",
+      "city": "Miehikkälä",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Lappi",
+      "city": "Enontekiö",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Lappi",
+      "city": "Keminmaa",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Lappi",
+      "city": "Posio",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Lappi",
+      "city": "Simo",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Karijärvi Parking",
+          "source": "https://matkaparkki.com/matkaparkit/karijarvi-parking/"
+        }
+      ]
+    },
+    {
+      "region": "Lappi",
+      "city": "Tervola",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Lappi",
+      "city": "Utsjoki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Hämeenkyrö",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Hämeenkyrön matkaparkki",
+          "source": "https://visithameenkyro.fi/majoitus/kaikki/matkaparkki/"
+        }
+      ]
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Juupajoki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Nokia",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Parkano",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Pirkkala",
+      "status": "listed",
+      "found": [
+        {
+          "name": "ABC Pirkkala – matkaparkki",
+          "source": "https://www.karavaanarit.fi/jasenyys/jasenedut/abc-matkaparkit/"
+        }
+      ]
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Punkalaidun",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Pälkäne",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Tampere",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Niihaman ulkoilumajan matkaparkki",
+          "source": "https://visittampere.fi/kayntikohde/niihaman-ulkoilumajan-matkaparkki/"
+        }
+      ]
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Urjala",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Suvilammen matkaparkki",
+          "source": "https://suvilammenmatkaparkki.fi/hinnasto/"
+        }
+      ]
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Vesilahti",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Virrat",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Metterintien matkaparkki",
+          "source": "https://www.huts.fi/suomi/pirkanmaa/virrat/matkaparkit/metterintien-matkaparkki"
+        }
+      ]
+    },
+    {
+      "region": "Pirkanmaa",
+      "city": "Ylöjärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjanmaa",
+      "city": "Kaskinen",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjanmaa",
+      "city": "Kruunupyy",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjanmaa",
+      "city": "Laihia",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjanmaa",
+      "city": "Luoto",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjanmaa",
+      "city": "Pedersören kunta",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjanmaa",
+      "city": "Uusikaarlepyy",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjanmaa",
+      "city": "Vöyri",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Hellnäs Marina Vöyri",
+          "source": "https://hellnasmarina.com/fi"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Karjala",
+      "city": "Outokumpu",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Karjala",
+      "city": "Polvijärvi",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Päiväniemen lomamökit – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/paivaniemen-lomamokit/"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Karjala",
+      "city": "Rääkkylä",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Karjala",
+      "city": "Tohmajärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Alavieska",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Kärsämäki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Merijärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Muhos",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Pyhäjärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Pyhäntä",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Pyhännän matkailuparkki",
+          "source": "https://www.huts.fi/suomi/pohjois-pohjanmaa/pyhanta/matkaparkit/pyhannan-matkailuparkki"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Raahe",
+      "status": "listed",
+      "found": [
+        {
+          "name": "HalpaHalli Raahe – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/halpahalli-raahe/"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Reisjärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Sievi",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Koulumestarin majoitus",
+          "source": "https://www.huts.fi/suomi/pohjois-pohjanmaa/sievi/matkaparkit/koulumestarin-majoitus"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Taivalkoski",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Tyrnävä",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Suutarinjärven matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/suutarinjarven-matkaparkki/"
+        },
+        {
+          "name": "Temmes caravan",
+          "source": "https://www.huts.fi/suomi/pohjois-pohjanmaa/tyrnava/matkaparkit/temmes-caravan"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Pohjanmaa",
+      "city": "Vaala",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Uiton satama – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/uiton-satama/"
+        },
+        {
+          "name": "Seppälä – tila joen varrella",
+          "source": "https://matkaparkki.com/matkaparkit/seppala-tila-joen-varrella/"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Joroinen",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Kaavi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Keitele",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Kiuruvesi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Rautalampi",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Matkaparkki Kerkonkoski",
+          "source": "https://www.visitsavo.fi/fi_FI/majoitus/rautalampi/matkaparkki-kerkonkoski"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Rautavaara",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Tiilikan matkaparkki",
+          "source": "https://www.huts.fi/suomi/pohjois-savo/rautavaara/matkaparkit/tiilikan-matkaparkki-rautavaara"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Tervo",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Vanhan kyläkoulun matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/vanhan-kylakoulun-matkaparkki/"
+        }
+      ]
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Vesanto",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Pohjois-Savo",
+      "city": "Vieremä",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Iivon Areena – matkaparkki",
+          "source": "https://app.matkaparkki.com/matkaparkit/K2iMuQ8Abte3E5z5nYgo"
+        }
+      ]
+    },
+    {
+      "region": "Päijät-Häme",
+      "city": "Hartola",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Päijät-Häme",
+      "city": "Iitti",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Päijät-Häme",
+      "city": "Kärkölä",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Päijät-Häme",
+      "city": "Orimattila",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Päijät-Häme",
+      "city": "Padasjoki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Päijät-Häme",
+      "city": "Sysmä",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Eura",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Eurajoki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Harjavalta",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Jämijärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Kokemäki",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Kauvatsan kyläkauppa – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/kauvatsan-kylakauppa/"
+        }
+      ]
+    },
+    {
+      "region": "Satakunta",
+      "city": "Merikarvia",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Kasalan kalasatama – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/kasalan-kalasatama/"
+        }
+      ]
+    },
+    {
+      "region": "Satakunta",
+      "city": "Nakkila",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Pomarkku",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Siikainen",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Säkylä",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Satakunta",
+      "city": "Ulvila",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Naparannan parkki",
+          "source": "https://matkaparkki.com/matkaparkit/ulvilan-naparannan-parkki/"
+        }
+      ]
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Hanko",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Folkia Center Caravan-P",
+          "source": "https://www.huts.fi/suomi/uusimaa/hanko/matkaparkit/folkia-center-caravan-p-hanko"
+        }
+      ]
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Helsinki",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Hyvinkää",
+      "status": "listed",
+      "found": [
+        {
+          "name": "CaravanPoint Hyvinkää",
+          "source": "https://parkit.caravanpoint.fi/fi/park/hyvinkaa/"
+        }
+      ]
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Karkkila",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Takkointien matkaparkki",
+          "source": "https://visitkarkkila.fi/syo-juo-shoppaile/karkkilan-kokous-ja-juhlapaikat/"
+        },
+        {
+          "name": "Pyhäjärvenraitin matkaparkki",
+          "source": "https://visitkarkkila.fi/syo-juo-shoppaile/karkkilan-kokous-ja-juhlapaikat/"
+        }
+      ]
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Kauniainen",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Kerava",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Lohja",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Aurlahden matkaparkki",
+          "source": "https://www.lohja.fi/asuminen-ja-ymparisto/kadut-ja-liikenne/aurlahden-satama-ja-tori/aurlahden-satama/"
+        }
+      ]
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Myrskylä",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Nurmijärvi",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Pornainen",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Pukkila",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Siuntio",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Uusimaa",
+      "city": "Vantaa",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Aura",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Koski Tl",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Lieto",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Järvelän matkaparkki",
+          "source": "https://www.huts.fi/suomi/varsinais-suomi/lieto/matkaparkit/jarvelan-matkaparkki"
+        }
+      ]
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Marttila",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Masku",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Kivimäen matkailutila – matkaparkki",
+          "source": "https://www.kivimaenmatkailutila.fi/palvelut/"
+        }
+      ]
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Nousiainen",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Oripää",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Pyhäranta",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Rusko",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Sauvo",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Sauvon Matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/sauvon-matkaparkki/"
+        }
+      ]
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Somero",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Taivassalo",
+      "status": "not_verified",
+      "found": []
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Uusikaupunki",
+      "status": "listed",
+      "found": [
+        {
+          "name": "Saunalaituri Höyry – matkaparkki",
+          "source": "https://matkaparkki.com/matkaparkit/saunalaituri-hoyry/"
+        }
+      ]
+    },
+    {
+      "region": "Varsinais-Suomi",
+      "city": "Vehmaa",
+      "status": "not_verified",
+      "found": []
+    }
+  ],
+  "notes": {
+    "Perho": "BestParkin aiempi kohde suljettu, ei lisätty.",
+    "Keminmaa": "Motel Käpylän aiempi kohde, ei vahvistettua toimintaa.",
+    "Tohmajärvi": "Suunniteltu kohde, ei vahvistettua toimintaa.",
+    "Riihimäki": "Hydraulitukijalkojen asennusasiakkaille rajattu kohde, ei yleistä matkaparkkia.",
+    "Sund": "Golfklubin kohde vain golfasiakkaiden seurueille."
+  }
+}
