@@ -1,35 +1,37 @@
 # Päijät-Häme – järjestelmällinen tarkistus
 
-Aloitettu 31.12.2026. **Keskeneräinen** – tarkistetaan palveluryhmä kerrallaan kaikissa 10 kunnassa. Kuntaa ei merkitä valmiiksi ennen kaikkien ryhmien tarkistusta. Palvelukorttiin nimi, osoite, kuvaus, palveluntarjoajan sivu, karttalinkki ja tarvittaessa puhelin. Tilapäisiä aukioloaikoja ei kopioida, vaan linkitetään ajantasaisiin tietoihin. Kuntahakemistosta löytyneet mutta suoraan vahvistamattomat toimijat merkitään jatkotarkistukseen.
+Aloitettu 31.12.2026. **Kaupat ja apteekit: verkkokierros 2 tehty; tarkentamattomat kohteet on merkitty erikseen.** Koko maakunnan muut palveluryhmät ovat edelleen kesken. Kuntaa ei merkitä valmiiksi ennen kaikkien ryhmien tarkistusta. Osoitteet ja linkit tarkistetaan omista ja virallisista lähteistä; myös pienet kyläkaupat etsitään kunta- ja kyläsivuilta, tarvittaessa erillisistä hakemistoista. Puhelin vain kun lähteestä vahvistettu. Sesonkien aukioloajat linkitetään, ei oleteta.
 
-| Kunta | Ruokakaupat | Apteekit / pisteet | Muut kaupat | Tila | Avoin tarkistus |
+| Kunta | Ruoka- ja kyläkaupat | Apteekit / pisteet | Lähiruoka ja muut | Tila | Huomiot |
 |---|---:|---:|---:|---|---|
-| Asikkala | 3 | 2 | 2 | Osittain tarkistettu | S-marketin WC, vesipiste, lataus ja muut matkailijan asiointipalvelut tarkennetaan. Kalkkisten palvelupiste on lisätty. |
-| Hartola | 4 | 1 | 0 | Osittain tarkistettu | Vehkalahden Kaupan ja Vuorenkylänvalinnan ajankohtainen toiminta ja aukiolo vahvistettava suoraan. |
-| Heinola | 12 | 2 | 0 | Osittain tarkistettu | Mahdolliset uudet ja muut pienkaupat; Prisma Heinola ei vielä ole avoinna. |
-| Hollola | 8 | 2 | 0 | Osittain tarkistettu | Mahdolliset pienet kylä- ja lähikaupat sekä toimipaikkojen tilanne. |
-| Iitti | 4 | 1 | 0 | Osittain tarkistettu | Vuolenkosken uusi toimija ja kesän 2027 aukiolo vahvistettava. |
-| Kärkölä | 1 | 1 | 0 | Osittain tarkistettu | Mahdolliset muut pien- ja kyläkaupat. |
-| Orimattila | 5 | 2 | 0 | Osittain tarkistettu | Pienkauppojen ja kyläkauppojen kattavuus; vanha S-market on korvattu Prismalla. |
-| Padasjoki | 2 | 1 | 0 | Osittain tarkistettu | Varmista kylien mahdolliset kausikaupat; suljettu K-Market Ruokapata poistettu. |
-| Sysmä | 2 | 1 | 0 | Osittain tarkistettu | Onkiniemen Rantarysän nykyistä toimintaa ei varmistettu; ei lisätty toimivana. |
-| Lahti | 41 | 15 | 0 | Osittain tarkistettu | Vertaa lista vielä virallisiin ketjujen ja apteekkien hakuihin sekä itsenäisiin lähikauppoihin. |
+| Asikkala | 3 | 2 | 2 | verkkokierros tehty | S-marketin sähköautolataus vahvistettu; WC:n ja vesipisteen saatavuutta ei ole vahvistettu, joten niitä ei luvata. Muiden ostosliikkeiden kattavuus tarkistetaan myöhemmässä ryhmässä. |
+| Hartola | 4 | 1 | 0 | verkkokierros tehty; avoin kohde | Vehkalahden kaupalla kunnan lähde ja 11/2026 päivitetty hakemisto. Vuorenkylänvalinnan ajankohtainen toiminta ja aukiolo varmistettava soittamalla; julkisessa kortissa on tämä huomautus. |
+| Heinola | 12 | 4 | 1 | verkkokierros tehty | Heinolan 3. apteekki, Rapakiven kyläkauppa ja Vierumäen apteekin palvelupiste lisätty. Prisma Heinola näkyy ketjun listassa suljettuna; avautuminen tarkistetaan myöhemmin. |
+| Hollola | 8 | 2 | 0 | verkkokierros tehty | Koskikartanon omat lähteet ja kunnan kuvaus tarkistettu; pääapteekki ja Hämeenkosken sivuapteekki mukana. |
+| Iitti | 4 | 1 | 1 | verkkokierros tehty; avoin kohde | M-Vuolenkosken nykyinen puhelin vahvistettu M-ketjun hakemistosta; vanha kyläsivu mainitsee apteekin toimipisteen mutta sitä ei ole Fimean 4.3.2026 luettelossa eikä tuoreessa apteekin omassa kuvauksessa, ei lisätty aktiivisena. Iitin Maatilatori lisätty. |
+| Kärkölä | 1 | 1 | 0 | verkkokierros tehty | S-market Järvelä ja Kärkölän apteekki tarkistettu palveluntarjoajilta; muita kyläkauppoja ei löytynyt julkisista lähteistä. |
+| Orimattila | 5 | 2 | 0 | verkkokierros tehty | Prisma, K-Supermarket, K-Market Kärrytie, Lidl ja Sale Artjärvi vahvistettu; molemmat apteekit tarkistettu. |
+| Padasjoki | 3 | 1 | 0 | verkkokierros tehty | Auttoisten kyläkauppa lisätty omalta sivulta. K-Market Ruokapata poistettu aiemmin sulkemisen takia. |
+| Sysmä | 2 | 1 | 0 | verkkokierros tehty; avoin kohde | S-market, K-Supermarket, apteekki tarkistettu. Onkiniemen Rantarysästä ei löytynyt tuoretta vahvistusta ruokakauppana; ei lisätty toimivana. |
+| Lahti | 42 | 16 | 4 | verkkokierros tehty | K-Supermarket Hyppyri, ABC Kivimaa ja Ydin Apteekki lisätty. Apteekit verrattu Apteekkariliiton 1. ja 2. hakusivuun sekä YA:n ja Nastolan erillisiin lähteisiin. Ydin Apteekin osoitteessa vanha ristiriitainen Suomi.fi-tieto; käytetty tuoreempaa apteekkihakua. S-market Villähteen kadunumero tarkennettu Postin ja asuinalueen lähteillä. Furat, Siamtori ja Alanya lisätty. Pienet sesonki- ja erikoisliikkeet eivät ole aukottomasti todennettavissa. |
 
-## Seuraavat vaiheet (kaikissa kunnissa)
+## Tarkistusjärjestys
 
-- [ ] Ruoka- ja kyläkauppojen sekä apteekkien kattavuus ja epäselvät toimijat
-- [ ] Ruokapaikat, kahvilat ja sesonkikohteet
+- [x] Ruokakauppojen, kyläkauppojen ja apteekkien verkkokierros kaikissa 10 kunnassa: yksittäiset avoimet kohteet näkyvät yllä. Tutkittu julkaistut lähteet; ei korvaa puhelintarkistusta.
+- [ ] Ravintolat, kahvilat ja sesonkikohteet
 - [ ] Nähtävyydet, kulttuuri ja museot
 - [ ] Luonto, retket, kansallispuistot
-- [ ] Leirintäalueet, matkaparkit ja esteettömyys/palvelut, tuleva kesäkausi 2027
+- [ ] Leirintäalueet, matkaparkit ja palvelut, kesäkausi 2027
 - [ ] Karavaanarien huoltopalvelut
 - [ ] Muu majoitus, ostokset ja tapahtumat
-- [ ] Jokaisen kuntasivun yhtenäisyys, mobiilinäkymä, osoitteet, linkit ja lopputarkistus
+- [ ] Kuntasivujen ulkoasu ja mobiilitesti, linkit ja lopputarkistus
 
-## Lähteet ja korjaukset
+## Täydentävät lähteet
 
-- K-Market Lampinen, Kalkkinen: https://www.k-ruoka.fi/kauppa/k-market-lampinen ; kyläpalvelut https://www.kalkkinen.fi/palvelut/ ; apteekin palvelupiste https://www.sysmanapteekki.fi/palvelut
-- Padasjoen K-Market Ruokapata suljettu: https://yle.fi/a/74-20105804 ; https://padasjoensanomat.fi/2025/01/01/vuosi-2024-on-takana/
+- Palveluntarjoajien yksilölliset lähteet, tarkistetut puhelimet ja ehdolliset tiedot: [paijat-hame-palvelut.json](paijat-hame-palvelut.json).
+- Apteekkariliitto: https://www.apteekki.fi/apteekkihaku.html?q=lahti ja https://www.apteekki.fi/apteekkihaku.html?p945=2&q=lahti sekä erikseen Yliopiston Apteekki ja Nastola.
+- Fimea, palvelupistelupaluettelo 4.3.2026: https://fimea.fi/documents/147152901/242514747/Toiminnassa%20olevat%20apteekkien%20palvelupisteet%20%284%29.pdf/87d8fd38-5e38-f795-1bc9-01f79db1fb5c?t=1772607276147#page=1
+- Ketjujen omat myymäläsivut ja M-ketjun lista: https://www.m-ketju.fi/
+- Padasjoen K-Market Ruokapata suljettu: https://yle.fi/a/74-20105804
 - Orimattilan Prisma: https://hameenmaa.fi/artikkeli/orimattilasta-saa-nyt-kaikkea-prisma-orimattilan-avajaisia-juhlitaan-tanaan
-- Heinolan Prisma: https://hameenmaa.fi/palvelut/prisma/heinola (ei aktiivinen myymälä tässä tarkistuksessa).
-- Kaikkien lisättyjen kohteiden yksilölliset lähteet: [paijat-hame-palvelut.json](paijat-hame-palvelut.json).
+- Heinolan Prisma: https://hameenmaa.fi/palvelut/prisma/heinola ja https://www.s-kaupat.fi/myymala/prisma-heinola/726823796 (ketjun myymälähauissa suljettu).

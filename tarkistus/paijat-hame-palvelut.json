@@ -1,28 +1,34 @@
 {
   "date": "2026-12-31",
-  "status": "osittain tarkistettu",
+  "status": "Kauppa- ja apteekkiryhmä: verkkotarkistus tehty; yksittäiset epävarmuudet dokumentoitu. Muut ryhmät kesken.",
   "municipalities": {
     "asikkala": {
       "name": "Asikkala",
-      "pending": "S-marketin WC, vesipiste, lataus ja muut matkailijan asiointipalvelut tarkennetaan. Kalkkisten palvelupiste on lisätty.",
+      "pending": "S-marketin sähköautolataus vahvistettu; WC:n ja vesipisteen saatavuutta ei ole vahvistettu, joten niitä ei luvata. Muiden ostosliikkeiden kattavuus tarkistetaan myöhemmässä ryhmässä.",
       "services": [
         {
           "name": "S-market Vääksy",
           "address": "Koulumestarintie 8, 17200 Vääksy",
           "url": "https://www.s-kaupat.fi/myymala/s-market-vaaksy/726329489",
-          "description": "Ruokakauppa; samassa kiinteistössä Asikkalan apteekki.",
-          "phone": "",
+          "description": "Ruokakauppa, sähköauton ABC-lataus; samassa kiinteistössä Asikkalan apteekki.",
+          "phone": "03 871 5611",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "extraSources": [
+            "https://www.abcasemat.fi/asemat/abc-lataus-s-market-vaaksy-0122628/latausasema-latauspisteet"
+          ],
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Supermarket Vääksy",
           "address": "Maakaupantie 1, 17200 Vääksy",
           "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-vaaksy",
           "description": "Ruokakauppa ja herkkutori",
-          "phone": "",
+          "phone": "03-882550",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-supermarket-vaaksy/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Lampinen",
@@ -31,7 +37,8 @@
           "description": "Kyläkauppa, Postin palvelupiste, polttonesteautomaatti, käteisnosto, Sysmän apteekin palvelupiste ja runsaasti pysäköintitilaa.",
           "phone": "044 774 4340",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Asikkalan apteekki",
@@ -40,7 +47,8 @@
           "description": "Apteekki S-marketin yhteydessä",
           "phone": "03 874 800",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Tokmanni Vääksy",
@@ -49,7 +57,8 @@
           "description": "Kodin ja matkailun tarvikkeita",
           "phone": "",
           "category": "muu",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Alko Asikkala Vääksy",
@@ -58,158 +67,192 @@
           "description": "Alko",
           "phone": "",
           "category": "muu",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sysmän apteekin palvelupiste – Kalkkinen",
           "address": "Siltatie 2, 17240 Kalkkinen",
           "url": "https://www.sysmanapteekki.fi/palvelut",
           "description": "Apteekin palvelupiste K-Market Lampisessa (ei täyden palvelun apteekki).",
-          "phone": "",
+          "phone": "044 774 4340",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty"
     },
     "hartola": {
       "name": "Hartola",
-      "pending": "Vehkalahden Kaupan ja Vuorenkylänvalinnan ajankohtainen toiminta ja aukiolo vahvistettava suoraan.",
+      "pending": "Vehkalahden kaupalla kunnan lähde ja 11/2026 päivitetty hakemisto. Vuorenkylänvalinnan ajankohtainen toiminta ja aukiolo varmistettava soittamalla; julkisessa kortissa on tämä huomautus.",
       "services": [
         {
           "name": "S-market Hartola",
           "address": "Keskustie 50, 19600 Hartola",
           "url": "https://www.s-kaupat.fi/myymala/s-market-hartola/501888333",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 871 3211",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
-          "name": "Vehkalahden Kauppa",
+          "name": "Vehkalahden Kauppa – Tarmo Lähikauppa",
           "address": "Koitintie 1239, 19540 Koitti",
           "url": "https://hartola.fi/tyo-ja-yrittaminen/paikalliset-yritykset/kauppa-ja-huoltopalvelut/",
-          "description": "Kyläkauppa; tiedot kunnan yrityshakemistosta. Soita aukioloajasta.",
+          "description": "Koitin kyläkauppa: ruoka- ja päivittäistavarat, kalastustarvikkeita ja nestekaasua. Samassa yhteydessä Koitin Kuppila. Soita aukioloajasta.",
           "phone": "03 716 9154",
           "category": "kauppa",
           "checked": "2026-12-31",
-          "status": "kunnan hakemisto; toiminta ja aukiolo tarkennettava",
-          "linkLabel": "Yhteystiedot"
+          "status": "kunnan hakemisto ja marraskuussa 2026 päivitetty yritystietosivu",
+          "linkLabel": "Yhteystiedot",
+          "extraSources": [
+            "https://www.cylex.fi/yritys/vehkalahden-kauppa-ky-10399519.html"
+          ]
         },
         {
           "name": "Vuorenkylänvalinta ja Peten Pub",
           "address": "Vuorenkyläntie 2101, 19850 Putkijärvi",
           "url": "https://hartola.fi/tyo-ja-yrittaminen/paikalliset-yritykset/kauppa-ja-huoltopalvelut/",
-          "description": "Kyläkauppa ja pub; tiedot kunnan yrityshakemistosta. Soita aukioloajasta.",
+          "description": "Kyläkauppa ja pub kunnan yrityshakemiston mukaan. Varmista ennen käyntiä puhelimitse, että kauppa on avoinna.",
           "phone": "03 716 0925",
           "category": "kauppa",
           "checked": "2026-12-31",
-          "status": "kunnan hakemisto; toiminta ja aukiolo tarkennettava",
-          "linkLabel": "Yhteystiedot"
+          "status": "vain kunnan hakemisto ja karttahakemisto; avoimuutta ei vahvistettu",
+          "linkLabel": "Yhteystiedot",
+          "extraSources": [
+            "https://mapcarta.com/fi/N282880616"
+          ]
         },
         {
           "name": "Neste Jari-Pekka Hartola",
           "address": "Yhdystie 2, 19600 Hartola",
           "url": "https://jari-pekka.fi/hartola/",
           "description": "Liikenneaseman myymälä",
-          "phone": "",
+          "phone": "0201 557 701",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Hartolan apteekki",
           "address": "Keskustie 52, 19600 Hartola",
-          "url": "https://www.hartolanapteekki.fi/",
+          "url": "https://suomalainenverkkoapteekki.fi/fi/contact",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 716 1205",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "extraSources": [
+            "https://www.suomi.fi/palvelut/palvelupiste/hartolan-apteekki-suomen-apteekkariliitto/1719cd22-78ff-4bfe-864b-06bffdfee692"
+          ],
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty; avoin kohde"
     },
     "heinola": {
       "name": "Heinola",
-      "pending": "Mahdolliset uudet ja muut pienkaupat; Prisma Heinola ei vielä ole avoinna.",
+      "pending": "Heinolan 3. apteekki, Rapakiven kyläkauppa ja Vierumäen apteekin palvelupiste lisätty. Prisma Heinola näkyy ketjun listassa suljettuna; avautuminen tarkistetaan myöhemmin.",
       "services": [
         {
           "name": "K-Citymarket Heinola",
           "address": "Hevossaarentie 1, 18100 Heinola",
           "url": "https://www.k-ruoka.fi/kauppa/k-citymarket-heinola",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0105385600",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-citymarket-heinola/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Heinolantori",
           "address": "Savontie 5, 18100 Heinola",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-heinolantori",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "044 2372142",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-heinolantori/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Kylätähti",
           "address": "Vanhatie 37, 18300 Heinola kk",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-kylatahti",
           "description": "Kirkonkylän ruokakauppa",
-          "phone": "",
+          "phone": "010 315 2150",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-kylatahti/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Tommola",
           "address": "Vuorikatu 2, 18130 Heinola",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-tommola",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0401699623",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-tommola/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Heinola",
           "address": "Kirkkokatu 13, 18100 Heinola",
           "url": "https://www.s-kaupat.fi/myymala/s-market-heinola/501890669",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 884 0012",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Heinoska",
           "address": "Siltakatu 31, 18100 Heinola",
           "url": "https://www.s-kaupat.fi/myymala/s-market-heinoska/532519410",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 876 4343",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Heinola KK",
           "address": "Marjoniementie 1, 18300 Heinola kk",
           "url": "https://www.s-kaupat.fi/myymala/sale-heinola-kk/708275227",
           "description": "Kirkonkylän ruokakauppa",
-          "phone": "",
+          "phone": "044 471 0779",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Jyränkö",
           "address": "Keskuskatu 26a, 18150 Heinola",
           "url": "https://www.s-kaupat.fi/myymala/sale-jyranko/708268602",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 823 5135",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Vierumäki",
           "address": "Vääksyntie 5, 19110 Vierumäki",
           "url": "https://www.s-kaupat.fi/myymala/sale-vierumaki/542854799",
-          "description": "Vierumäen ruokakauppa",
-          "phone": "",
+          "description": "Ruokakauppa; Heinolan Vanhan Apteekin palvelupiste.",
+          "phone": "03 875 1812",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "extraSources": [
+            "https://fimea.fi/documents/147152901/242514747/Toiminnassa%20olevat%20apteekkien%20palvelupisteet%20%284%29.pdf/87d8fd38-5e38-f795-1bc9-01f79db1fb5c?t=1772607276147#page=1"
+          ],
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lidl Heinola",
@@ -218,76 +261,127 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "ABC Heinola",
           "address": "Työmiehentie 33, 18200 Heinola",
           "url": "https://www.abcasemat.fi/asemat/abc-heinola-660962135/market",
           "description": "Liikenneaseman ruokakauppa",
-          "phone": "",
+          "phone": "044 078 2834",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Heila",
           "address": "Työmiehentie 35, 18200 Heinola",
           "url": "https://heilan.fi/yhteystiedot/",
-          "description": "Lähiruokamyymälä ja ravintola, tilava pysäköintialue",
-          "phone": "",
-          "category": "kauppa",
-          "checked": "2026-12-31"
+          "description": "Lähiruokatori ja myymälä: paikallista ruokaa, liha- ja kalatuotteita.",
+          "phone": "050 365 2775",
+          "category": "erikois",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Heinolan Vanha Apteekki",
           "address": "Kirkkokatu 15, 18100 Heinola",
           "url": "https://www.heinolanvanhaapteekki.fi/",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 875 030",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Heinolan Keskusapteekki",
           "address": "Savontie 7, 18100 Heinola",
-          "url": "https://heinolankeskusapteekki.fi/yhteystiedot",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/heinolan-keskusapteekki-suomen-apteekkariliitto/f5160c1a-26a2-4456-9444-271b08383ccc",
           "description": "Kauppakeskus Poppelissa",
-          "phone": "",
+          "phone": "03 874 130",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "Rapakiven kyläkauppa",
+          "address": "Viilajärventie 253, 18300 Heinola",
+          "url": "https://www.rapakivi.fi/kylakauppa",
+          "description": "Hirvisalon kyläkauppa Villa Rapakiven yhteydessä. Tarvittaessa soita, jos kaupassa ei ole henkilökuntaa.",
+          "phone": "050 514 9025",
+          "category": "kauppa",
+          "extraSources": [
+            "https://www.rapakivi.fi/contact"
+          ],
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "Heinolan 3. apteekki",
+          "address": "Työmiehentie 33, 18200 Heinola",
+          "url": "https://www.heinolankkapteekki.fi/yhteystiedot",
+          "description": "Apteekki Vuohkallion ABC-asemalla.",
+          "phone": "050 518 9936",
+          "category": "apteekki",
+          "extraSources": [
+            "https://www.suomi.fi/palvelut/palvelupiste/heinolan-3-apteekki-suomen-apteekkariliitto/813de72c-885e-42e1-ac35-0bf9b9eb8c67"
+          ],
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "Vierumäen apteekin palvelupiste",
+          "address": "Vääksyntie 5, 19110 Vierumäki",
+          "url": "https://www.s-kaupat.fi/myymala/sale-vierumaki/542854799",
+          "description": "Heinolan Vanhan Apteekin palvelupiste Sale Vierumäessä. Ei täyden palvelun apteekki.",
+          "phone": "03 875 1812",
+          "category": "apteekki",
+          "extraSources": [
+            "https://fimea.fi/documents/147152901/242514747/Toiminnassa%20olevat%20apteekkien%20palvelupisteet%20%284%29.pdf/87d8fd38-5e38-f795-1bc9-01f79db1fb5c?t=1772607276147#page=1"
+          ],
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty"
     },
     "hollola": {
       "name": "Hollola",
-      "pending": "Mahdolliset pienet kylä- ja lähikaupat sekä toimipaikkojen tilanne.",
+      "pending": "Koskikartanon omat lähteet ja kunnan kuvaus tarkistettu; pääapteekki ja Hämeenkosken sivuapteekki mukana.",
       "services": [
         {
           "name": "Prisma Hollola",
           "address": "Kansankatu 8, 15870 Hollola",
           "url": "https://www.s-kaupat.fi/myymala/prisma-hollola/708269170",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 813 0700",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Supermarket Hollola",
           "address": "Tarmontie 7, 15860 Hollola",
           "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-hollola/yhteystiedot",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "044 777 3406",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-supermarket-hollola/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Soramäki",
           "address": "Tiilikankaantie 1, 15880 Hollola",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-soramaki",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "020 700 2675",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-soramaki/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lidl Hollola",
@@ -296,129 +390,162 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Hollola",
           "address": "Rantatie 946, 16710 Hollola kk",
           "url": "https://www.s-kaupat.fi/myymala/sale-hollola/501276489",
           "description": "Kirkonkylän ruokakauppa",
-          "phone": "",
+          "phone": "03 873 8711",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Kukkila",
           "address": "Tervamäentie 2, 15270 Kukkila",
           "url": "https://www.s-kaupat.fi/myymala/sale-kukkila/629894882",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 877 4111",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Hämeenkoski",
           "address": "Keskustie 16, 16800 Hämeenkoski",
           "url": "https://www.s-kaupat.fi/myymala/sale-hameenkoski/501285043",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 823 5136",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "M-Market Koskikartano",
           "address": "Tampereentie 632, 16800 Hämeenkoski",
           "url": "https://www.koskikartano.fi/",
-          "description": "Ruokakauppa ja ravintola valtatie 12:n varrella",
-          "phone": "",
+          "description": "Ruokakauppa ja ravintola; Posti, Matkahuolto ja Nosto-automaatti.",
+          "phone": "03 751 1499",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "extraSources": [
+            "https://hollola.fi/yrityksille/yritystarinat/koskikartano-heile-oy/"
+          ],
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Hollolan apteekki",
           "address": "Kansankatu 8, 15870 Hollola",
           "url": "https://hollolanapteekki.fi/fi/contact",
           "description": "Apteekki Prisma-keskuksessa",
-          "phone": "",
+          "phone": "03 878 610",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Hämeenkosken sivuapteekki",
           "address": "Keskustie 29, 16800 Hämeenkoski",
-          "url": "https://www.salpausselanapteekki.fi/",
+          "url": "https://avainapteekit.fi/apteekit/salpausselan-apteekki",
           "description": "Sivuapteekki",
-          "phone": "03 764 1116",
+          "phone": "03 7641 116",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty"
     },
     "iitti": {
       "name": "Iitti",
-      "pending": "Vuolenkosken uusi toimija ja kesän 2027 aukiolo vahvistettava.",
+      "pending": "M-Vuolenkosken nykyinen puhelin vahvistettu M-ketjun hakemistosta; vanha kyläsivu mainitsee apteekin toimipisteen mutta sitä ei ole Fimean 4.3.2026 luettelossa eikä tuoreessa apteekin omassa kuvauksessa, ei lisätty aktiivisena. Iitin Maatilatori lisätty.",
       "services": [
         {
           "name": "S-market Kausala",
           "address": "Kauppakatu 13, 47400 Kausala",
           "url": "https://www.s-kaupat.fi/myymala/s-market-kausala/726171826",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "010 762 4460",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Tiltuntori",
           "address": "Merrankuja 2, 47400 Kausala",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-tiltuntori/yhteystiedot",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "05-5353880",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-tiltuntori/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "ABC Kausala Iitti",
           "address": "Hallitie 1, 47400 Kausala",
           "url": "https://www.s-kaupat.fi/myymala/abc-kausala-iitti/503218182",
           "description": "Liikenneaseman myymälä",
-          "phone": "",
-          "category": "kauppa",
-          "checked": "2026-12-31"
-        },
-        {
-          "name": "Vuolenkosken M-kyläkauppa",
-          "address": "Vuolenkoskentie 1471, 19160 Huutotöyry",
-          "url": "https://www.vuolenkoski.fi/fi/yrittajat/vuolenkoskenmkylakauppa",
-          "description": "Kyläkauppa kyläkeskuksessa",
-          "phone": "",
+          "phone": "010 762 4940",
           "category": "kauppa",
           "checked": "2026-12-31",
-          "status": "kylän sivu; nykyinen toimija ja aukiolo tarkennettava",
-          "linkLabel": "Yhteystiedot"
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "M-Vuolenkoski",
+          "address": "Vuolenkoskentie 1471, 19160 Huutotöyry",
+          "url": "https://www.m-ketju.fi/",
+          "description": "Kyläkauppa kyläkeskuksessa. Kaupan nykyiset yhteystiedot ja aukioloajat M-ketjun myymälähaussa.",
+          "phone": "041 311 7258",
+          "category": "kauppa",
+          "checked": "2026-12-31",
+          "status": "nykyinen ketjun myymälähakemisto",
+          "linkLabel": "Aukioloajat ja palvelut",
+          "extraSources": [
+            "https://www.vuolenkoski.com/fi/kyla/sisasivu"
+          ]
         },
         {
           "name": "Kausalan apteekki",
           "address": "Kauppakatu 13, 47400 Kausala",
           "url": "https://www.kausalanapteekki.fi/",
           "description": "Apteekki S-marketin yhteydessä",
-          "phone": "",
+          "phone": "05 326 1102",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "Iitin Maatilatori",
+          "address": "Kymenrannantie 1, 47400 Kausala",
+          "url": "https://www.iitinmaatilatori.fi/otayhteytta",
+          "description": "Lähiruokamyymälä ja kahvila.",
+          "phone": "0400 721 202",
+          "category": "erikois",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty; avoin kohde"
     },
     "karkola": {
       "name": "Kärkölä",
-      "pending": "Mahdolliset muut pien- ja kyläkaupat.",
+      "pending": "S-market Järvelä ja Kärkölän apteekki tarkistettu palveluntarjoajilta; muita kyläkauppoja ei löytynyt julkisista lähteistä.",
       "services": [
         {
           "name": "S-market Järvelä",
           "address": "Ruukintie 1, 16600 Järvelä",
           "url": "https://www.s-kaupat.fi/myymala/s-market-jarvela/634973432",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 873 0912",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Kärkölän apteekki",
@@ -427,40 +554,48 @@
           "description": "Apteekki",
           "phone": "",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty"
     },
     "orimattila": {
       "name": "Orimattila",
-      "pending": "Pienkauppojen ja kyläkauppojen kattavuus; vanha S-market on korvattu Prismalla.",
+      "pending": "Prisma, K-Supermarket, K-Market Kärrytie, Lidl ja Sale Artjärvi vahvistettu; molemmat apteekit tarkistettu.",
       "services": [
         {
           "name": "Prisma Orimattila",
           "address": "Erkontie 16, 16300 Orimattila",
           "url": "https://www.s-kaupat.fi/myymala/prisma-orimattila/726544075",
           "description": "Ruoka- ja käyttötavarakauppa",
-          "phone": "",
+          "phone": "03 875 8512",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Supermarket Orimattila",
           "address": "Käkeläntie 3, 16300 Orimattila",
           "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-orimattila",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0443636832",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-supermarket-orimattila/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Kärrytie",
           "address": "Kärrytie 6, 16300 Orimattila",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-karrytie",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0449012178",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-karrytie/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lidl Orimattila",
@@ -469,241 +604,295 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Artjärvi",
           "address": "Pajatie 2, 16200 Artjärvi",
           "url": "https://www.s-kaupat.fi/myymala/sale-artjarvi/666706346",
           "description": "Artjärven ruokakauppa",
-          "phone": "",
+          "phone": "03 872 0712",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Orimattilan apteekki",
           "address": "Erkontie 16, 16300 Orimattila",
           "url": "https://www.orimattilanapteekki.fi/Aukioloajat-ja-yhteystiedot",
           "description": "Apteekki Prisman yhteydessä",
-          "phone": "",
+          "phone": "03 887 430",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Artjärven sivuapteekki",
           "address": "Salmelantie 2, 16200 Artjärvi",
           "url": "https://www.orimattilanapteekki.fi/Aukioloajat-ja-yhteystiedot",
           "description": "Sivuapteekki",
-          "phone": "",
+          "phone": "044 978 4338",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty"
     },
     "padasjoki": {
       "name": "Padasjoki",
-      "pending": "Varmista kylien mahdolliset kausikaupat; suljettu K-Market Ruokapata poistettu.",
+      "pending": "Auttoisten kyläkauppa lisätty omalta sivulta. K-Market Ruokapata poistettu aiemmin sulkemisen takia.",
       "services": [
         {
           "name": "S-market Padasjoki",
           "address": "Kauppatie 2, 17500 Padasjoki",
           "url": "https://www.s-kaupat.fi/myymala/s-market-padasjoki/613764216",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 874 3112",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "ABC Padasjoki",
           "address": "Tauluntie 124, 17500 Padasjoki",
           "url": "https://www.abcasemat.fi/asemat/abc-padasjoki-552111569/market",
           "description": "Liikenneaseman ruokakauppa",
-          "phone": "",
+          "phone": "03 551 3440",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Padasjoen apteekki",
           "address": "Kauppatie 2, 17500 Padasjoki",
           "url": "https://www.padasjoenapteekki.fi/yhteystiedot",
           "description": "Apteekki S-marketin yhteydessä",
-          "phone": "",
+          "phone": "03 551 2342",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "Auttoisten kyläkauppa – Kievari Aijakka",
+          "address": "Kylänraitti 22, 17610 Auttoinen",
+          "url": "https://aijakka.fi/kylakauppa/",
+          "description": "Ruoka- ja lähituotteita kyläkaupassa kievarin yhteydessä.",
+          "phone": "03 556 5214",
+          "category": "kauppa",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty"
     },
     "sysma": {
       "name": "Sysmä",
-      "pending": "Onkiniemen Rantarysän nykyistä toimintaa ei varmistettu; ei lisätty toimivana.",
+      "pending": "S-market, K-Supermarket, apteekki tarkistettu. Onkiniemen Rantarysästä ei löytynyt tuoretta vahvistusta ruokakauppana; ei lisätty toimivana.",
       "services": [
         {
           "name": "S-market Sysmä",
           "address": "Särkilahdentie 3, 19700 Sysmä",
           "url": "https://www.s-kaupat.fi/myymala/s-market-sysma/511781270",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 871 3125",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Supermarket Suvituuli",
           "address": "Särkilahdentie 4, 19700 Sysmä",
           "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-suvituuli",
           "description": "Ruokakauppa ja herkkutori",
-          "phone": "",
+          "phone": "03-873670",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-supermarket-suvituuli/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sysmän apteekki",
           "address": "Särkilahdentie 4, 19700 Sysmä",
           "url": "https://www.sysmanapteekki.fi/yhteystiedot",
           "description": "Apteekki K-Supermarket Suvituulen yhteydessä",
-          "phone": "",
+          "phone": "03 876 370",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty; avoin kohde"
     },
     "lahti": {
       "name": "Lahti",
-      "pending": "Vertaa lista vielä virallisiin ketjujen ja apteekkien hakuihin sekä itsenäisiin lähikauppoihin.",
+      "pending": "K-Supermarket Hyppyri, ABC Kivimaa ja Ydin Apteekki lisätty. Apteekit verrattu Apteekkariliiton 1. ja 2. hakusivuun sekä YA:n ja Nastolan erillisiin lähteisiin. Ydin Apteekin osoitteessa vanha ristiriitainen Suomi.fi-tieto; käytetty tuoreempaa apteekkihakua. S-market Villähteen kadunumero tarkennettu Postin ja asuinalueen lähteillä. Furat, Siamtori ja Alanya lisätty. Pienet sesonki- ja erikoisliikkeet eivät ole aukottomasti todennettavissa.",
       "services": [
         {
           "name": "K-Citymarket Lahti Paavola",
           "address": "Kauppakatu 16, 15140 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-citymarket-lahti-paavola",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0105379300",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-citymarket-lahti-paavola/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Citymarket Lahti Laune",
           "address": "Ajokatu 53, 15500 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-citymarket-lahti-laune",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0105386100",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-citymarket-lahti-laune/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Prisma Syke",
           "address": "Kauppakatu 18, 15140 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/prisma-syke/726170469",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 823 5130",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Prisma Laune",
           "address": "Ajokatu 83, 15610 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/prisma-laune/590784096",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 813 0344",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Prisma Holma",
           "address": "Johanneksenkatu 4, 15240 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/prisma-holma-lahti/666709282",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 84200",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Supermarket Nastola",
           "address": "Muurarintie 3, 15550 Nastola",
           "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-nastola",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03-874580",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-supermarket-nastola/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Supermarket Ahtiala",
           "address": "Alasenkatu 1, 15300 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-ahtiala",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0405934748",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-supermarket-ahtiala/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Supermarket Okeroinen",
           "address": "Hennalankatu 5, 15810 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-okeroinen",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "044 777 2233",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-supermarket-okeroinen/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Rautatienkatu",
           "address": "Rautatienkatu 9, 15100 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-rautatienkatu/aukioloajat",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "+358401898080",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-rautatienkatu/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Huovilankatu",
           "address": "Huovilankatu 1, 15100 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-huovilankatu",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "+358401699644",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-huovilankatu/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Liipola",
           "address": "Eteläinen Liipolankatu 9, 15500 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-liipola",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0449842499",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-liipola/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Sipurantie",
           "address": "Päivänsäteenkatu 2, 15320 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-sipurantie",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "044 771 2700",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-sipurantie/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Kartano",
           "address": "Lahdenkatu 2, 15110 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-kartano",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "040 5530935",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-kartano/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Saksala",
           "address": "Saarnikatu 3, 15520 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-saksala",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "0413193418",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-saksala/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Möysä",
           "address": "Karjalankatu 43, 15150 Lahti",
           "url": "https://www.k-ruoka.fi/kauppa/k-market-moysa",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "020 700 6130",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-market-moysa/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Market Kivistönmäki",
@@ -712,160 +901,184 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Ahtiala",
           "address": "Alasenkatu 3, 15300 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-ahtiala/649122447",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 878 5811",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Ankkuri",
           "address": "Ankkurikatu 1, 15140 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-ankkuri/660869439",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 883 580",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Hennala",
           "address": "Helsingintie 126, 15700 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-hennala/516081759",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 813 1262",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Jalkaranta",
           "address": "Vuorisenkatu 4, 15950 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-jalkaranta/516923117",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 878 3811",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Kiveriö",
           "address": "Kiveriönkatu 32, 15200 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-kiverio/542864418",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 884 9412",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Mascot",
           "address": "Vapaudenkatu 3, 15110 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-mascot/519901540",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 882 6423",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Metsäkangas",
           "address": "Petsamonkatu 9, 15830 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-metsakangas/660914672",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "044 743 3383",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Mukkula",
           "address": "Ritaniemenkatu 7–9, 15240 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-mukkula/550679518",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "020 792 5900",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Nastola",
           "address": "Rakokiventie 19, 15550 Nastola",
           "url": "https://www.s-kaupat.fi/myymala/s-market-nastola/542863444",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 823 5138",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Renkomäki",
           "address": "Simolanmutka 1, 15680 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-renkomaki/603116583",
-          "description": "Ruokakauppa",
-          "phone": "",
+          "description": "Ruokakauppa ABC Renkomäen yhteydessä.",
+          "phone": "03 813 0613",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "extraSources": [
+            "https://www.abcasemat.fi/asemat/abc-renkomaki-lahti-584213326/market"
+          ],
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Sokos Lahti",
           "address": "Aleksanterinkatu 19–21, 15110 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-sokos-lahti/590783601",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "044 471 0515",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Tonttila",
           "address": "Heinolan Vanhatie 25, 15170 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/s-market-tonttila/685848772",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 872 1510",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "S-market Villähde Nastola",
-          "address": "Kauppakaari, 15560 Nastola",
+          "address": "Kauppakaari 4, 15560 Nastola",
           "url": "https://www.s-kaupat.fi/myymala/s-market-villahde-nastola/708269410",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "044 713 0378",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "extraSources": [
+            "https://www.posti.fi/palvelupisteet-kartalla/postin-ulkoautomaatti-s-market-villahde"
+          ],
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Ersta",
           "address": "Villähteentie 501, 15540 Villähde",
           "url": "https://www.s-kaupat.fi/myymala/sale-ersta/725903139",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 756 3223",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Metsäpelto",
           "address": "Heinlammintie 29, 15210 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/sale-metsapelto/685846750",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "044 742 0271",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Nastola",
           "address": "Kukkastie 33, 15560 Nastola",
           "url": "https://www.s-kaupat.fi/myymala/sale-nastola/517602306",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 884 8712",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Sale Okeroinen",
           "address": "Kiekkokatu 4, 15800 Lahti",
           "url": "https://www.s-kaupat.fi/myymala/sale-okeroinen/697946770",
           "description": "Ruokakauppa",
-          "phone": "",
+          "phone": "03 871 6110",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lidl Kivistönkatu",
@@ -874,7 +1087,8 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lidl Vapaudenkatu",
@@ -883,7 +1097,8 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lidl Laune",
@@ -892,7 +1107,8 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lidl Villähde",
@@ -901,7 +1117,8 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lidl Karisto",
@@ -910,151 +1127,168 @@
           "description": "Ruokakauppa",
           "phone": "",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "ABC Nastola",
           "address": "Majakkatie 2, 15540 Villähde",
           "url": "https://www.s-kaupat.fi/myymala/abc-nastola/590786117",
           "description": "Liikenneaseman myymälä",
-          "phone": "",
+          "phone": "050 540 1532",
           "category": "kauppa",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "R Market Lahti",
           "address": "Ajokatu 81, 15500 Lahti",
           "url": "https://www.rmarket.fi/lahti",
-          "description": "Ruokakauppa",
-          "phone": "",
-          "category": "kauppa",
-          "checked": "2026-12-31"
+          "description": "Kansainvälinen elintarvikemyymälä Launeella.",
+          "phone": "044 482 2870",
+          "category": "erikois",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lahden Keskusapteekki",
           "address": "Mariankatu 12, 15110 Lahti",
           "url": "https://www.lahdenkeskusapteekki.fi/",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 782 2020",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Yliopiston Apteekki Lahti",
           "address": "Aleksanterinkatu 13, 15110 Lahti",
-          "url": "https://www.yliopistonapteekki.fi/yhteystiedot/lahti",
+          "url": "https://www.yliopistonapteekki.fi//yhteystiedot/lahti",
           "description": "Apteekki",
           "phone": "",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Apteekki Trio",
           "address": "Aleksanterinkatu 18, 15140 Lahti",
           "url": "https://www.apteekkitrio.fi/",
           "description": "Apteekki kauppakeskus Triossa",
-          "phone": "",
+          "phone": "03 884 210",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lähiapteekki Syke",
           "address": "Kauppakatu 18, 15140 Lahti",
-          "url": "https://www.etuapteekki.fi/",
+          "url": "https://lahiapteekkisyke.fi/yhteystiedot/",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 882 960",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Apila Apteekki",
           "address": "Ajokatu 83, 15500 Lahti",
           "url": "https://www.apilaapteekki.fi/",
           "description": "Apteekki Launeen Prismassa",
-          "phone": "",
+          "phone": "03 876 220",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Launeen apteekki",
           "address": "Ajokatu 53, 15500 Lahti",
           "url": "https://launeenapteekki.fi/",
           "description": "Apteekki K-Citymarket Launeessa",
-          "phone": "",
+          "phone": "03 781 7155",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Ahtialan apteekki",
           "address": "Alasenkatu 1, 15300 Lahti",
           "url": "https://ahtialanapteekki.fi/",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 410 90 900",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Holman apteekki",
           "address": "Johanneksenkatu 4, 15240 Lahti",
           "url": "https://holmanapteekki.fi/yhteystiedot/",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 877 680",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Mukkulan apteekki",
           "address": "Ritaniemenkatu 7–9, 15240 Lahti",
           "url": "https://www.mukkulanapteekki.fi/",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 875 960",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Salpausselän apteekki",
           "address": "Petsamonkatu 9, 15830 Lahti",
-          "url": "https://www.salpausselanapteekki.fi/",
+          "url": "https://avainapteekit.fi/apteekit/salpausselan-apteekki",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 753 4255",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Ilvesapteekki",
           "address": "Keskussairaalankatu 7, 15850 Lahti",
           "url": "https://www.ilvesapteekki.fi/",
           "description": "Apteekki Päijät-Hämeen keskussairaalan pääaulassa",
-          "phone": "",
+          "phone": "03 880 700",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Lähiapteekki Kiveriö",
           "address": "Kiveriönkatu 32, 15200 Lahti",
-          "url": "https://www.lahiapteekit.fi/apteekkihaku",
-          "description": "Apteekki",
-          "phone": "",
+          "url": "https://lahiapteekkisyke.fi/yhteystiedot/",
+          "description": "Sivuapteekki Kiveriössä.",
+          "phone": "03 882 9625",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Nastolan apteekki",
           "address": "Rakokiventie 19, 15550 Nastola",
           "url": "https://www.suomi.fi/palvelut/palvelupiste/nastolan-apteekki-suomen-apteekkariliitto/767b07fc-28cf-4598-9605-7502de322906",
           "description": "Apteekki",
-          "phone": "",
+          "phone": "03 762 1244",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Ykkösapteekki",
           "address": "Simolanmutka 1, 15680 Lahti",
           "url": "https://www.suomi.fi/palvelut/palvelupiste/ykkosapteekki-suomen-apteekkariliitto/9b84e2c0-57ff-4777-aaa9-d13172962f5e",
           "description": "Apteekki Renkomäen ABC-asemalla",
-          "phone": "",
+          "phone": "03 734 1188",
           "category": "apteekki",
-          "checked": "2026-12-31"
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "K-Citymarket Lahti Karisma",
@@ -1062,8 +1296,10 @@
           "url": "https://www.k-ruoka.fi/kauppa/k-citymarket-lahti-karisma",
           "description": "Ruokakauppa kauppakeskus Karismassa",
           "category": "kauppa",
-          "phone": "",
-          "checked": "2026-12-31"
+          "phone": "0105382600",
+          "checked": "2026-12-31",
+          "phoneSource": "https://www.k-ruoka.fi/kauppa/k-citymarket-lahti-karisma/yhteystiedot",
+          "status": "verkkolähteestä tarkistettu"
         },
         {
           "name": "Apteekki Karisma",
@@ -1072,9 +1308,77 @@
           "description": "Apteekki kauppakeskus Karismassa",
           "phone": "03 751 6909",
           "category": "apteekki",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "K-Supermarket Hyppyri",
+          "address": "Vahva-Jussin lenkki 2, 15700 Lahti",
+          "url": "https://www.k-ruoka.fi/kauppa/k-supermarket-hyppyri",
+          "description": "Ruokakauppa urheilukeskuksen lähellä, herkkutori.",
+          "phone": "02 622 0202",
+          "category": "kauppa",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "ABC Kivimaa Lahti",
+          "address": "Kiitokatu 2, 15210 Lahti",
+          "url": "https://www.abcasemat.fi/asemat/abc-kivimaa-lahti-708268362/market",
+          "description": "Liikenneaseman ruokamyymälä.",
+          "phone": "044 713 0591",
+          "category": "kauppa",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "Lahden Ydin Apteekki",
+          "address": "Hämeenkatu 20, 15110 Lahti",
+          "url": "https://www.apteekki.fi/apteekkihaku.html?q=lahti",
+          "description": "Apteekki Lahden keskustassa. Osoite Apteekkariliiton apteekkihaun mukaan.",
+          "phone": "010 371 7612",
+          "category": "apteekki",
+          "extraSources": [
+            "https://www.lahdenydinapteekki.fi/"
+          ],
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "Furat Market",
+          "address": "Vapaudenkatu 23, 15140 Lahti",
+          "url": "https://www.furatmarket.fi/",
+          "description": "Välimeren ja Lähi-idän elintarvikkeisiin erikoistunut ruokakauppa.",
+          "phone": "044 304 3002",
+          "category": "erikois",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
+        },
+        {
+          "name": "Siamtori",
+          "address": "Kaarikatu 4 C, 15100 Lahti",
+          "url": "https://www.findglocal.com/FI/Lahti/1657815624489615/Siamtori-Lahti",
+          "description": "Aasialainen elintarvikemyymälä. Soita aukioloajasta.",
+          "phone": "040 628 2699",
+          "category": "erikois",
+          "linkLabel": "Yhteystiedot",
+          "status": "vuoden 2026 julkaisut yrityksen sosiaalisen median peilissä",
           "checked": "2026-12-31"
+        },
+        {
+          "name": "Alanya Market Lahti",
+          "address": "Aleksanterinkatu 20, 15140 Lahti",
+          "url": "https://wolt.com/fi/fin/lahti/venue/alanya-market-lahti",
+          "description": "Kansainvälisten elintarvikkeiden erikoiskauppa.",
+          "phone": "",
+          "category": "erikois",
+          "linkLabel": "Valikoima ja lisätiedot",
+          "checked": "2026-12-31",
+          "status": "verkkolähteestä tarkistettu"
         }
-      ]
+      ],
+      "checked": "2026-12-31",
+      "status": "verkkokierros tehty"
     }
   }
 }
