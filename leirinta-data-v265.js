@@ -196,15 +196,17 @@
     "address": "Veikontie 13, 88610 Vuokatti",
     "website": "https://www.kattivankkuri.fi/",
     "openingStatus": "yearround",
-    "season": "Caravan-alue avoinna ympäri vuoden; 30.9.–31.5. vastaanotto Kattikeskuksella.",
+    "season": "Avoinna ympäri vuoden; kesän 2027 tarkat päivät varmistettava.",
     "description": "Vuokatin caravan-alue. Talvella ei ole säännöllistä alueisäntää. Vierailijat ilmoittautuvat Kattikeskuksella osoitteessa Ilkantie 8; tarkista ennen saapumista.",
     "phone": "+358 8 619 410",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v265.html?kohde=v265-sf-caravan-kattivankkuri",
     "map": "https://www.google.com/maps/search/?api=1&query=SF-Caravan%20Kattivankkuri%2C%20Veikontie%2013%2C%2088610%20Vuokatti",
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=SF-Caravan%20Kattivankkuri%2C%20Veikontie%2013%2C%2088610%20Vuokatti",
-    "region": "Kainuu"
+    "region": "Kainuu",
+    "openingChecked": "2026-12-31",
+    "openingSource": "https://www.kattivankkuri.fi/hinnasto/"
   },
   {
     "id": "v265-sfc-sautinkari",
@@ -296,17 +298,19 @@
     "name": "Ivalo River Camping",
     "city": "Inari",
     "address": "Kerttuojantie 1, 99800 Ivalo",
-    "website": "https://camping.fi/leirintaalueet-ja-lomakylat/ivalo-river-camping/",
+    "website": "https://www.ivalorivercamping.com/",
     "openingStatus": "yearround",
-    "season": "Avoinna 1.1.–31.12.2026; caravan-paikat käytössä ympäri vuoden.",
+    "season": "Avoinna ympäri vuoden, myös caravan-paikat.",
     "description": "Ivalojoen rannassa E75-tien varrella. Sähköistetyt caravan-paikat, ravintola ja huoltopalveluja.",
     "phone": "+358 400 395 046",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v265.html?kohde=v265-ivalo-river-camping",
     "map": "https://www.google.com/maps/search/?api=1&query=Ivalo%20River%20Camping%2C%20Kerttuojantie%201%2C%2099800%20Ivalo",
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=Ivalo%20River%20Camping%2C%20Kerttuojantie%201%2C%2099800%20Ivalo",
-    "region": "Lappi"
+    "region": "Lappi",
+    "openingSource": "https://www.ivalorivercamping.com/",
+    "openingChecked": "2026-12-31"
   },
   {
     "id": "v265-camping-tornio",
@@ -435,7 +439,9 @@
     if (match) {
       // Aukioloaika on tarkistettu nimenomaan camping-/caravan-paikalle.
       // Korjaa aiempi puuttuva tai epäselvä arvo, mutta säilytä olemassa oleva nimi ja linkki.
-      if (match.openingStatus !== 'yearround') {
+      if(extra.openingChecked==='2026-12-31'){
+        Object.assign(match,{openingStatus:extra.openingStatus,season:extra.season,openingChecked:extra.openingChecked,openingSource:extra.openingSource,checked:extra.checked,website:extra.website});
+      } else if (match.openingStatus !== 'yearround') {
         match.openingStatus = 'yearround';
         match.season = extra.season;
         match.checked = extra.checked;

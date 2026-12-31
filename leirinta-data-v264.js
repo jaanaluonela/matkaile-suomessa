@@ -121,14 +121,16 @@
     "address": "Poroholmantie 8, 26100 Rauma",
     "website": "https://www.poroholma.fi/fi/paikkavaraukset",
     "openingStatus": "seasonal",
-    "season": "Kesäkausi 1.5.–1.10.2026",
+    "season": "Kesäkausi – vuoden 2027 päivämäärät varmistettava",
     "description": "Rauman merenrannassa sijaitseva lomakeskus, jossa on caravan- ja telttapaikkoja sekä huoltopalveluja. Paikat jaetaan saapumisjärjestyksessä, eikä matkailuajoneuvopaikkoja varata ennakkoon.",
     "phone": "+358 2 533 5522",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v264.html?kohde=v264-poroholma",
     "map": "https://www.google.com/maps/search/?api=1&query=Poroholman%20Lomakeskus%20%E2%80%93%20Caravan%2C%20Poroholmantie%208%2C%2026100%20Rauma",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Poroholman%20Lomakeskus%20%E2%80%93%20Caravan%2C%20Poroholmantie%208%2C%2026100%20Rauma"
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Poroholman%20Lomakeskus%20%E2%80%93%20Caravan%2C%20Poroholmantie%208%2C%2026100%20Rauma",
+    "openingSource": "https://www.poroholma.fi/fi/caravan-alue",
+    "openingChecked": "2026-12-31"
   },
   {
     "id": "v264-harmala",
@@ -137,14 +139,16 @@
     "address": "Leirintäkatu 8, 33900 Tampere",
     "website": "https://harmalacamping.fi/",
     "openingStatus": "seasonal",
-    "season": "Kesäkausi; 2026 päättynyt, avaus 13.5.2027",
-    "description": "Pyhäjärven rannalla Tampereella. Sähköistettyjä matkailuajoneuvopaikkoja ja teltta-alue sekä kesäisin ravintola ja saunapalveluja. Vuoden 2026 kausi on päättynyt.",
+    "season": "Avataan 13.5.2027",
+    "description": "Pyhäjärven rannalla Tampereella. Sähköistettyjä matkailuajoneuvopaikkoja ja teltta-alue sekä kesäisin ravintola ja saunapalveluja.",
     "phone": "+358 300 870 873",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v264.html?kohde=v264-harmala",
     "map": "https://www.google.com/maps/search/?api=1&query=Tampere%20Camping%20H%C3%A4rm%C3%A4l%C3%A4%2C%20Leirint%C3%A4katu%208%2C%2033900%20Tampere",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Tampere%20Camping%20H%C3%A4rm%C3%A4l%C3%A4%2C%20Leirint%C3%A4katu%208%2C%2033900%20Tampere"
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Tampere%20Camping%20H%C3%A4rm%C3%A4l%C3%A4%2C%20Leirint%C3%A4katu%208%2C%2033900%20Tampere",
+    "openingSource": "https://harmalacamping.fi/",
+    "openingChecked": "2026-12-31"
   },
   {
     "id": "v264-yyteri",
@@ -153,14 +157,16 @@
     "address": "Yyterinsantojentie 1, 28840 Pori",
     "website": "https://yytericamping.fi/yyteri/info/",
     "openingStatus": "unknown",
-    "season": "Aukiolo ja saapuminen varmistettava",
-    "description": "Leirintäalue Yyterin hiekkarannan vieressä. 28.9.2026 alkaen vastaanotto palvelee sopimuksen mukaan; matkailuajoneuvomajoittumiseen on myös omatoimikirjautuminen. Varmista huoltopalvelut ja varauksen ehdot.",
+    "season": "Vuoden 2027 varauskalenteri avoinna – tarkista saapuminen",
+    "description": "Leirintäalue Yyterin hiekkarannan vieressä. Vuoden 2027 varauskalenteri on avoinna. Varmista vastaanoton ja huoltopalvelujen aukiolo ennen saapumista.",
     "phone": "+358 300 870 876",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v264.html?kohde=v264-yyteri",
     "map": "https://www.google.com/maps/search/?api=1&query=Yyteri%20Resort%20%26%20Camping%2C%20Yyterinsantojentie%201%2C%2028840%20Pori",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Yyteri%20Resort%20%26%20Camping%2C%20Yyterinsantojentie%201%2C%2028840%20Pori"
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Yyteri%20Resort%20%26%20Camping%2C%20Yyterinsantojentie%201%2C%2028840%20Pori",
+    "openingSource": "https://yytericamping.fi/",
+    "openingChecked": "2026-12-31"
   },
   {
     "id": "v264-top-vaasa",
@@ -169,14 +175,16 @@
     "address": "Niemeläntie 1, 65170 Vaasa",
     "website": "https://www.tropiclandia.fi/topcamping/",
     "openingStatus": "seasonal",
-    "season": "15.5.–4.10.2026",
-    "description": "Vaskiluodon leirintäalue meren läheisyydessä. Matkailuajoneuvo- ja telttapaikkoja sekä leirintämökkejä. Vuoden 2026 ilmoitettu kausi päättyi 4.10.",
+    "season": "Kesäkausi – vuoden 2027 päivämäärät varmistettava",
+    "description": "Vaskiluodon leirintäalue meren läheisyydessä. Matkailuajoneuvo- ja telttapaikkoja sekä leirintämökkejä.",
     "phone": "+358 20 796 1255",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v264.html?kohde=v264-top-vaasa",
     "map": "https://www.google.com/maps/search/?api=1&query=Top%20Camping%20Vaasa%2C%20Niemel%C3%A4ntie%201%2C%2065170%20Vaasa",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Top%20Camping%20Vaasa%2C%20Niemel%C3%A4ntie%201%2C%2065170%20Vaasa"
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Top%20Camping%20Vaasa%2C%20Niemel%C3%A4ntie%201%2C%2065170%20Vaasa",
+    "openingSource": "https://www.tropiclandia.fi/topcamping/hinnasto-aukioloajat/",
+    "openingChecked": "2026-12-31"
   },
   {
     "id": "v264-naantali",
@@ -185,14 +193,16 @@
     "address": "Kopenkatu 20, 21100 Naantali",
     "website": "https://www.naantalicamping.fi/",
     "openingStatus": "seasonal",
-    "season": "Caravan-paikat 1.3.–30.11.2026; syksyllä omatoimivaraus",
+    "season": "Vuoden 2027 aukioloajat julkaistaan myöhemmin",
     "description": "Meren rannalla lähellä Naantalin keskustaa. Caravan- ja telttapaikkoja. Pääsesongin jälkeen omatoimikirjautuminen ja varattavat caravan-paikat, rajoitetut palvelut.",
     "phone": "+358 400 225 334",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v264.html?kohde=v264-naantali",
     "map": "https://www.google.com/maps/search/?api=1&query=Naantali%20Camping%2C%20Kopenkatu%2020%2C%2021100%20Naantali",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Naantali%20Camping%2C%20Kopenkatu%2020%2C%2021100%20Naantali"
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Naantali%20Camping%2C%20Kopenkatu%2020%2C%2021100%20Naantali",
+    "openingSource": "https://www.naantalicamping.fi/",
+    "openingChecked": "2026-12-31"
   },
   {
     "id": "v264-saloranta",
@@ -217,14 +227,16 @@
     "address": "Pursitie 1, 10600 Tammisaari",
     "website": "https://www.ek-camping.com/",
     "openingStatus": "seasonal",
-    "season": "Ilmoitettu kausi 1.4.–30.11.2026",
+    "season": "Kausiluonteinen – vuoden 2027 päivämäärät varmistettava",
     "description": "Tammisaaren Ormnäsin leirintäalue saaristomaisemissa lähellä Hagenin luonnonpuistoa. Asuntovaunu- ja telttapaikkoja sekä mökkejä. Tarkista loppusyksyn palvelut.",
     "phone": "+358 19 241 4434",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v264.html?kohde=v264-tammisaari",
     "map": "https://www.google.com/maps/search/?api=1&query=Tammisaari%20Camping%20Eken%C3%A4s%2C%20Pursitie%201%2C%2010600%20Tammisaari",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Tammisaari%20Camping%20Eken%C3%A4s%2C%20Pursitie%201%2C%2010600%20Tammisaari"
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Tammisaari%20Camping%20Eken%C3%A4s%2C%20Pursitie%201%2C%2010600%20Tammisaari",
+    "openingSource": "https://www.ek-camping.com/",
+    "openingChecked": "2026-12-31"
   },
   {
     "id": "v264-ahtari",
@@ -249,14 +261,16 @@
     "address": "Tuomipakkaintie 20, 85100 Kalajoki",
     "website": "https://topcampingkalajoki.fi/",
     "openingStatus": "seasonal",
-    "season": "Kesäkausi 15.5.–6.9.2026",
-    "description": "Kalajoen Hiekkasärkkien yhteydessä sijaitseva leirintäalue, jossa on matkailuajoneuvo- ja telttapaikkoja. Vuoden 2026 ilmoitettu kausi päättyi 6.9.",
+    "season": "14.5.–5.9.2027",
+    "description": "Kalajoen Hiekkasärkkien yhteydessä sijaitseva leirintäalue, jossa on matkailuajoneuvo- ja telttapaikkoja.",
     "phone": "+358 8 469 5200",
-    "checked": "2026-10-11",
+    "checked": "2026-12-31",
     "type": "camping",
     "url": "leirintakohde-v264.html?kohde=v264-kalajoki",
     "map": "https://www.google.com/maps/search/?api=1&query=Top%20Camping%20Kalajoki%2C%20Tuomipakkaintie%2020%2C%2085100%20Kalajoki",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Top%20Camping%20Kalajoki%2C%20Tuomipakkaintie%2020%2C%2085100%20Kalajoki"
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Top%20Camping%20Kalajoki%2C%20Tuomipakkaintie%2020%2C%2085100%20Kalajoki",
+    "openingSource": "https://topcampingkalajoki.fi/aukioloajat/",
+    "openingChecked": "2026-12-31"
   }
 ];
   const regions = {"Oulu": "Pohjois-Pohjanmaa", "Kotka": "Kymenlaakso", "Joensuu": "Pohjois-Karjala", "Hanko": "Uusimaa", "Jyväskylä": "Keski-Suomi", "Kokkola": "Keski-Pohjanmaa", "Kuopio": "Pohjois-Savo", "Rauma": "Satakunta", "Tampere": "Pirkanmaa", "Pori": "Satakunta", "Vaasa": "Pohjanmaa", "Naantali": "Varsinais-Suomi", "Raasepori": "Uusimaa", "Ähtäri": "Etelä-Pohjanmaa", "Kalajoki": "Pohjois-Pohjanmaa"};
@@ -275,7 +289,9 @@
     if(match){
       // Ei vaihdeta olemassa olevaa linkkiä tai nimeä. Lisätään vain vahvistettu aukiolostatus,
       // ellei vastaavaa tietoa jo ole.
-      if(!match.openingStatus && extra.openingStatus!=='unknown'){
+      if(extra.openingChecked==='2026-12-31'){
+        Object.assign(match,{openingStatus:extra.openingStatus,season:extra.season,description:extra.description,openingChecked:extra.openingChecked,openingSource:extra.openingSource,checked:extra.checked});
+      } else if(!match.openingStatus && extra.openingStatus!=='unknown'){
         match.openingStatus=extra.openingStatus;
         match.season=extra.season;
         match.checked=extra.checked;
