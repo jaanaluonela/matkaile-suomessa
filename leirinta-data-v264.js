@@ -255,23 +255,24 @@
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=%C3%84ht%C3%A4ri%20Camping%2C%20Karhunkierros%20229%2C%2063700%20%C3%84ht%C3%A4ri"
   },
   {
-    "id": "v264-kalajoki",
-    "name": "Top Camping Kalajoki",
-    "city": "Kalajoki",
-    "address": "Tuomipakkaintie 20, 85100 Kalajoki",
-    "website": "https://topcampingkalajoki.fi/",
-    "openingStatus": "seasonal",
-    "season": "14.5.–5.9.2027",
-    "description": "Kalajoen Hiekkasärkkien yhteydessä sijaitseva leirintäalue, jossa on matkailuajoneuvo- ja telttapaikkoja.",
-    "phone": "+358 8 469 5200",
-    "checked": "2026-12-31",
-    "type": "camping",
-    "url": "leirintakohde-v264.html?kohde=v264-kalajoki",
-    "map": "https://www.google.com/maps/search/?api=1&query=Top%20Camping%20Kalajoki%2C%20Tuomipakkaintie%2020%2C%2085100%20Kalajoki",
-    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Top%20Camping%20Kalajoki%2C%20Tuomipakkaintie%2020%2C%2085100%20Kalajoki",
-    "openingSource": "https://topcampingkalajoki.fi/aukioloajat/",
-    "openingChecked": "2026-12-31"
-  }
+  "id": "v264-kalajoki",
+  "name": "Top Camping Kalajoki",
+  "city": "Kalajoki",
+  "address": "Tuomipakkaintie 20, 85100 Kalajoki",
+  "website": "https://topcampingkalajoki.fi/",
+  "openingStatus": "seasonal",
+  "season": "14.5.–5.9.2027 (vastaanoton aukiolokausi)",
+  "description": "Kalajoen Hiekkasärkkien yhteydessä sijaitseva leirintäalue, jossa on matkailuajoneuvo- ja telttapaikkoja.",
+  "phone": "+358 8 469 5200",
+  "checked": "2026-12-31",
+  "type": "camping",
+  "url": "leirintakohde-v264.html?kohde=v264-kalajoki",
+  "map": "https://www.google.com/maps/search/?api=1&query=Top%20Camping%20Kalajoki%2C%20Tuomipakkaintie%2020%2C%2085100%20Kalajoki",
+  "navigate": "https://www.google.com/maps/dir/?api=1&destination=Top%20Camping%20Kalajoki%2C%20Tuomipakkaintie%2020%2C%2085100%20Kalajoki",
+  "openingSource": "https://topcampingkalajoki.fi/aukioloajat/",
+  "openingChecked": "2026-12-31",
+  "verifiedOpeningStatus": "seasonal"
+}
 ];
   const regions = {"Oulu": "Pohjois-Pohjanmaa", "Kotka": "Kymenlaakso", "Joensuu": "Pohjois-Karjala", "Hanko": "Uusimaa", "Jyväskylä": "Keski-Suomi", "Kokkola": "Keski-Pohjanmaa", "Kuopio": "Pohjois-Savo", "Rauma": "Satakunta", "Tampere": "Pirkanmaa", "Pori": "Satakunta", "Vaasa": "Pohjanmaa", "Naantali": "Varsinais-Suomi", "Raasepori": "Uusimaa", "Ähtäri": "Etelä-Pohjanmaa", "Kalajoki": "Pohjois-Pohjanmaa"};
   const list=window.caravanPlaces||(window.caravanPlaces=[]);
