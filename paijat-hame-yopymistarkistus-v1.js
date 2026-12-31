@@ -162,14 +162,15 @@
     "address": "Koskenniementie 66, 19600 Hartola",
     "website": "https://koskenniemi.com/camping/",
     "season": "Vuoden 2027 tarkat kausipäivät varmistettava.",
-    "description": "Leirintäalue Tainionvirran rannalla. Sähköpaikkoja ja monipuoliset huoltotilat.",
+    "description": "Leirintäalue Tainionvirran rannalla. Sähköpaikkoja, huoltotiloja ja kiinteiden säiliöiden tyhjennyspaikka.",
     "verifiedServices": [
       "electric",
       "wc",
       "shower",
       "laundry",
       "chemical",
-      "playground"
+      "playground",
+      "kitchen"
     ],
     "phone": "03 716 1135",
     "checked": "2026-12-31",
@@ -218,11 +219,15 @@
     "address": "Heinäsaarentie 101, 18100 Heinola",
     "website": "https://www.visitheinasaari.fi/yhteystiedot/",
     "season": "Suljettu 27.12.2026–4.2.2027, avataan 5.2.2027. Varaa etukäteen.",
-    "description": "Leirintäalue Ruotsalaisen rannalla lähellä keskustaa.",
+    "description": "Leirintäalue Ruotsalaisen rannalla lähellä keskustaa. Osa huoltorakennuksista käytössä kesäisin.",
     "verifiedServices": [
       "electric",
       "cottages",
-      "sauna"
+      "sauna",
+      "wc",
+      "shower",
+      "kitchen",
+      "chemical"
     ],
     "phone": "020 767 0241",
     "checked": "2026-12-31",
@@ -231,7 +236,9 @@
       "heinasaari",
       "heinasaaren"
     ],
-    "otherSources": [],
+    "otherSources": [
+      "https://www.visitheinasaari.fi/leirintaaluepalvelut/"
+    ],
     "townPath": "heinola",
     "openingStatus": "seasonal",
     "conditional": false,
@@ -399,7 +406,8 @@
       "laundry",
       "kitchen",
       "water",
-      "chemical"
+      "chemical",
+      "electric"
     ],
     "phone": "044 978 3822",
     "checked": "2026-12-31",
@@ -407,7 +415,9 @@
     "aliases": [
       "kangaslampi"
     ],
-    "otherSources": [],
+    "otherSources": [
+      "https://www.sfckeravaanari.fi/wordpress/hinnat/"
+    ],
     "townPath": "lahti",
     "openingStatus": "yearround",
     "conditional": false,
@@ -419,10 +429,12 @@
     "name": "Hennalan matkaparkki",
     "type": "park",
     "address": "Pataljoonankatu 3, 15700 Lahti",
-    "website": "https://app.matkaparkki.com/matkaparkit/nluOkg3TFpOufubuKQmD",
-    "season": "Tarkista varaus, sähkö ja lumitilanne.",
-    "description": "Pieni varattava matkaparkki kasarmialueella; sähköstä on ilmoituksia, mutta saatavuus varmistettava.",
-    "verifiedServices": [],
+    "website": "https://matkaparkki.com/matkaparkit/hennalan-matkaparkki-lahti/",
+    "season": "Tarkista varaus ja lumitilanne.",
+    "description": "Pieni varattava matkaparkki kasarmialueella; neljä sähköpaikkaa. Varmista saatavuus.",
+    "verifiedServices": [
+      "electric"
+    ],
     "phone": "",
     "checked": "2026-12-31",
     "region": "Päijät-Häme",
@@ -448,7 +460,10 @@
     "verifiedServices": [
       "sauna",
       "beach",
-      "cafe"
+      "cafe",
+      "electric",
+      "wc",
+      "shower"
     ],
     "phone": "044 237 9009",
     "checked": "2026-12-31",
@@ -457,7 +472,9 @@
       "herrasmanni",
       "herrasmannin"
     ],
-    "otherSources": [],
+    "otherSources": [
+      "https://www.huts.fi/suomi/paijat-hame/lahti/matkaparkit/herrasmannin-leirintaalue-karavaanipaikat-lahti"
+    ],
     "townPath": "lahti",
     "openingStatus": "seasonal",
     "conditional": false,
@@ -602,7 +619,11 @@
     "season": "Avoinna ympäri vuoden.",
     "description": "Päijänteen rannalla 200 vaunu- ja autopaikkaa.",
     "verifiedServices": [
-      "electric"
+      "electric",
+      "wc",
+      "shower",
+      "sauna",
+      "cafe"
     ],
     "phone": "",
     "checked": "2026-12-31",
@@ -610,7 +631,9 @@
     "aliases": [
       "mainiemi"
     ],
-    "otherSources": [],
+    "otherSources": [
+      "https://www.huts.fi/suomi/paijat-hame/padasjoki/matkaparkit/mainiemi-caravan-padasjoki"
+    ],
     "townPath": "padasjoki",
     "openingStatus": "yearround",
     "conditional": false,
@@ -652,13 +675,17 @@
     "address": "Huitilantie 3, 19700 Sysmä",
     "website": "https://campingsysma.fi/",
     "season": "Avoinna ympäri vuoden. Tarkista vastaanoton palveluajat.",
-    "description": "Päijänteen rannalla lähellä Sysmän keskustaa.",
+    "description": "Päijänteen rannalla lähellä Sysmän keskustaa. Sähkö- ja sähköttömiä paikkoja; osa suihku-, WC- ja keittiötiloista palvelee kesäkaudella.",
     "verifiedServices": [
       "cottages",
       "sauna",
       "beach",
       "playground",
-      "cafe"
+      "cafe",
+      "electric",
+      "wc",
+      "shower",
+      "kitchen"
     ],
     "phone": "044 974 9378",
     "checked": "2026-12-31",
@@ -667,7 +694,9 @@
       "camping sysma",
       "sysman camping"
     ],
-    "otherSources": [],
+    "otherSources": [
+      "https://campingsysma.fi/camping/"
+    ],
     "townPath": "sysma",
     "openingStatus": "yearround",
     "conditional": false,
