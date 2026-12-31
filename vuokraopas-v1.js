@@ -98,7 +98,7 @@ if(document.readyState==='complete')init();else window.addEventListener('load',i
 ['asiointi','Kaupat ja apteekit','M3 4h2l2 12h12l2-9H6 M9 21h.01 M18 21h.01'],
 ['camping','Leirintäalueet','M2 21 12 3l10 18H2 M8 21l4-8 4 8'],
 ['yopyminen','Matkaparkit','M3 17V5h13v6h3l3 4v2h-3 M7 17h8 M4 17h1 M6 8h6v5H6 M5 19h1 M17 19h1'],
-['karavaanari-huolto','Karavaanarin palvelut','M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z'],
+['karavaanari-huolto','Karavaanarin palvelut','M3 21h12 M5 21V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v16 M5 11h8 M13 13h2a2 2 0 0 1 2 2v3a2 2 0 0 0 4 0v-7l-4-4 M19 9v3h2'],
 ['helmet','Nähtävyydet ja museot','M3 9 12 3l9 6H3 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M3 21h18'],
 ['retket','Luonto ja kansallispuistot','M12 2 5 12h4l-5 7h16l-5-7h4L12 2 M12 19v3'],
 ['ruoka','Kahvilat ja ravintolat','M3 4v8h6V4 M6 12v10 M16 4v18 M16 4c5 2 5 8 0 9'],
