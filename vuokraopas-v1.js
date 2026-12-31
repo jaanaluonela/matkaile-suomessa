@@ -107,7 +107,7 @@ if(document.readyState==='complete')init();else window.addEventListener('load',i
 ['tapahtumat','Tapahtumat','M3 5h18v16H3z M3 10h18 M7 2v6 M17 2v6'],
 ['majoitus','Muu majoitus','M3 20V5 M3 16h18v4 M3 9h6v7 M9 11h12v5']
 ,
-['alueet','Kylät ja alueet','M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z M12 7a3 3 0 1 0 0 6a3 3 0 1 0 0-6z']
+['alueet','Kylät ja alueet','M12 21S5 14.5 5 10a7 7 0 1 1 14 0c0 4.5-7 11-7 11Z M12 7.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5Z']
 ];const aliases={kulttuuri:'helmet',historia:'helmet',culture:'helmet',palvelut:'ostokset',luonto:'retket',nature:'retket',matkaparkit:'yopyminen',caravan:'yopyminen',karavaani:'yopyminen',leirintaalueet:'camping'};
 function init(){
  const main=document.querySelector('main');
@@ -127,6 +127,7 @@ function init(){
   svg.classList.add('ms-guide-line-icon');
   if(!svg.hasAttribute('viewBox'))svg.setAttribute('viewBox','0 0 24 24');
   svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');
+  if(g[0]==='alueet'){svg.setAttribute('viewBox','0 0 24 24');svg.style.setProperty('overflow','visible','important');}
   const label=document.createElement('span');label.className='ms-guide-service-label';label.textContent=title;
   s.replaceChildren(svg,label);
   s.classList.add('ms-guide-service-heading');
