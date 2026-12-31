@@ -17,3 +17,16 @@ html body main :is(a,button,summary):focus-visible{outline:3px solid #438875;out
 html body main .ms-guide-line-icon{width:26px;height:26px;flex:none;vertical-align:middle;margin-right:10px;color:var(--ms-guide-green);fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 html body main .ms-guide-line-icon + span{vertical-align:middle}
 html body nav#ms-approved-nav a:nth-child(3) svg,html body #ms-unified-bottom a:nth-child(3) svg,html>#ms-unified-bottom a:nth-child(3) svg{color:#155246!important;stroke:#155246!important}
+
+/* Maakuntasivujen yhteinen, aakkosellinen kuntaluettelo. */
+html body.ms-guide-region main .ms334-municipalities{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+html body.ms-guide-region main .ms334-municipalities .ms334-municipality{flex-direction:row!important;align-items:center!important;text-align:left!important;justify-content:flex-start!important;gap:8px!important;padding:10px!important;min-height:64px!important;background:white!important;border:1px solid #d2e0d7!important;border-radius:14px!important}
+html body.ms-guide-region main .ms334-municipality img{width:32px!important;height:40px!important;object-fit:contain!important;flex:none!important}
+html body.ms-guide-region main .ms334-municipality strong{font:750 15px/1.2 system-ui!important;overflow-wrap:anywhere;hyphens:none!important}
+html body.ms-guide-region main .ms334-municipality .ms334-arrow{display:block!important;margin-left:auto;color:#155246}
+html body.ms-guide-region main .ms334-municipality[hidden]{display:none!important}
+html body.ms-guide-region main .ph-town-search{display:block!important;margin:12px 0!important}
+html body.ms-guide-region main .ph-town-search input{width:100%;min-height:48px;border:1px solid #d2e0d7;border-radius:14px;padding:10px 14px;background:white;font-size:16px}
+html body.ms-guide-region main #ph-toggle-towns{display:none!important}
+html body.ms-guide-region main .ms-guide-region-services{margin:18px 0;padding:14px;border:1px solid #d2e0d7;border-radius:14px;background:white}
+@media(min-width:700px){html body.ms-guide-region main .ms334-municipalities{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
