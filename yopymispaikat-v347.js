@@ -138,10 +138,10 @@
      const title=card.querySelector('h2')?.textContent||'';
      return index.map.get(url+'|'+title) || index.urls.get(url) || null;
    }
-   function typeName(place){return place?.type==='park'?'Matkaparkki':place?.type==='camping'?'Leirintäalue':'ℹ️ Yöpyminen vain sovittaessa';}
+   function typeName(place){return place?.alsoPark?'Leirintäalue / matkaparkki':place?.type==='park'?'Matkaparkki':place?.type==='camping'?'Leirintäalue':'ℹ️ Yöpyminen vain sovittaessa';}
    function annotate(card,place){
      if(!place)return;
-     card.dataset.stayType=place.type||'';
+     card.dataset.stayType=(kind==='park'&&place.alsoPark?'park':place.type)||'';
      let type=card.querySelector('.ms347-type');
      if(!type){type=document.createElement('span');type.className='ms347-type';card.prepend(type);}
      type.textContent=typeName(place);
@@ -170,7 +170,7 @@
      const buttons=card.querySelector('.buttons');
      for(const link of buttons?.querySelectorAll('a')||[]){
        if(!link.getAttribute('href')?.trim())link.remove();
-       else if(place.website&&link.textContent.includes('Omat sivut'))link.href=place.website;
+       else if(place.website&&(link.textContent.includes('Omat sivut')||link.textContent.includes('Kohteen tiedot'))){link.href=place.website;if(place.auditSource)link.textContent='Kohteen tiedot';}
      }
      if(buttons&&!buttons.children.length)buttons.remove();
      let info=card.querySelector('.ms347-facts');
@@ -181,7 +181,7 @@
      const price=String(place.priceText||'').trim();
      if(price&&!/^(oppaan hinnat eivät ole ajantasaisia|tarkista|ei tietoa)/i.test(price))snippets.push('Hinta: '+price);
      const known=servicesFor(place);
-     if(place.type==='park'&&address){
+     if((place.type==='park'||(place.alsoPark&&kind==='park'))&&address){
        const {available,detail}=parkElectric(place,known);
        const label=available===true?'⚡ Sähkö saatavilla':available===false?'Ei sähköä':'Sähköstä ei tietoa';
        let line=card.querySelector('.ms347-park-electric');
@@ -217,11 +217,11 @@
      for(const card of cards){
        const p=findCardPlace(card,index);
        if(p)annotate(card,p);
-       const kindOk=kind==='all'||p?.type===kind;
+       const kindOk=kind==='all'||p?.type===kind||(kind==='park'&&p?.alsoPark===true);
        const sfcOk=parkOnly||!sfc?.checked||isSfc(p);
        const yearOk=parkOnly||!year?.checked||Boolean(p && isYearRound(p));
        const text=norm([p?.name,p?.city,p?.region,p?.address,p?.description,p?.season,
-         p?.type==='park'?'matkaparkki':p?.type==='camping'?'leirintäalue':'sovittava yöpyminen',isSfc(p)?'SFC':''].join(' '));
+         p?.alsoPark?'leirintäalue matkaparkki':p?.type==='park'?'matkaparkki':p?.type==='camping'?'leirintäalue':'sovittava yöpyminen',isSfc(p)?'SFC':''].join(' '));
        const textOk=q.words.every(w=>text.includes(w));
        const services=servicesFor(p);
        const serviceOk=[...required].every(value=>services.has(value));
