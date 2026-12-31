@@ -4,3 +4,16 @@ a[href*="paivakirja.html" i],a[href*="omat-matkat.html" i],a[href*="suosikit.htm
 
 /* Erillinen Auto-opas kattaa auton käyttöohjeet. Vanha vinkkisivu säilyy, mutta ei päävalikoissa. */
 nav a[href*="karavaanarin-vinkit.html" i]{display:none!important;visibility:hidden!important}
+
+/* Yhteinen ulkoasupohja 2027 – ei muuta kohdetietoja, vaakunoita tai kuvia. */
+:root{--ms-guide-bg:#f1f7f3;--ms-guide-green:#155246;--ms-guide-border:#d2e0d7;--ms-guide-active:#e2eee8;--ms-guide-radius:18px;--ms-guide-font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+html body{background-color:var(--ms-guide-bg)!important;font-family:var(--ms-guide-font)!important}
+html body main :is(h1,h2,h3){font-family:var(--ms-guide-font)!important;color:var(--ms-guide-green);letter-spacing:-.025em}
+html body main :is(button,input,select,textarea){font-family:var(--ms-guide-font)!important}
+html body main :is(.pp-category,.ph-exp-card,.ms334-municipality,.ms480-card,.category-grid button){border-radius:var(--ms-guide-radius)!important;border-color:var(--ms-guide-border)!important;background-color:white;color:var(--ms-guide-green)}
+html body main .pp-category{background:white!important}
+html body main details:not(.extra-categories)>summary{font-family:var(--ms-guide-font)!important;color:var(--ms-guide-green);font-weight:750;cursor:pointer}
+html body main :is(a,button,summary):focus-visible{outline:3px solid #438875;outline-offset:3px}
+html body main .ms-guide-line-icon{width:26px;height:26px;flex:none;vertical-align:middle;margin-right:10px;color:var(--ms-guide-green);fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+html body main .ms-guide-line-icon + span{vertical-align:middle}
+html body nav#ms-approved-nav a:nth-child(3) svg,html body #ms-unified-bottom a:nth-child(3) svg,html>#ms-unified-bottom a:nth-child(3) svg{color:#155246!important;stroke:#155246!important}
