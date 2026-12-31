@@ -692,6 +692,8 @@ for(const r of rows){
  openings[id]={status:r.openingStatus,season:r.season};openings[url]=openings[id];
  for(const p of (window.msMatkaparkitV274||[])){if(isMatch(p,r)){Object.assign(p,patch,{id:p.id});openings[p.id]=openings[id];}}
 }
+const unverifiedLegacy=p=>(norm(p.city)==="hollola"&&norm(p.name)==="vesijarven matkaparkki")||(norm(p.city)==="heinola"&&norm(p.name)==="hameenniemi");
+for(const dataset of [list,window.msMatkaparkitV274])if(Array.isArray(dataset))for(let i=dataset.length-1;i>=0;i--)if(unverifiedLegacy(dataset[i]))dataset.splice(i,1);
 window.msPaijatHameStays=rows;
 window.msRefreshStayFilters?.();
 })();

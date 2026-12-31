@@ -641,5 +641,19 @@
     "Kärkölä: ei varmistettua yleisölle avointa leirintäaluetta tai matkaparkkia.",
     "Kalkkisten sataman paikkamäärä vaihtelee lähteissä.",
     "Varmistettavat kohteet on merkitty erikseen."
+  ],
+  "excludedLegacy": [
+    {
+      "city": "Hollola",
+      "name": "Vesijärven Matkaparkki",
+      "address": "Häyhdöntie 57",
+      "reason": "Toiminnasta ei löydetty julkista vahvistusta."
+    },
+    {
+      "city": "Heinola",
+      "name": "Hämeenniemi",
+      "address": "Paistjärventie 261",
+      "reason": "Majoitustarjonta löytyy, julkista matkailuajoneuvojen yöpymispalvelua ei vahvistettu."
+    }
   ]
 }

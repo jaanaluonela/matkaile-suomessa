@@ -82,3 +82,23 @@ Kaikissa kymmenessä kunnassa on nyt oma yhtenäinen ruokaosio. Kortit sisältä
 | Yhteensä | 25 | 5 |
 
 Samat tarkistetut tiedot lisätty kaikkien kuntien ja kunnan karavaanisivuille sekä yhteisen yöpymishaun aineistoon. Kausitiedot, lähde ja ajo-ohje näkyvät. Tallukan, Apteekinmajoituksen, Salonsaaren, Niemimäen ja Renkomäen yöpymisen jatkuvuus/saatavuus on varmistettava. Mylly-Mäkelässä vain kausipaikkalaiset talvella; Heinäsaaren sulku 27.12.2026–4.2.2027; Lokin ympärivuotiset sähköpaikat, täysi kausi huhti–toukokuussa 2027. Kärkölässä ei löydetty varmistettua kohdetta. [Tiedot ja lähteet](paijat-hame-yopyminen.json).
+
+Kaksi vanhaa yhteisen yöpymishaun merkintää jätetty pois hakutuloksista, koska julkisesta matkaparkkitoiminnasta ei löydetty vahvistusta: Hollolan Vesijärven Matkaparkki ja Heinolan Hämeenniemi. Tarkistettavat merkinnät säilytetty JSON-aineistossa.
+
+## Luontokohteet – verkkokierros 1 (31.12.2026)
+
+| Kunta | Lähdetarkistettuja kortteja | Aiemmat erikseen tarkistettavat linkit |
+|---|---:|---:|
+| Asikkala | 6 | 9 |
+| Hartola | 3 | 0 |
+| Heinola | 3 | 7 |
+| Hollola | 3 | 2 |
+| Iitti | 3 | 0 |
+| Kärkölä | 3 | 0 |
+| Lahti | 5 | 6 |
+| Orimattila | 5 | 1 |
+| Padasjoki | 8 | 0 |
+| Sysmä | 6 | 0 |
+| Yhteensä | 45 | 25 |
+
+Kaikilla kuntasivuilla on yhtenäinen luonto-osio. Päijänteen kansallispuisto löytyvissä maakunnan luontosivun alussa, kunkin kolmen kunnan kulkuyhteydet eritelty. Pulkkilanharjun reittipituus täsmennetty, Päijätsalon näkötornin sulku ja Mallusjoen heikentynyt polkukunto kerrottu. Karttalinkki on karttahaku (ei automaattinen ajo-ohjaus todennettua pysäköintiosoitetta vailla olevaan paikkaan). Aiemmat muut kohteet säilytetty ja merkitty lisätarkistusta vaativiksi. Valtakunnallisen Pysähdy matkalla -hakemiston luontotiedot ja lopullinen kattavuus tarkistamatta. [Tiedot ja lähteet](paijat-hame-luonto.json).
