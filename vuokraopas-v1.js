@@ -98,7 +98,7 @@ if(document.readyState==='complete')init();else window.addEventListener('load',i
 ['asiointi','Kaupat ja apteekit','M3 4h2l2 12h12l2-9H6 M9 21h.01 M18 21h.01'],
 ['camping','Leirintäalueet','M2 21 12 3l10 18H2 M8 21l4-8 4 8'],
 ['yopyminen','Matkaparkit','M3 17V5h13v6h3l3 4v2h-3 M7 17h8 M4 17h1 M6 8h6v5H6 M5 19h1 M17 19h1'],
-['karavaanari-huolto','Karavaanarin palvelut','M14 6l4 4 4-4a6 6 0 0 1-8 8L6 22l-4-4 8-8a6 6 0 0 1 4-8z'],
+['karavaanari-huolto','Karavaanarin palvelut','M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z'],
 ['helmet','Nähtävyydet ja museot','M3 9 12 3l9 6H3 M5 10v9 M10 10v9 M14 10v9 M19 10v9 M3 21h18'],
 ['retket','Luonto ja kansallispuistot','M12 2 5 12h4l-5 7h16l-5-7h4L12 2 M12 19v3'],
 ['ruoka','Kahvilat ja ravintolat','M3 4v8h6V4 M6 12v10 M16 4v18 M16 4c5 2 5 8 0 9'],
@@ -107,7 +107,7 @@ if(document.readyState==='complete')init();else window.addEventListener('load',i
 ['tapahtumat','Tapahtumat','M3 5h18v16H3z M3 10h18 M7 2v6 M17 2v6'],
 ['majoitus','Muu majoitus','M3 20V5 M3 16h18v4 M3 9h6v7 M9 11h12v5']
 ,
-['alueet','Kylät ja alueet','M12 22S3 13 3 8a9 9 0 0 1 18 0c0 5-9 14-9 14z M12 8h.01']
+['alueet','Kylät ja alueet','M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z M12 7a3 3 0 1 0 0 6a3 3 0 1 0 0-6z']
 ];const aliases={kulttuuri:'helmet',historia:'helmet',culture:'helmet',palvelut:'ostokset',luonto:'retket',nature:'retket',matkaparkit:'yopyminen',caravan:'yopyminen',karavaani:'yopyminen',leirintaalueet:'camping'};
 function init(){
  const main=document.querySelector('main');
@@ -121,7 +121,8 @@ function init(){
   const g=groups[rank(d)],s=d.querySelector(':scope > summary');if(!s)continue;
   const title=(s.textContent||'').replace(/^\s*[\p{Extended_Pictographic}\uFE0F\u200D]+\s*/u,'').replace(/\s*[›»⌄▾▼▲▸❯]+\s*$/u,'').trim()||g[1];
   const ns='http://www.w3.org/2000/svg';
-  const svg=s.querySelector('svg.ms-guide-line-icon')||s.querySelector('svg')||document.createElementNS(ns,'svg');
+  const replaceIcon=['karavaanari-huolto','alueet'].includes(g[0]);
+  const svg=(!replaceIcon&&(s.querySelector('svg.ms-guide-line-icon')||s.querySelector('svg')))||document.createElementNS(ns,'svg');
   if(!svg.hasChildNodes()){const path=document.createElementNS(ns,'path');path.setAttribute('d',g[2]);svg.append(path);}
   svg.classList.add('ms-guide-line-icon');
   if(!svg.hasAttribute('viewBox'))svg.setAttribute('viewBox','0 0 24 24');
