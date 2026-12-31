@@ -117,3 +117,21 @@ Tarkistettu nyt myös kaikki 24 ensimmäisen kierroksen aiempaa yksittäistä lu
 - Padasjoki: 8
 - Sysmä: 6
 Kunkin kohteen lähde, sijainti tai käyntialue ja olosuhteiden rajaukset aineistossa. Luonnon ja reittien kattavuus on edelleen arvio, ei kaikkien maakunnan polkujen rekisteri. Valtakunnallinen yleishakemisto tarkistettava erikseen.
+
+## Museot ja kulttuurikohteet – ensimmäinen lähdekierros (31.12.2026)
+
+| Kunta | Tarkistettuja kortteja | Muita aiempia kohteita tarkennettava |
+|---|---:|---:|
+| Asikkala | 12 | 20 |
+| Hartola | 2 | 0 |
+| Heinola | 6 | 3 |
+| Hollola | 7 | 1 |
+| Iitti | 3 | 2 |
+| Kärkölä | 2 | 0 |
+| Lahti | 11 | 5 |
+| Orimattila | 5 | 2 |
+| Padasjoki | 6 | 0 |
+| Sysmä | 3 | 0 |
+| Yhteensä | 57 | 33 |
+
+Maakunnan vastuumuseon paikallismuseoluettelo, Päheet museot -lista sekä kuntien, museoiden ja seurakuntien sivut. Mukana pieniä kylämuseoita, ei oleteta niille säännöllisiä aukioloaikoja tai kesän 2027 aikoja. Iitin kirkon, Hartolan kirkon ja Kärkölän kirkon osoitteet korjattu, Heinolan pitäjänkirkko merkitty suljetuksi korjaustöiden ajaksi. Muut vanhat nähtävyydet on säilytetty erikseen ja niille tehdään seuraava kierros. [Tiedot ja lähteet](paijat-hame-museot.json).

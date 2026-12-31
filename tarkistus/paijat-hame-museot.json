@@ -1,0 +1,852 @@
+{
+  "checked": "2026-12-31",
+  "municipalities": [
+    "Asikkala",
+    "Hartola",
+    "Heinola",
+    "Hollola",
+    "Iitti",
+    "Kärkölä",
+    "Lahti",
+    "Orimattila",
+    "Padasjoki",
+    "Sysmä"
+  ],
+  "rows": [
+    {
+      "city": "Asikkala",
+      "name": "Antin Automuseo",
+      "address": "Vesivehmaantie 308, Vesivehmaa",
+      "description": "Vanhoja autoja ja käsityöpuoti. Käynti pääasiassa sopimuksesta.",
+      "website": "https://asikkala.fi/kulttuuri-ja-vapaa-aika/kulttuuri/museot/antin-automuseo-2/",
+      "phone": "040 555 9265",
+      "aliases": [
+        "Antin Automuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Asikkalan kotiseutumuseo",
+      "address": "Kirkkotie 43, Asikkala kk",
+      "description": "Perinteinen talomuseoalue sekä esine- ja ajokalumuseo; kesäkohde.",
+      "website": "https://asikkalanmuseo.fi/museot/",
+      "phone": null,
+      "aliases": [
+        "Asikkalan kotiseutumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Asikkalan maatalouskonemuseo",
+      "address": "Haravamäentie 16, Asikkala kk",
+      "description": "Maatalouskoneita ja paikallista elinkeinohistoriaa. Varmista käyntiaika.",
+      "website": "https://asikkalanmuseo.fi/museot/",
+      "phone": null,
+      "aliases": [
+        "Asikkalan maatalouskonemuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Danielson-Kalmarin huvila",
+      "address": "Kalmarintie 8, Vääksy",
+      "description": "Historiallinen huvila, museohuoneet ja kesänäyttelyitä.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 778 0661",
+      "aliases": [
+        "Danielson-Kalmarin huvila"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Häggin eläintäyttämön museo",
+      "address": "Häggintie 28, Urajärvi",
+      "description": "Eläinten täyttämisen historiaa ja vanhan ateljeen esineistöä; kesäkohde.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "040 5858 006",
+      "aliases": [
+        "Häggin eläintäyttämön museo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Päijät-Hämeen Ilmailumuseo",
+      "address": "Lentotie 89 C, Vesivehmaa",
+      "description": "Ilmailuhistoriaa ja vanhoja lentokoneita. Kesäkausi, tarkista aukiolo.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "050 529 1135",
+      "aliases": [
+        "Päijät-Hämeen Ilmailumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Suomen vapaa-ajankalastusmuseo – Päijännetalo",
+      "address": "Meijeritie 1, Vääksy",
+      "description": "Kalastuksen historiaa, Rapalan uistimet, vaihtuvat näyttelyt ja matkailuinfo.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 778 0680",
+      "aliases": [
+        "Päijännetalo ja matkailuinfo",
+        "Suomen vapaa-ajankalastusmuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Tupalan talomuseo",
+      "address": "Myllykseläntie 224, Iso-Äiniö",
+      "description": "Vanha talonpoikaispihapiiri; ota yhteys ennen käyntiä.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "050 501 1610",
+      "aliases": [
+        "Tupalan talomuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Urajärven kartanomuseo",
+      "address": "Kartanontie 77, Urajärvi",
+      "description": "Kartanokoti, museonäyttelyt ja historiallinen puisto; kesäkausi.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 239 9759",
+      "aliases": [
+        "Urajärven kartanomuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Vääksyn vesimylly- ja sähkövoimalaitosmuseo",
+      "address": "Vääksyntie 15, Vääksy",
+      "description": "Jokivarren myllyn ja sähköntuotannon historia.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 778 0661",
+      "aliases": [
+        "Vääksyn Vesimyllymuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Asikkalan kirkko",
+      "address": "Kirkkotie 42, Asikkala",
+      "description": "Vuonna 1880 valmistunut tiilikirkko; kesäisin tiekirkko.",
+      "website": "https://asikkala.fi/kulttuuri-ja-vapaa-aika/kulttuuri/kirkot-ja-hautausmaat/",
+      "phone": null,
+      "aliases": [
+        "Asikkalan kirkko ja kirkonkylä"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Asikkala",
+      "name": "Kalkkisten kirkko",
+      "address": "Haikealantie 5, Kalkkinen",
+      "description": "Vuonna 1909 rakennettu kyläkirkko. Tarkista käyntiaika seurakunnalta.",
+      "website": "https://asikkala.fi/kulttuuri-ja-vapaa-aika/kulttuuri/kirkot-ja-hautausmaat/",
+      "phone": null,
+      "aliases": [
+        "Kalkkisten kirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hartola",
+      "name": "Itä-Hämeen museo",
+      "address": "Koskipääntie 2, Hartola",
+      "description": "Kartanomuseo ja itähämäläinen kulttuurihistoria. Museon omalla sivulla kesä- ja talviaukiolo.",
+      "website": "https://ihmuseo.fi/?page_id=57",
+      "phone": null,
+      "aliases": [
+        "Itä-Hämeen museo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hartola",
+      "name": "Hartolan kirkko",
+      "address": "Keskustie 55, Hartola",
+      "description": "Graniittikirkko, kesäisin tiekirkko.",
+      "website": "https://www.tainionvirranseurakunta.fi/kirkot-ja-tilat/kirkot-ja-kappelit/hartolan-kirkko",
+      "phone": null,
+      "aliases": [
+        "Hartolan kirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Heinolan kaupunginmuseo",
+      "address": "Kauppakatu 14, Heinola",
+      "description": "Paikallishistoriaa ja vaihtuvia näyttelyitä.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 769 4215",
+      "aliases": [
+        "Heinolan kaupunginmuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Heinolan taidemuseo",
+      "address": "Kauppakatu 4, Heinola",
+      "description": "Taidekokoelmia, posliinia ja näyttelyitä.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 469 4363",
+      "aliases": [
+        "Heinolan taidemuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Käkisalmi-museo",
+      "address": "Kauppakatu 9, Heinola",
+      "description": "Karjalan historiaa ja evakkojen kulttuuriperintöä.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "041 327 0433",
+      "aliases": [
+        "Käkisalmi-museo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Lääninkivalteri Aschanin talo",
+      "address": "Kauppakatu 3, Heinola",
+      "description": "1700-luvun kaupunkikoti ja puutarha.",
+      "website": "https://www.heinola.fi/hyvinvointi-ja-vapaa-aika/museot/laaninkivalteri-aschanin-talo/",
+      "phone": null,
+      "aliases": [
+        "Lääninkivalteri Aschanin talo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Heinolan kirkko",
+      "address": "Siltakatu 18, Heinola",
+      "description": "Vuonna 1811 valmistunut puukirkko.",
+      "website": "https://www.visitheinola.fi/kohde/heinolan-kirkko/",
+      "phone": null,
+      "aliases": [
+        "Heinolan kirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Heinola",
+      "name": "Heinolan pitäjänkirkko",
+      "address": "Kirkkotie 1, Heinola",
+      "description": "Suljettu toistaiseksi korjaustöiden vuoksi. Tarkista seurakunnan tiedot.",
+      "website": "https://heinolanseurakunta.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/kirkot-ja-kappelit/heinolan-pitajankirkko/",
+      "phone": null,
+      "aliases": [
+        "Heinolan pitäjänkirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Heikan Jussin suutarinmökkimuseo",
+      "address": "Herralantie 625, Herrala",
+      "description": "Pieni kyläsuutarin koti- ja työhuonemuseo. Sovi käynnistä.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "045 139 7120",
+      "aliases": [
+        "Heikan Jussin suutarinmökkimuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Hollolan talomuseo",
+      "address": "Rälssintie 6, Hollola kk",
+      "description": "Vanha museopihapiiri ja rakennuksia; kesäkohde.",
+      "website": "https://www.hollolankotiseutuyhdistys.fi/museoalue/",
+      "phone": null,
+      "aliases": [
+        "Hollolan talomuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Hollolan esinemuseo",
+      "address": "Parinpellontie 11, Hollola kk",
+      "description": "Viljamakasiinissa toimiva näyttelytila; kesäkohde.",
+      "website": "https://www.hollolankotiseutuyhdistys.fi/museoalue/",
+      "phone": null,
+      "aliases": [
+        "Hollolan esinemuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Hämeenkosken kotiseutumuseo",
+      "address": "Keskustie 36, Hämeenkoski",
+      "description": "Kyläperinnettä ja talonpoikaisrakennuksia; kesäkohde.",
+      "website": "https://hollola.fi/vapaa-aika/kulttuuri/museot/",
+      "phone": null,
+      "aliases": [
+        "Hämeenkosken kotiseutumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Suomen Gramofonimuseo",
+      "address": "Asikkalantie 1, Hämeenkoski",
+      "description": "Äänentallennuksen ja gramofonien historiaa. Käynti ei esteetön: portaita.",
+      "website": "https://gramofonimuseo.fi/yhteystiedot/",
+      "phone": null,
+      "aliases": [
+        "Suomen Gramofonimuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Muistojeni koulu",
+      "address": "Huhdintie 7, Hämeenkoski",
+      "description": "Vanhan puukoulun näyttely; avoinna tapahtumien yhteydessä, varmista 2027.",
+      "website": "https://www.lahdenmuseot.fi/paheetmuseot/museot/",
+      "phone": null,
+      "aliases": [
+        "Muistojeni koulu"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Hollola",
+      "name": "Hollolan keskiaikainen kirkko",
+      "address": "Rantatie 917, Hollola kk",
+      "description": "Harmaakivikirkko ja historialliset puuveistokset.",
+      "website": "https://www.hollolanseurakunta.fi/kirkot-ja-tilat/kirkot/hollolan-pyhan-marian-kirkko",
+      "phone": null,
+      "aliases": [
+        "Hollolan keskiaikainen kirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Iitti",
+      "name": "Iitin kotiseutumuseo",
+      "address": "Museotie 8, Iitti kk",
+      "description": "Kylähistoria ja talonpoikaisesineistö; kesäkohde.",
+      "website": "https://www.iitti.fi/vapaa-aika-ja-hyvinvointi/kulttuuri/kotiseutumuseo/",
+      "phone": null,
+      "aliases": [
+        "Iitin kotiseutumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Iitti",
+      "name": "Kotiseututalo Karrala",
+      "address": "Myllymäentie 32, Haapa-Kimola",
+      "description": "Historiallinen talonpoikaistalo; käynti tapahtumissa tai sovittaessa.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "045 232 6242",
+      "aliases": [
+        "Kotiseututalo Karrala"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Iitti",
+      "name": "Iitin kirkko",
+      "address": "Iitintie 846, Iitti kk",
+      "description": "Historiallinen puukirkko. Esittely sovittaessa.",
+      "website": "https://www.iitinseurakunta.fi/iitin-kirkko",
+      "phone": "050 387 1646",
+      "aliases": [
+        "Iitin kirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Kärkölä",
+      "name": "Kärkölän kotiseutumuseo",
+      "address": "Museotie 17, Kärkölä",
+      "description": "Huovilan puiston museoalue ja vanhat rakennukset; kesäkohde.",
+      "website": "https://www.huovilanpuisto.fi/kotiseutumuseo/",
+      "phone": null,
+      "aliases": [
+        "Kärkölän kotiseutumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Kärkölä",
+      "name": "Kärkölän kirkko",
+      "address": "Kirkkotie 7, Kärkölä",
+      "description": "Uusgoottilainen kirkko, kesäisin tiekirkko.",
+      "website": "https://www.tiekirkot.fi/kirkot/karkolan-kirkko/",
+      "phone": null,
+      "aliases": [
+        "Kärkölän kirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Lahden Hiihtomuseo",
+      "address": "Salpausselänkatu 8, Lahti",
+      "description": "Hiihtohistoria ja mäkihyppysimulaattori.",
+      "website": "https://www.lahdenmuseot.fi/tietoa-meista/yhteystiedot/",
+      "phone": "050 398 5523",
+      "aliases": [
+        "Lahden Hiihtomuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Lahden historiallinen museo",
+      "address": "Kartanonkatu 1, Lahti",
+      "description": "Maakunnan ja kaupungin historian näyttelyt.",
+      "website": "https://www.lahdenmuseot.fi/tietoa-meista/yhteystiedot/",
+      "phone": "050 398 5536",
+      "aliases": [
+        "Lahden historiallinen museo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Lahden visuaalisten taiteiden museo Malva",
+      "address": "Päijänteenkatu 9, Lahti",
+      "description": "Kuvataidetta, muotoilua ja näyttelyitä.",
+      "website": "https://www.lahdenmuseot.fi/tietoa-meista/yhteystiedot/",
+      "phone": "044 482 6042",
+      "aliases": [
+        "Lahden visuaalisten taiteiden museo Malva"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Radio- ja tv-museo Mastola",
+      "address": "Radiomäenkatu 37, Lahti",
+      "description": "Radion ja television kulttuurihistoriaa.",
+      "website": "https://www.lahdenmuseot.fi/tietoa-meista/yhteystiedot/",
+      "phone": "044 416 4830",
+      "aliases": [
+        "Radio- ja tv-museo Mastola"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Apulandia",
+      "address": "Helsingintie 199, Lahti",
+      "description": "Apulanta-yhtyeen museo ja kahvila.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": null,
+      "aliases": [
+        "Apulandia"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Sotilaslääketieteen museo",
+      "address": "Helsingintie 199 B, Lahti",
+      "description": "Sotilaslääkinnän ja terveydenhuollon historia.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "050 309 2232",
+      "aliases": [
+        "Sotilaslääketieteen museo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Suomen Melontamuseo",
+      "address": "Kipparinkuja, Lahti",
+      "description": "Melontavälineiden ja melontaurheilun historia. Varmista käynti.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": null,
+      "aliases": [
+        "Suomen Melontamuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Suomen Moottoripyörämuseo",
+      "address": "Veistämönkatu 1, Lahti",
+      "description": "Moottoripyöriä, mopoja ja ajohistoriaa.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "0400 712 310",
+      "aliases": [
+        "Suomen Moottoripyörämuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Nastolan kotiseutumuseo",
+      "address": "Anttilantie 7, Nastola",
+      "description": "Kopoon talo ja makasiini. Auki tapahtumien yhteydessä; varmista 2027.",
+      "website": "https://www.lahdenmuseot.fi/paheetmuseot/museot/",
+      "phone": null,
+      "aliases": [
+        "Nastolan kotiseutumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Koiskalan kartano",
+      "address": "Koiskalantie 151, Lahti",
+      "description": "Kartanon miljöö; vierailu vain ilmoitettuina tapahtuma-aikoina tai sovitusti.",
+      "website": "https://www.lahdenmuseot.fi/paheetmuseot/museot/",
+      "phone": null,
+      "aliases": [
+        "Koiskalan kartano"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Lahti",
+      "name": "Wilman Aitta",
+      "address": "Tupalankatu 14, Lahti",
+      "description": "Yksityinen kotimuseo Renkomäessä; tarkista seuraava avoin tapahtuma.",
+      "website": "https://www.lahdenmuseot.fi/paheetmuseot/museot/",
+      "phone": null,
+      "aliases": [
+        "Wilman Aitta"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Orimattila",
+      "name": "Artjärven kotiseutumuseo",
+      "address": "Ratulantie 312, Artjärvi",
+      "description": "Perinteinen museopihapiiri; erillinen makasiini Kirkkotie 36. Kesäkohde.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "040 505 5869",
+      "aliases": [
+        "Artjärven kotiseutumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Orimattila",
+      "name": "Orimattilan kotiseutumuseo",
+      "address": "Pappilantie 4, Orimattila",
+      "description": "Maatalon arkea eri aikakausilta, yhdeksän rakennusta.",
+      "website": "https://orimattila.fi/vapaa-aika-ja-hyvinvointi/kotiseutumuseo/",
+      "phone": null,
+      "aliases": [
+        "Orimattilan kotiseutumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Orimattila",
+      "name": "Orimattilan pullomuseo",
+      "address": "Puistotie 12 B, Orimattila",
+      "description": "Lasi- ja juomahistorian kokoelma; tarkista käyntiaika.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "050 518 8061",
+      "aliases": [
+        "Orimattilan pullomuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Orimattila",
+      "name": "Orimattilan taidemuseo",
+      "address": "Lahdentie 65, Orimattila",
+      "description": "Kotimaista taidetta, veistoksia ja näyttelyitä.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 781 3567",
+      "aliases": [
+        "Orimattilan taidemuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Orimattila",
+      "name": "Orimattilan kirkko",
+      "address": "Kirkkopuisto 4, Orimattila",
+      "description": "Graniittinen ristikirkko, kesäisin tiekirkko.",
+      "website": "https://www.orimattilanseurakunta.fi/kirkot-ja-tilat/kirkot/orimattilan-kirkko",
+      "phone": null,
+      "aliases": [
+        "Orimattilan kirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Padasjoki",
+      "name": "Enni Idin taiteilijakoti",
+      "address": "Kellosalmentie 579, Padasjoki",
+      "description": "Naivistin värikäs koti ja kesätoimintaa.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "050 594 1458",
+      "aliases": [
+        "Enni Idin taiteilijakoti"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Padasjoki",
+      "name": "Padasjoen kotiseutumuseo – Makasiinimuseo",
+      "address": "Kuusikuja 1, Padasjoki",
+      "description": "Paikallista historiaa vanhassa viljamakasiinissa; kesäkohde.",
+      "website": "https://www.padasjoki.fi/tapahtumat/makasiinimuseo-3",
+      "phone": null,
+      "aliases": [
+        "Padasjoen kotiseutumuseo – Makasiinimuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Padasjoki",
+      "name": "Padasjoen kotiseututalo",
+      "address": "Koulukuja 2, Padasjoki",
+      "description": "Vanhassa koulussa paikallishistoriaa ja lasten tekemistä.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 7533 603",
+      "aliases": [
+        "Padasjoen kotiseututalo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Padasjoki",
+      "name": "Palsan myllymuseo",
+      "address": "Vesijaonraitti 562, Vesijako",
+      "description": "Vanhan myllyn ja sahan historia, kesätoimintaa.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "040 062 2072",
+      "aliases": [
+        "Palsan myllymuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Padasjoki",
+      "name": "Toritun Sepänmäen museo",
+      "address": "Langantie 1, Torittu",
+      "description": "Kyläsepän vanha pihapiiri ja paja. Auki tapahtumissa, tarkista käynti.",
+      "website": "https://www.lahdenmuseot.fi/vastuumuseo/museotyo/paikallismuseot/",
+      "phone": "044 3140 411",
+      "aliases": [
+        "Toritun Sepänmäen museo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Padasjoki",
+      "name": "Padasjoen kirkko",
+      "address": "Laivarannantie 1, Padasjoki",
+      "description": "Historiallinen kyläkirkko. Tarkista seurakunnan käyntiajat.",
+      "website": "https://www.hollolanseurakunta.fi/kirkot-ja-tilat/kirkot/padasjoen-kirkko",
+      "phone": null,
+      "aliases": [
+        "Padasjoen kirkko"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Sysmä",
+      "name": "Suomen Harmonikkamuseo",
+      "address": "Uotintie 4, Sysmä",
+      "description": "Harmonikkoja ja huuliharppuja. Vuoden 2027 aukiolo tarkistettava; sovi käynti.",
+      "website": "https://www.harmonikkamuseo.fi/",
+      "phone": "050 565 1219",
+      "aliases": [
+        "Suomen Harmonikkamuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Sysmä",
+      "name": "Sysmän kotiseutumuseo",
+      "address": "Makasiininmäentie 4, Sysmä",
+      "description": "Pitäjän historiaa ja vanha museomakasiini; kesäkohde.",
+      "website": "https://sysma.fi/sysman-kotiseutumuseo/",
+      "phone": "044 548 3905",
+      "aliases": [
+        "Sysmän kotiseutumuseo"
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "city": "Sysmä",
+      "name": "Sysmän Pyhän Olavin kirkko",
+      "address": "Kirkkokuja 1, Sysmä",
+      "description": "Keskiaikainen kirkko, kesällä tiekirkko.",
+      "website": "https://www.tainionvirranseurakunta.fi/kirkot-ja-tilat/kirkot-ja-kappelit/pyhan-olavin-kirkko",
+      "phone": null,
+      "aliases": [
+        "Sysmän kirkko"
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "legacyPending": {
+    "Asikkala": [
+      {
+        "name": "Vääksyn kanava",
+        "href": "asikkala-v241-vaaksyn-kanava.html"
+      },
+      {
+        "name": "Vanha Vääksy",
+        "href": "asikkala-v241-vanha-vaaksy.html"
+      },
+      {
+        "name": "Vääksyn lasten liikennepuisto",
+        "href": "asikkala-v241-liikennepuisto.html"
+      },
+      {
+        "name": "Vääksyn lasten leikkipuisto jokivarressa",
+        "href": "asikkala-v241-lasten-puisto.html"
+      },
+      {
+        "name": "Kalkkisten kanava",
+        "href": "asikkala-v241-kalkkisten-kanava.html"
+      },
+      {
+        "name": "Kalkkisten kylä",
+        "href": "asikkala-v241-kalkkisten-kyla.html"
+      },
+      {
+        "name": "Hugo &amp; Lilly -kartanon kahvila",
+        "href": "asikkala-v241-hugo-lilly.html"
+      },
+      {
+        "name": "Kanava Golf",
+        "href": "asikkala-v241-kanava-golf.html"
+      },
+      {
+        "name": "Päijänne-risteilyt Vääksyn kanavan kautta",
+        "href": "asikkala-v241-paijanne-risteilyt.html"
+      },
+      {
+        "name": "Ranskalainen Kyläkauppa",
+        "href": "asikkala-v241-ranskalainen-kylakauppa.html"
+      },
+      {
+        "name": "Majakkapaviljonki",
+        "href": "asikkala-v241-majakkapaviljonki.html"
+      },
+      {
+        "name": "Kanavan Helmi",
+        "href": "asikkala-v241-kanavan-helmi.html"
+      },
+      {
+        "name": "Wine &amp; Café Jokiranta",
+        "href": "asikkala-v241-wine-cafe-jokiranta.html"
+      },
+      {
+        "name": "Kanavan Kruunu",
+        "href": "asikkala-v241-kanavan-kruunu.html"
+      },
+      {
+        "name": "Viipurilainen Kotileipomo",
+        "href": "asikkala-v241-viipurilainen.html"
+      },
+      {
+        "name": "Lauran kauppa",
+        "href": "asikkala-v241-lauran-kauppa.html"
+      },
+      {
+        "name": "Zoom Design",
+        "href": "asikkala-v241-zoom-design.html"
+      },
+      {
+        "name": "Pihamaan puutarhatila",
+        "href": "asikkala-v241-pihamaan-tila.html"
+      },
+      {
+        "name": "Mani-Baari",
+        "href": "asikkala-v241-mani-baari.html"
+      },
+      {
+        "name": "Selaa kaikkia Asikkalan kohteita →",
+        "href": "kayntikohteet.html?kunta=Asikkala"
+      }
+    ],
+    "Hartola": [],
+    "Heinola": [
+      {
+        "name": "Heinolan satama ja vierasvenesatama",
+        "href": "heinola-satama.html"
+      },
+      {
+        "name": "Heinolan kesäteatteri",
+        "href": "heinola-kesateatteri.html"
+      },
+      {
+        "name": "Heinolan rautatiesilta",
+        "href": "heinola-rautatiesilta.html"
+      }
+    ],
+    "Hollola": [
+      {
+        "name": "Hollolan kirkonkylä",
+        "href": "hollola-kirkonkyla.html"
+      }
+    ],
+    "Iitti": [
+      {
+        "name": "Kimolan kanava",
+        "href": null
+      },
+      {
+        "name": "Vuolenkoski",
+        "href": null
+      }
+    ],
+    "Kärkölä": [],
+    "Lahti": [
+      {
+        "name": "Vesijärven satama",
+        "href": "lahti-satama.html"
+      },
+      {
+        "name": "Sibeliustalo",
+        "href": "lahti-sibeliustalo.html"
+      },
+      {
+        "name": "Salpausselän hyppyrimäet ja urheilukeskus",
+        "href": "lahti-hyppyrimaket.html"
+      },
+      {
+        "name": "Ristinkirkko",
+        "href": "lahti-ristinkirkko.html"
+      },
+      {
+        "name": "Lahden kaupungintalo",
+        "href": "lahti-kaupungintalo.html"
+      }
+    ],
+    "Orimattila": [
+      {
+        "name": "Kehräämö",
+        "href": null
+      },
+      {
+        "name": "Tönnön mylly",
+        "href": null
+      }
+    ],
+    "Padasjoki": [],
+    "Sysmä": []
+  }
+}
