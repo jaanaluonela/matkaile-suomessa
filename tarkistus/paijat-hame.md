@@ -63,3 +63,22 @@ Kaikissa kymmenessä kunnassa on nyt oma yhtenäinen ruokaosio. Kortit sisältä
 - Ensimmäinen verkkokierros tehty kunta- ja Visit-sivuilta, paikallisista yrittäjähakemistoista, yritysten omista sivuista sekä täydentävästä yrityshausta. Toinen kattavuuskierros, etenkin Lahti ja ketjujen toimipisteet, on vielä tekemättä. Avoimet kohteet eivät ole aktiiviseksi vahvistettuja.
 - Toivon talon kuvaus ja osoite täsmennetty kulttuurikahvilaksi (Kanavatie 14); Lehmonkärjen ravintolan osoite korjattu VisitLahti-toimijatietoon; Ravintola Oinas ja Keskuskebab eivät ole kaksoiskortteina, koska osoite sama. Padasjoen sataman ravintola on Laivaranta Palas, vanha Laakeri Thai ei ole lisätty toimintaa vaihtaneena. Uotin osoite korjattu Keskustie 1:een. Cafe Valoisa ja Ravintola Järvelä listattu kunnan vuoden 2026 listassa erikseen samassa osoitteessa.
 - Palvelukohtaiset lähteet ja tiedot: [paijat-hame-ruoka.json](paijat-hame-ruoka.json). Seuraavaksi täydentävä ravintolakierros, luonto- ja nähtävyysryhmät, yöpymiset ja karavaanaripalvelut sekä yhtenäisyys- ja mobiilitesti.
+
+
+## Yöpyminen – leirintäalueet ja matkaparkit 31.12.2026
+
+| Kunta | Kohteita | Varmistettava erikseen |
+|---|---:|---:|
+| Asikkala | 6 | 4 |
+| Hartola | 2 | 0 |
+| Heinola | 3 | 0 |
+| Hollola | 2 | 0 |
+| Iitti | 1 | 0 |
+| Kärkölä | 0 | 0 |
+| Lahti | 6 | 1 |
+| Orimattila | 1 | 0 |
+| Padasjoki | 3 | 0 |
+| Sysmä | 1 | 0 |
+| Yhteensä | 25 | 5 |
+
+Samat tarkistetut tiedot lisätty kaikkien kuntien ja kunnan karavaanisivuille sekä yhteisen yöpymishaun aineistoon. Kausitiedot, lähde ja ajo-ohje näkyvät. Tallukan, Apteekinmajoituksen, Salonsaaren, Niemimäen ja Renkomäen yöpymisen jatkuvuus/saatavuus on varmistettava. Mylly-Mäkelässä vain kausipaikkalaiset talvella; Heinäsaaren sulku 27.12.2026–4.2.2027; Lokin ympärivuotiset sähköpaikat, täysi kausi huhti–toukokuussa 2027. Kärkölässä ei löydetty varmistettua kohdetta. [Tiedot ja lähteet](paijat-hame-yopyminen.json).
