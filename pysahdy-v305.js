@@ -30,12 +30,12 @@
    'Sotkamo|Holiday Club Katinkulta – kylpylä'
  ]);
  // Prioritize the dedicated ruukkikyla entries, then shared visit highlights and nearby items.
- const raw=[...(window.ms364LastenKohteet||[]),...(window.ms305Erikoiset||[]),...(window.ms302Ruukit||[]),...(window.msFactoryOutlets||[]),{name:'Pyynikin munkkikahvila ja näkötorni',city:'Tampere',address:'Näkötornintie 20, Tampere',description:'Munkki- ja kahvitauko Pyynikin näkötornin juurella sekä järvimaisemia tornista.',type:'stop',url:'tampere-pyynikin-munkkikahvila.html'},...(window.visitHighlights||[]),...(window.nearbyData||[]),...(window.caravanPlaces||[])];
+ const raw=[...(window.msTownAuditSights||[]),...(window.ms364LastenKohteet||[]),...(window.ms305Erikoiset||[]),...(window.ms302Ruukit||[]),...(window.msFactoryOutlets||[]),{name:'Pyynikin munkkikahvila ja näkötorni',city:'Tampere',address:'Näkötornintie 20, Tampere',description:'Munkki- ja kahvitauko Pyynikin näkötornin juurella sekä järvimaisemia tornista.',type:'stop',url:'tampere-pyynikin-munkkikahvila.html'},...(window.visitHighlights||[]),...(window.nearbyData||[]),...(window.caravanPlaces||[])];
  const known=new Set();
  const items=raw.filter(p=>p && p.name && p.city && ['ruukki','sight','stop','nature','outlet','camping','park'].includes(p.type)).map(p=>{
    const nature=p.type==='nature'||(p.type==='sight' && (natureName.test(norm(p.name))||natureDesc.test(norm(p.description))));
    const food=p.type==='stop' && foodRx.test(norm(p.name+' '+(p.description||'')));
-   return {...p,nature,food,child:!!p.child||childNames.has(p.city+'|'+p.name),kind:p.type==='ruukki'?'ruukki':p.type==='nature'?'sight':p.type};
+   return {...p,city:window.msTownDirectory?.canonical(p.city)||p.city,nature,food,child:!!p.child||childNames.has(p.city+'|'+p.name),kind:p.type==='ruukki'?'ruukki':p.type==='nature'?'sight':p.type};
  }).filter(p=>{
    const key=norm(p.city).replace(/\W/g,'')+'|'+norm(p.name).replace(/\W/g,'');
    if(known.has(key))return false;
@@ -151,7 +151,7 @@
  buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.ms302Category;update();}));
  categorySelect?.addEventListener('change',()=>{category=categorySelect.value;update();});
  function populateMunicipalities(){if(!municipality)return;const selected=municipality.value;municipality.replaceChildren(new Option(town.value?'Kaikki kunnat':'Valitse ensin maakunta...',''));for(const name of (regions[town.value]||[]).slice().sort((a,b)=>a.localeCompare(b,'fi')))municipality.add(new Option(name,name));municipality.disabled=!town.value;if([...municipality.options].some(o=>o.value===selected))municipality.value=selected;}
- populateMunicipalities();const initialMunicipality=params.get('kunta');if(initialMunicipality&&municipality&&[...municipality.options].some(o=>norm(o.value)===norm(initialMunicipality)))municipality.value=[...municipality.options].find(o=>norm(o.value)===norm(initialMunicipality)).value;
+ populateMunicipalities();const initialMunicipality=window.msTownDirectory?.canonical(params.get('kunta'))||params.get('kunta');if(initialMunicipality&&municipality&&[...municipality.options].some(o=>norm(o.value)===norm(initialMunicipality)))municipality.value=[...municipality.options].find(o=>norm(o.value)===norm(initialMunicipality)).value;
  municipality?.addEventListener('change',update);
  input.addEventListener('input',update);town.addEventListener('change',()=>{if(municipality)municipality.value='';populateMunicipalities();update();});
  more.addEventListener('click',()=>{visible+=12;render();});

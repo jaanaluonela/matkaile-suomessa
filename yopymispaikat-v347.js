@@ -92,7 +92,7 @@
    const originalOrder=new WeakMap();
    let nextOrder=0;
    if(nearButton&&nearby)nearby.bind(nearButton,coords=>{origin=coords;apply();});
-   const allPlaces=()=>window.caravanPlaces||[];
+   const allPlaces=()=>{window.msTownDirectory?.normalizePlaces();return (window.caravanPlaces||[]).filter(p=>!window.msTownDirectory||!!window.msTownDirectory.regions[p.city]);};
    function pagePlaces(){
      const towns=window.municipalityRegions||{};
      return allPlaces().filter(p=>{
@@ -108,10 +108,10 @@
      if(!city||!region)return;
      const chosen=city.value;
      const known=window.municipalityRegions||{};
-     const towns=[...new Set(allPlaces().filter(p=>{
+     const towns=[...new Set([...Object.keys(window.msTownDirectory?.regions||{}).filter(n=>!region.value||known[n]===region.value),...allPlaces().filter(p=>{
        const placeRegion=known[p.city]||p.region||'';
        return p.city&&(!region.value||norm(placeRegion)===norm(region.value));
-     }).map(p=>p.city))].sort((a,b)=>a.localeCompare(b,'fi'));
+     }).map(p=>p.city)])].sort((a,b)=>a.localeCompare(b,'fi'));
      const existing=new Set([...city.options].map(o=>norm(o.value)));
      for(const name of towns){
        if(existing.has(norm(name)))continue;

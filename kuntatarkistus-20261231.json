@@ -1,0 +1,2164 @@
+{
+  "date": "2026-12-31",
+  "municipalities": 308,
+  "regions": 19,
+  "notes": "Tekninen kattavuustarkastus; ei kaikkien palvelujen tai väkilukujen uutta lähdetarkistusta.",
+  "towns": [
+    {
+      "name": "Brändö",
+      "region": "Ahvenanmaa",
+      "page": "brando.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Eckerö",
+      "region": "Ahvenanmaa",
+      "page": "eckero.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Finström",
+      "region": "Ahvenanmaa",
+      "page": "finstrom.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Föglö",
+      "region": "Ahvenanmaa",
+      "page": "foglo.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Geta",
+      "region": "Ahvenanmaa",
+      "page": "geta.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Hammarland",
+      "region": "Ahvenanmaa",
+      "page": "hammarland.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Jomala",
+      "region": "Ahvenanmaa",
+      "page": "jomala.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Kumlinge",
+      "region": "Ahvenanmaa",
+      "page": "kumlinge.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Kökar",
+      "region": "Ahvenanmaa",
+      "page": "kokar.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Lemland",
+      "region": "Ahvenanmaa",
+      "page": "lemland.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Lumparland",
+      "region": "Ahvenanmaa",
+      "page": "lumparland.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Maarianhamina - Mariehamn",
+      "region": "Ahvenanmaa",
+      "page": "maarianhamina.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Saltvik",
+      "region": "Ahvenanmaa",
+      "page": "saltvik.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Sottunga",
+      "region": "Ahvenanmaa",
+      "page": "sottunga.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Sund",
+      "region": "Ahvenanmaa",
+      "page": "sund.html",
+      "stayRecords": 1,
+      "status": "redirect-reviewed"
+    },
+    {
+      "name": "Vårdö",
+      "region": "Ahvenanmaa",
+      "page": "vardo.html",
+      "stayRecords": 1,
+      "status": "redirect-reviewed"
+    },
+    {
+      "name": "Imatra",
+      "region": "Etelä-Karjala",
+      "page": "imatra.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Lappeenranta",
+      "region": "Etelä-Karjala",
+      "page": "lappeenranta.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Lemi",
+      "region": "Etelä-Karjala",
+      "page": "lemi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Luumäki",
+      "region": "Etelä-Karjala",
+      "page": "luumaki.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Parikkala",
+      "region": "Etelä-Karjala",
+      "page": "parikkala.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Rautjärvi",
+      "region": "Etelä-Karjala",
+      "page": "rautjarvi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Ruokolahti",
+      "region": "Etelä-Karjala",
+      "page": "ruokolahti.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Savitaipale",
+      "region": "Etelä-Karjala",
+      "page": "savitaipale.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Taipalsaari",
+      "region": "Etelä-Karjala",
+      "page": "taipalsaari.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Alajärvi",
+      "region": "Etelä-Pohjanmaa",
+      "page": "alajarvi.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Alavus",
+      "region": "Etelä-Pohjanmaa",
+      "page": "alavus.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Evijärvi",
+      "region": "Etelä-Pohjanmaa",
+      "page": "evijarvi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Ilmajoki",
+      "region": "Etelä-Pohjanmaa",
+      "page": "ilmajoki.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Isojoki",
+      "region": "Etelä-Pohjanmaa",
+      "page": "isojoki.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Isokyrö",
+      "region": "Etelä-Pohjanmaa",
+      "page": "isokyro.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Karijoki",
+      "region": "Etelä-Pohjanmaa",
+      "page": "karijoki.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kauhajoki",
+      "region": "Etelä-Pohjanmaa",
+      "page": "kauhajoki.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kauhava",
+      "region": "Etelä-Pohjanmaa",
+      "page": "kauhava.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Kuortane",
+      "region": "Etelä-Pohjanmaa",
+      "page": "kuortane.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kurikka",
+      "region": "Etelä-Pohjanmaa",
+      "page": "kurikka.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Lappajärvi",
+      "region": "Etelä-Pohjanmaa",
+      "page": "lappajarvi.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Lapua",
+      "region": "Etelä-Pohjanmaa",
+      "page": "lapua.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Soini",
+      "region": "Etelä-Pohjanmaa",
+      "page": "soini.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Seinäjoki",
+      "region": "Etelä-Pohjanmaa",
+      "page": "seinajoki.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Teuva",
+      "region": "Etelä-Pohjanmaa",
+      "page": "teuva.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Vimpeli",
+      "region": "Etelä-Pohjanmaa",
+      "page": "vimpeli.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Ähtäri",
+      "region": "Etelä-Pohjanmaa",
+      "page": "ahtari.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Enonkoski",
+      "region": "Etelä-Savo",
+      "page": "enonkoski.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Hirvensalmi",
+      "region": "Etelä-Savo",
+      "page": "hirvensalmi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Juva",
+      "region": "Etelä-Savo",
+      "page": "juva.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Kangasniemi",
+      "region": "Etelä-Savo",
+      "page": "kangasniemi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Mikkeli",
+      "region": "Etelä-Savo",
+      "page": "mikkeli.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Mäntyharju",
+      "region": "Etelä-Savo",
+      "page": "mantyharju.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Pieksämäki",
+      "region": "Etelä-Savo",
+      "page": "pieksamaki.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Puumala",
+      "region": "Etelä-Savo",
+      "page": "puumala.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Rantasalmi",
+      "region": "Etelä-Savo",
+      "page": "rantasalmi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Savonlinna",
+      "region": "Etelä-Savo",
+      "page": "savonlinna.html",
+      "stayRecords": 10,
+      "status": "existing"
+    },
+    {
+      "name": "Sulkava",
+      "region": "Etelä-Savo",
+      "page": "sulkava.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Hyrynsalmi",
+      "region": "Kainuu",
+      "page": "hyrynsalmi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kajaani",
+      "region": "Kainuu",
+      "page": "kajaani.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Kuhmo",
+      "region": "Kainuu",
+      "page": "kuhmo.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Paltamo",
+      "region": "Kainuu",
+      "page": "paltamo.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Puolanka",
+      "region": "Kainuu",
+      "page": "puolanka.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Ristijärvi",
+      "region": "Kainuu",
+      "page": "ristijarvi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Sotkamo",
+      "region": "Kainuu",
+      "page": "sotkamo.html",
+      "stayRecords": 7,
+      "status": "existing"
+    },
+    {
+      "name": "Suomussalmi",
+      "region": "Kainuu",
+      "page": "suomussalmi.html",
+      "stayRecords": 8,
+      "status": "existing"
+    },
+    {
+      "name": "Forssa",
+      "region": "Kanta-Häme",
+      "page": "forssa.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Hattula",
+      "region": "Kanta-Häme",
+      "page": "hattula.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Hausjärvi",
+      "region": "Kanta-Häme",
+      "page": "hausjarvi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Humppila",
+      "region": "Kanta-Häme",
+      "page": "humppila.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Hämeenlinna",
+      "region": "Kanta-Häme",
+      "page": "hameenlinna.html",
+      "stayRecords": 7,
+      "status": "existing"
+    },
+    {
+      "name": "Janakkala",
+      "region": "Kanta-Häme",
+      "page": "janakkala.html",
+      "stayRecords": 3,
+      "status": "added"
+    },
+    {
+      "name": "Jokioinen",
+      "region": "Kanta-Häme",
+      "page": "jokioinen.html",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Loppi",
+      "region": "Kanta-Häme",
+      "page": "loppi.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Riihimäki",
+      "region": "Kanta-Häme",
+      "page": "riihimaki.html",
+      "stayRecords": 1,
+      "status": "redirect-reviewed"
+    },
+    {
+      "name": "Tammela",
+      "region": "Kanta-Häme",
+      "page": "tammela.html",
+      "stayRecords": 3,
+      "status": "added"
+    },
+    {
+      "name": "Ypäjä",
+      "region": "Kanta-Häme",
+      "page": "ypaja.html",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Halsua",
+      "region": "Keski-Pohjanmaa",
+      "page": "halsua.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kannus",
+      "region": "Keski-Pohjanmaa",
+      "page": "kannus.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kaustinen",
+      "region": "Keski-Pohjanmaa",
+      "page": "kaustinen.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Kokkola",
+      "region": "Keski-Pohjanmaa",
+      "page": "kokkola.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Lestijärvi",
+      "region": "Keski-Pohjanmaa",
+      "page": "lestijarvi.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Perho",
+      "region": "Keski-Pohjanmaa",
+      "page": "perho.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Toholampi",
+      "region": "Keski-Pohjanmaa",
+      "page": "toholampi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Veteli",
+      "region": "Keski-Pohjanmaa",
+      "page": "veteli.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Hankasalmi",
+      "region": "Keski-Suomi",
+      "page": "hankasalmi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Joutsa",
+      "region": "Keski-Suomi",
+      "page": "joutsa.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Jyväskylä",
+      "region": "Keski-Suomi",
+      "page": "jyvaskyla.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Jämsä",
+      "region": "Keski-Suomi",
+      "page": "jamsa.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Kannonkoski",
+      "region": "Keski-Suomi",
+      "page": "kannonkoski.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Karstula",
+      "region": "Keski-Suomi",
+      "page": "karstula.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Keuruu",
+      "region": "Keski-Suomi",
+      "page": "keuruu.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Kinnula",
+      "region": "Keski-Suomi",
+      "page": "kinnula.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Kivijärvi",
+      "region": "Keski-Suomi",
+      "page": "kivijarvi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Konnevesi",
+      "region": "Keski-Suomi",
+      "page": "konnevesi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kyyjärvi",
+      "region": "Keski-Suomi",
+      "page": "kyyjarvi.html",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Laukaa",
+      "region": "Keski-Suomi",
+      "page": "laukaa.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Luhanka",
+      "region": "Keski-Suomi",
+      "page": "luhanka.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Multia",
+      "region": "Keski-Suomi",
+      "page": "multia.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Muurame",
+      "region": "Keski-Suomi",
+      "page": "muurame.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Petäjävesi",
+      "region": "Keski-Suomi",
+      "page": "petajavesi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Pihtipudas",
+      "region": "Keski-Suomi",
+      "page": "pihtipudas.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Saarijärvi",
+      "region": "Keski-Suomi",
+      "page": "saarijarvi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Toivakka",
+      "region": "Keski-Suomi",
+      "page": "toivakka.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Uurainen",
+      "region": "Keski-Suomi",
+      "page": "uurainen.html",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Viitasaari",
+      "region": "Keski-Suomi",
+      "page": "viitasaari.html",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Äänekoski",
+      "region": "Keski-Suomi",
+      "page": "aanekoski.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Hamina",
+      "region": "Kymenlaakso",
+      "page": "hamina.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Kotka",
+      "region": "Kymenlaakso",
+      "page": "kotka.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kouvola",
+      "region": "Kymenlaakso",
+      "page": "kouvola.html",
+      "stayRecords": 9,
+      "status": "existing"
+    },
+    {
+      "name": "Miehikkälä",
+      "region": "Kymenlaakso",
+      "page": "miehikkala.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Pyhtää",
+      "region": "Kymenlaakso",
+      "page": "pyhtaa.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Virolahti",
+      "region": "Kymenlaakso",
+      "page": "virolahti.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Enontekiö",
+      "region": "Lappi",
+      "page": "enontekio.html",
+      "stayRecords": 7,
+      "status": "existing"
+    },
+    {
+      "name": "Inari",
+      "region": "Lappi",
+      "page": "inari.html",
+      "stayRecords": 13,
+      "status": "existing"
+    },
+    {
+      "name": "Kemi",
+      "region": "Lappi",
+      "page": "kemi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Kemijärvi",
+      "region": "Lappi",
+      "page": "kemijarvi.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Keminmaa",
+      "region": "Lappi",
+      "page": "keminmaa.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kittilä",
+      "region": "Lappi",
+      "page": "kittila.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Kolari",
+      "region": "Lappi",
+      "page": "kolari.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Muonio",
+      "region": "Lappi",
+      "page": "muonio.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Pelkosenniemi",
+      "region": "Lappi",
+      "page": "pelkosenniemi.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Pello",
+      "region": "Lappi",
+      "page": "pello.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Posio",
+      "region": "Lappi",
+      "page": "posio.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Ranua",
+      "region": "Lappi",
+      "page": "ranua.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Rovaniemi",
+      "region": "Lappi",
+      "page": "rovaniemi.html",
+      "stayRecords": 8,
+      "status": "existing"
+    },
+    {
+      "name": "Salla",
+      "region": "Lappi",
+      "page": "salla.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Savukoski",
+      "region": "Lappi",
+      "page": "savukoski.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Simo",
+      "region": "Lappi",
+      "page": "simo.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Sodankylä",
+      "region": "Lappi",
+      "page": "sodankyla.html",
+      "stayRecords": 11,
+      "status": "existing"
+    },
+    {
+      "name": "Tervola",
+      "region": "Lappi",
+      "page": "tervola.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Tornio",
+      "region": "Lappi",
+      "page": "tornio.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Utsjoki",
+      "region": "Lappi",
+      "page": "utsjoki.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Ylitornio",
+      "region": "Lappi",
+      "page": "ylitornio.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Akaa",
+      "region": "Pirkanmaa",
+      "page": "akaa.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Hämeenkyrö",
+      "region": "Pirkanmaa",
+      "page": "hameenkyro.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Ikaalinen",
+      "region": "Pirkanmaa",
+      "page": "ikaalinen.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Juupajoki",
+      "region": "Pirkanmaa",
+      "page": "juupajoki.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Kangasala",
+      "region": "Pirkanmaa",
+      "page": "kangasala.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kihniö",
+      "region": "Pirkanmaa",
+      "page": "kihnio.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kuhmoinen",
+      "region": "Pirkanmaa",
+      "page": "kuhmoinen.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Lempäälä",
+      "region": "Pirkanmaa",
+      "page": "lempaala.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Mänttä-Vilppula",
+      "region": "Pirkanmaa",
+      "page": "mantta-vilppula.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Nokia",
+      "region": "Pirkanmaa",
+      "page": "nokia.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Orivesi",
+      "region": "Pirkanmaa",
+      "page": "orivesi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Parkano",
+      "region": "Pirkanmaa",
+      "page": "parkano.html",
+      "stayRecords": 1,
+      "status": "redirect-reviewed"
+    },
+    {
+      "name": "Pirkkala",
+      "region": "Pirkanmaa",
+      "page": "pirkkala.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Punkalaidun",
+      "region": "Pirkanmaa",
+      "page": "punkalaidun.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Pälkäne",
+      "region": "Pirkanmaa",
+      "page": "palkane.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Ruovesi",
+      "region": "Pirkanmaa",
+      "page": "ruovesi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Sastamala",
+      "region": "Pirkanmaa",
+      "page": "sastamala.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Tampere",
+      "region": "Pirkanmaa",
+      "page": "tampere.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Urjala",
+      "region": "Pirkanmaa",
+      "page": "urjala.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Valkeakoski",
+      "region": "Pirkanmaa",
+      "page": "valkeakoski.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Vesilahti",
+      "region": "Pirkanmaa",
+      "page": "vesilahti.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Virrat",
+      "region": "Pirkanmaa",
+      "page": "virrat.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Ylöjärvi",
+      "region": "Pirkanmaa",
+      "page": "ylojarvi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kaskinen",
+      "region": "Pohjanmaa",
+      "page": "kaskinen.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Korsnäs",
+      "region": "Pohjanmaa",
+      "page": "korsnas.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kristiinankaupunki",
+      "region": "Pohjanmaa",
+      "page": "kristiinankaupunki.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Kruunupyy",
+      "region": "Pohjanmaa",
+      "page": "kruunupyy.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Laihia",
+      "region": "Pohjanmaa",
+      "page": "laihia.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Luoto",
+      "region": "Pohjanmaa",
+      "page": "luoto.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Maalahti",
+      "region": "Pohjanmaa",
+      "page": "maalahti.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Mustasaari",
+      "region": "Pohjanmaa",
+      "page": "mustasaari.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Närpiö",
+      "region": "Pohjanmaa",
+      "page": "narpio.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Pedersören kunta",
+      "region": "Pohjanmaa",
+      "page": "pedersore.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Pietarsaari",
+      "region": "Pohjanmaa",
+      "page": "pietarsaari.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Uusikaarlepyy",
+      "region": "Pohjanmaa",
+      "page": "uusikaarlepyy.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Vaasa",
+      "region": "Pohjanmaa",
+      "page": "vaasa.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Vöyri",
+      "region": "Pohjanmaa",
+      "page": "voyri.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Heinävesi",
+      "region": "Pohjois-Karjala",
+      "page": "heinavesi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Ilomantsi",
+      "region": "Pohjois-Karjala",
+      "page": "ilomantsi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Joensuu",
+      "region": "Pohjois-Karjala",
+      "page": "joensuu.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Juuka",
+      "region": "Pohjois-Karjala",
+      "page": "juuka.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Kitee",
+      "region": "Pohjois-Karjala",
+      "page": "kitee.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Kontiolahti",
+      "region": "Pohjois-Karjala",
+      "page": "kontiolahti.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Lieksa",
+      "region": "Pohjois-Karjala",
+      "page": "lieksa.html",
+      "stayRecords": 6,
+      "status": "redirect-reviewed"
+    },
+    {
+      "name": "Liperi",
+      "region": "Pohjois-Karjala",
+      "page": "liperi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Nurmes",
+      "region": "Pohjois-Karjala",
+      "page": "nurmes.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Outokumpu",
+      "region": "Pohjois-Karjala",
+      "page": "outokumpu.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Polvijärvi",
+      "region": "Pohjois-Karjala",
+      "page": "polvijarvi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Rääkkylä",
+      "region": "Pohjois-Karjala",
+      "page": "raakkyla.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Tohmajärvi",
+      "region": "Pohjois-Karjala",
+      "page": "tohmajarvi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Alavieska",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "alavieska.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Haapajärvi",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "haapajarvi.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Haapavesi",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "haapavesi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Hailuoto",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "hailuoto.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Ii",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "ii.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Kalajoki",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "kalajoki.html",
+      "stayRecords": 9,
+      "status": "existing"
+    },
+    {
+      "name": "Kempele",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "kempele.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Kuusamo",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "kuusamo.html",
+      "stayRecords": 16,
+      "status": "existing"
+    },
+    {
+      "name": "Kärsämäki",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "karsamaki.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Liminka",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "liminka.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Lumijoki",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "lumijoki.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Merijärvi",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "merijarvi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Muhos",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "muhos.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Nivala",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "nivala.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Oulainen",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "oulainen.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Oulu",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "oulu.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Pudasjärvi",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "pudasjarvi.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Pyhäjoki",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "pyhajoki.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Pyhäjärvi",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "pyhajarvi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Pyhäntä",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "pyhanta.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Raahe",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "raahe.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Reisjärvi",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "reisjarvi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Sievi",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "sievi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Siikajoki",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "siikajoki.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Siikalatva",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "siikalatva.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Taivalkoski",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "taivalkoski.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Tyrnävä",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "tyrnava.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Utajärvi",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "utajarvi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Vaala",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "vaala.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Ylivieska",
+      "region": "Pohjois-Pohjanmaa",
+      "page": "ylivieska.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Iisalmi",
+      "region": "Pohjois-Savo",
+      "page": "iisalmi.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Joroinen",
+      "region": "Pohjois-Savo",
+      "page": "joroinen.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kaavi",
+      "region": "Pohjois-Savo",
+      "page": "kaavi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Keitele",
+      "region": "Pohjois-Savo",
+      "page": "keitele.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kiuruvesi",
+      "region": "Pohjois-Savo",
+      "page": "kiuruvesi.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kuopio",
+      "region": "Pohjois-Savo",
+      "page": "kuopio.html",
+      "stayRecords": 7,
+      "status": "existing"
+    },
+    {
+      "name": "Lapinlahti",
+      "region": "Pohjois-Savo",
+      "page": "lapinlahti.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Leppävirta",
+      "region": "Pohjois-Savo",
+      "page": "leppavirta.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Pielavesi",
+      "region": "Pohjois-Savo",
+      "page": "pielavesi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Rautalampi",
+      "region": "Pohjois-Savo",
+      "page": "rautalampi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Rautavaara",
+      "region": "Pohjois-Savo",
+      "page": "rautavaara.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Siilinjärvi",
+      "region": "Pohjois-Savo",
+      "page": "siilinjarvi.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Sonkajärvi",
+      "region": "Pohjois-Savo",
+      "page": "sonkajarvi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Suonenjoki",
+      "region": "Pohjois-Savo",
+      "page": "suonenjoki.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Tervo",
+      "region": "Pohjois-Savo",
+      "page": "tervo.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Tuusniemi",
+      "region": "Pohjois-Savo",
+      "page": "tuusniemi.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Varkaus",
+      "region": "Pohjois-Savo",
+      "page": "varkaus.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Vesanto",
+      "region": "Pohjois-Savo",
+      "page": "vesanto.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Vieremä",
+      "region": "Pohjois-Savo",
+      "page": "vierema.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Asikkala",
+      "region": "Päijät-Häme",
+      "page": "asikkala.html",
+      "stayRecords": 9,
+      "status": "existing"
+    },
+    {
+      "name": "Hartola",
+      "region": "Päijät-Häme",
+      "page": "hartola.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Heinola",
+      "region": "Päijät-Häme",
+      "page": "heinola.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Hollola",
+      "region": "Päijät-Häme",
+      "page": "hollola.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Iitti",
+      "region": "Päijät-Häme",
+      "page": "iitti.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kärkölä",
+      "region": "Päijät-Häme",
+      "page": "karkola.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Lahti",
+      "region": "Päijät-Häme",
+      "page": "lahti.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Orimattila",
+      "region": "Päijät-Häme",
+      "page": "orimattila.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Padasjoki",
+      "region": "Päijät-Häme",
+      "page": "padasjoki.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Sysmä",
+      "region": "Päijät-Häme",
+      "page": "sysma.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Eura",
+      "region": "Satakunta",
+      "page": "eura.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Eurajoki",
+      "region": "Satakunta",
+      "page": "eurajoki.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Harjavalta",
+      "region": "Satakunta",
+      "page": "harjavalta.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Huittinen",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Huittinen",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Jämijärvi",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=J%C3%A4mij%C3%A4rvi",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Kankaanpää",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Kankaanp%C3%A4%C3%A4",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Karvia",
+      "region": "Satakunta",
+      "page": "karvia.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Kokemäki",
+      "region": "Satakunta",
+      "page": "kokemaki.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Merikarvia",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Merikarvia",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Nakkila",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Nakkila",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Pomarkku",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Pomarkku",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Pori",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Pori",
+      "stayRecords": 4,
+      "status": "added"
+    },
+    {
+      "name": "Rauma",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Rauma",
+      "stayRecords": 4,
+      "status": "added"
+    },
+    {
+      "name": "Siikainen",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Siikainen",
+      "stayRecords": 1,
+      "status": "redirect-reviewed"
+    },
+    {
+      "name": "Säkylä",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=S%C3%A4kyl%C3%A4",
+      "stayRecords": 1,
+      "status": "redirect-reviewed"
+    },
+    {
+      "name": "Ulvila",
+      "region": "Satakunta",
+      "page": "satakunta-kunta.html?kunta=Ulvila",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Askola",
+      "region": "Uusimaa",
+      "page": "askola.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Espoo",
+      "region": "Uusimaa",
+      "page": "espoo.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Hanko",
+      "region": "Uusimaa",
+      "page": "hanko.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Helsinki",
+      "region": "Uusimaa",
+      "page": "helsinki.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Hyvinkää",
+      "region": "Uusimaa",
+      "page": "hyvinkaa.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Inkoo",
+      "region": "Uusimaa",
+      "page": "inkoo.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Järvenpää",
+      "region": "Uusimaa",
+      "page": "jarvenpaa.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Karkkila",
+      "region": "Uusimaa",
+      "page": "karkkila.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kauniainen",
+      "region": "Uusimaa",
+      "page": "kauniainen.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kerava",
+      "region": "Uusimaa",
+      "page": "kerava.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kirkkonummi",
+      "region": "Uusimaa",
+      "page": "kirkkonummi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Lapinjärvi",
+      "region": "Uusimaa",
+      "page": "lapinjarvi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Lohja",
+      "region": "Uusimaa",
+      "page": "lohja.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Loviisa",
+      "region": "Uusimaa",
+      "page": "loviisa.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Myrskylä",
+      "region": "Uusimaa",
+      "page": "myrskyla.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Mäntsälä",
+      "region": "Uusimaa",
+      "page": "mantsala.html",
+      "stayRecords": 2,
+      "status": "existing"
+    },
+    {
+      "name": "Nurmijärvi",
+      "region": "Uusimaa",
+      "page": "nurmijarvi.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Pornainen",
+      "region": "Uusimaa",
+      "page": "pornainen.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Porvoo",
+      "region": "Uusimaa",
+      "page": "porvoo.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Pukkila",
+      "region": "Uusimaa",
+      "page": "pukkila.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Raasepori",
+      "region": "Uusimaa",
+      "page": "raasepori.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Sipoo",
+      "region": "Uusimaa",
+      "page": "sipoo.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Siuntio",
+      "region": "Uusimaa",
+      "page": "siuntio.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Tuusula",
+      "region": "Uusimaa",
+      "page": "tuusula.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Vantaa",
+      "region": "Uusimaa",
+      "page": "vantaa.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Vihti",
+      "region": "Uusimaa",
+      "page": "vihti.html",
+      "stayRecords": 4,
+      "status": "existing"
+    },
+    {
+      "name": "Aura",
+      "region": "Varsinais-Suomi",
+      "page": "aura.html",
+      "stayRecords": 0,
+      "status": "existing"
+    },
+    {
+      "name": "Kaarina",
+      "region": "Varsinais-Suomi",
+      "page": "kaarina.html",
+      "stayRecords": 3,
+      "status": "added"
+    },
+    {
+      "name": "Kemiönsaari",
+      "region": "Varsinais-Suomi",
+      "page": "kemionsaari.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Koski Tl",
+      "region": "Varsinais-Suomi",
+      "page": "koski-tl.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Kustavi",
+      "region": "Varsinais-Suomi",
+      "page": "kustavi.html",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Laitila",
+      "region": "Varsinais-Suomi",
+      "page": "laitila.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Lieto",
+      "region": "Varsinais-Suomi",
+      "page": "lieto.html",
+      "stayRecords": 3,
+      "status": "added"
+    },
+    {
+      "name": "Loimaa",
+      "region": "Varsinais-Suomi",
+      "page": "loimaa.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Marttila",
+      "region": "Varsinais-Suomi",
+      "page": "marttila.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Masku",
+      "region": "Varsinais-Suomi",
+      "page": "masku.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Mynämäki",
+      "region": "Varsinais-Suomi",
+      "page": "mynamaki.html",
+      "stayRecords": 2,
+      "status": "redirect-reviewed"
+    },
+    {
+      "name": "Naantali",
+      "region": "Varsinais-Suomi",
+      "page": "naantali.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Nousiainen",
+      "region": "Varsinais-Suomi",
+      "page": "nousiainen.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Oripää",
+      "region": "Varsinais-Suomi",
+      "page": "oripaa.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Paimio",
+      "region": "Varsinais-Suomi",
+      "page": "paimio.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Parainen",
+      "region": "Varsinais-Suomi",
+      "page": "parainen.html",
+      "stayRecords": 5,
+      "status": "existing"
+    },
+    {
+      "name": "Pyhäranta",
+      "region": "Varsinais-Suomi",
+      "page": "pyharanta.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Pöytyä",
+      "region": "Varsinais-Suomi",
+      "page": "poytya.html",
+      "stayRecords": 3,
+      "status": "added"
+    },
+    {
+      "name": "Raisio",
+      "region": "Varsinais-Suomi",
+      "page": "raisio.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Rusko",
+      "region": "Varsinais-Suomi",
+      "page": "rusko.html",
+      "stayRecords": 0,
+      "status": "added"
+    },
+    {
+      "name": "Salo",
+      "region": "Varsinais-Suomi",
+      "page": "salo.html",
+      "stayRecords": 6,
+      "status": "existing"
+    },
+    {
+      "name": "Sauvo",
+      "region": "Varsinais-Suomi",
+      "page": "sauvo.html",
+      "stayRecords": 1,
+      "status": "existing"
+    },
+    {
+      "name": "Somero",
+      "region": "Varsinais-Suomi",
+      "page": "somero.html",
+      "stayRecords": 3,
+      "status": "existing"
+    },
+    {
+      "name": "Taivassalo",
+      "region": "Varsinais-Suomi",
+      "page": "taivassalo.html",
+      "stayRecords": 1,
+      "status": "added"
+    },
+    {
+      "name": "Turku",
+      "region": "Varsinais-Suomi",
+      "page": "turku.html",
+      "stayRecords": 3,
+      "status": "added"
+    },
+    {
+      "name": "Uusikaupunki",
+      "region": "Varsinais-Suomi",
+      "page": "uusikaupunki.html",
+      "stayRecords": 2,
+      "status": "added"
+    },
+    {
+      "name": "Vehmaa",
+      "region": "Varsinais-Suomi",
+      "page": "vehmaa.html",
+      "stayRecords": 2,
+      "status": "added"
+    }
+  ]
+}
