@@ -36,3 +36,5 @@ html body.ms-guide-town main details.ms-guide-service>summary{display:flex!impor
 html body.ms-guide-town main details.ms-guide-service>summary::-webkit-details-marker{display:none}
 html body.ms-guide-town main details.ms-guide-service>summary::after{content:''!important;width:9px;height:9px;border-right:2px solid #155246;border-bottom:2px solid #155246;transform:rotate(45deg);margin-left:auto;flex:none}
 html body.ms-guide-town main details.ms-guide-service[open]>summary::after{transform:rotate(225deg)}
+
+main details.ms-local-services{background:white;border:1px solid #d2e0d7;border-radius:16px;margin:8px 0;padding:12px 14px;color:#155246}main details.ms-local-services>summary{font-weight:750;cursor:pointer;min-height:32px}main details.ms-local-services>a{display:block;padding:10px 0;border-top:1px solid #d2e0d7;color:#155246;font-weight:650}main details.ms-local-services>p{font-size:14px;line-height:1.45}
