@@ -96,14 +96,19 @@ html.ms-home-lake body.ms375-home :is(.ms480-grid>a.ms480-card,.ms382-feature) :
 html.ms-home-lake body.ms375-home :is(.ms480-copy small,.ms382-feature-copy small){color:var(--home-muted)!important}
 html.ms-home-lake body.ms375-home .ms480-grid>a.ms480-nearby,
 html.ms-home-lake body.ms375-home .ms382-feature.ms382-nearby{
-  background:var(--home-blue)!important;
-  color:var(--home-white)!important;
-  border-color:var(--home-blue)!important;
+  background:var(--home-blue-light)!important;
+  color:var(--home-blue)!important;
+  border-color:var(--home-blue-line)!important;
 }
-html.ms-home-lake body.ms375-home :is(.ms480-nearby,.ms382-nearby) :is(strong,small,.ms480-icon,.ms480-chevron,.ms382-feature-symbol,.ms382-feature-next){
-  color:var(--home-white)!important;
+html.ms-home-lake body.ms375-home .ms480-grid>a.ms480-card.ms480-nearby :is(.ms480-copy strong,.ms480-icon,.ms480-icon svg,.ms480-chevron),
+html.ms-home-lake body.ms375-home .ms382-feature.ms382-nearby :is(.ms382-feature-copy strong,.ms382-feature-symbol,.ms382-feature-symbol svg,.ms382-feature-next){
+  color:var(--home-blue)!important;
 }
-html.ms-home-lake body.ms375-home .ms382-nearby .ms382-feature-next{background:rgba(255,255,255,.15)!important}
+html.ms-home-lake body.ms375-home .ms480-grid>a.ms480-nearby .ms480-copy small,
+html.ms-home-lake body.ms375-home .ms382-feature.ms382-nearby .ms382-feature-copy small{
+  color:var(--home-ink)!important;
+}
+html.ms-home-lake body.ms375-home .ms382-nearby .ms382-feature-next{background:rgba(255,255,255,.75)!important}
 html.ms-home-lake body.ms375-home .ms480-map-quick{
   background:var(--home-white)!important;
   color:var(--home-blue)!important;
