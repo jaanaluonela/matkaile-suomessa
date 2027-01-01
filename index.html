@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 
-<html lang="fi">
+<html lang="fi" class="ms-home-lake">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
-<meta content="#104d43" name="theme-color"/>
+<meta content="#29566C" name="theme-color"/>
 <meta content="Matkalla Suomessa – löydä Suomen paikkakunnat, yöpymispaikat, nähtävyydet ja kiinnostavat pysähdykset." name="description"/>
 <title>Matkalla Suomessa – Vapaus kulkea · Ilo löytää</title>
 <script defer="" src="kunnat-v200.js?v=375"></script>
@@ -49,6 +49,90 @@ html body.ms375-home .ms382-feature .ms382-feature-symbol{align-self:center}
 html body.ms375-home .ms382-feature.ms-combined-stay .ms382-feature-top{grid-template-columns:126px minmax(0,1fr) 23px!important}
 html body.ms375-home .ms382-feature.ms-combined-stay .ms-stay-signs{display:flex!important;gap:8px;width:126px!important;height:60px!important}
 html body.ms375-home .ms382-feature.ms-combined-stay .ms-road-symbol{width:56px!important;height:56px!important;margin:0!important}
+}
+</style><style id="ms-home-lake-colours">
+/* Only the homepage: lake blue, warm sand, and quiet green accents. */
+html.ms-home-lake{
+  --home-blue:#29566C;
+  --home-blue-deep:#224A5E;
+  --home-blue-light:#E5EFF3;
+  --home-blue-line:#C8D9DF;
+  --home-sand:#F4F2E9;
+  --home-sand-line:#DDD9CC;
+  --home-green:#64836B;
+  --home-ink:#263D47;
+  --home-muted:#52646A;
+  --home-white:#FFFFFF;
+  --ms-guide-bg:var(--home-sand);
+  --ms-guide-green:var(--home-blue);
+  --ms-guide-border:var(--home-blue-line);
+  --ms-guide-active:var(--home-blue-light);
+  --ink:var(--home-blue);
+  --muted:var(--home-muted);
+  --line:var(--home-blue-line);
+  --paper:var(--home-sand);
+  background:var(--home-sand);
+}
+html.ms-home-lake body.ms375-home{
+  background:var(--home-sand)!important;
+  color:var(--home-blue)!important;
+}
+html.ms-home-lake body.ms375-home :is(.ms480-brand,.ms480-brand strong,.ms480-welcome,.ms480-welcome h1,.ms382-brand strong,.ms382-hero h1,.ms375-brand strong){color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home .ms480-page{background:var(--home-sand)!important;color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home .ms480-search{background:var(--home-white)!important;border-color:var(--home-blue-line)!important}
+html.ms-home-lake body.ms375-home .ms480-search>span{color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home :is(.ms480-search input,.ms382-search input){color:var(--home-ink)!important}
+html.ms-home-lake body.ms375-home :is(.ms480-search input,.ms382-search input)::placeholder{color:#69797E!important;opacity:1}
+html.ms-home-lake body.ms375-home :is(.ms480-search button,.ms382-search-submit){background:var(--home-blue)!important;color:white!important}
+html.ms-home-lake body.ms375-home :is(.ms480-search button,.ms382-search-submit):hover{background:var(--home-blue-deep)!important}
+html.ms-home-lake body.ms375-home .ms480-search:focus-within{outline-color:var(--home-green)!important}
+html.ms-home-lake body.ms375-home .ms480-grid>a.ms480-card,
+html.ms-home-lake body.ms375-home .ms382-feature{
+  background:var(--home-white)!important;
+  color:var(--home-blue)!important;
+  border:1px solid var(--home-blue-line)!important;
+}
+html.ms-home-lake body.ms375-home :is(.ms480-grid>a.ms480-card,.ms382-feature) :is(.ms480-copy strong,.ms382-feature-copy strong,.ms480-icon,.ms382-feature-symbol,.ms480-chevron,.ms382-feature-next){color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home :is(.ms480-copy small,.ms382-feature-copy small){color:var(--home-muted)!important}
+html.ms-home-lake body.ms375-home .ms480-grid>a.ms480-nearby,
+html.ms-home-lake body.ms375-home .ms382-feature.ms382-nearby{
+  background:var(--home-blue)!important;
+  color:var(--home-white)!important;
+  border-color:var(--home-blue)!important;
+}
+html.ms-home-lake body.ms375-home :is(.ms480-nearby,.ms382-nearby) :is(strong,small,.ms480-icon,.ms480-chevron,.ms382-feature-symbol,.ms382-feature-next){
+  color:var(--home-white)!important;
+}
+html.ms-home-lake body.ms375-home .ms382-nearby .ms382-feature-next{background:rgba(255,255,255,.15)!important}
+html.ms-home-lake body.ms375-home .ms480-map-quick{
+  background:var(--home-white)!important;
+  color:var(--home-blue)!important;
+  border-color:var(--home-sand-line)!important;
+}
+html.ms-home-lake body.ms375-home .ms480-map-quick svg{color:#526E57!important}
+html.ms-home-lake body.ms375-home :is(a,button,input):focus-visible{outline-color:#64836B!important}
+html.ms-home-lake body.ms375-home .ms429-suggest{border-color:var(--home-blue-line)!important;box-shadow:0 10px 24px #29495722!important}
+html.ms-home-lake body.ms375-home .ms429-suggest a{color:var(--home-blue)!important;border-color:var(--home-blue-light)!important}
+html.ms-home-lake body.ms375-home .ms429-suggest a:is(:hover,:focus){background:var(--home-blue-light)!important}
+html.ms-home-lake body.ms375-home .ms429-suggest small{color:var(--home-muted)!important}
+/* The unified bottom navigation may live next to, rather than inside, body. */
+html.ms-home-lake :is(#ms-unified-bottom,#ms-approved-nav,.ms375-bottom){background:var(--home-white)!important;box-shadow:0 -1px 0 var(--home-blue-line)!important;border-color:var(--home-blue-line)!important}
+html.ms-home-lake :is(#ms-unified-bottom,#ms-approved-nav,.ms375-bottom) a{color:var(--home-blue)!important}
+html.ms-home-lake :is(#ms-unified-bottom,#ms-approved-nav,.ms375-bottom) a svg{color:var(--home-blue)!important;stroke:currentColor!important}
+html.ms-home-lake>#ms-unified-bottom a:nth-child(3) svg,html.ms-home-lake body nav#ms-approved-nav a:nth-child(3) svg{color:var(--home-blue)!important;stroke:var(--home-blue)!important}
+html.ms-home-lake :is(#ms-unified-bottom,#ms-approved-nav,.ms375-bottom) a[aria-current=page]{background:var(--home-blue-light)!important;color:var(--home-blue-deep)!important}
+@media(min-width:1051px){
+html.ms-home-lake body.ms375-home .ms382-header{background:var(--home-white)!important;border-color:var(--home-blue-line)!important}
+html.ms-home-lake body.ms375-home .ms382-desktop{background:var(--home-sand)!important;color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home :is(.ms382-brand em,.ms382-slogan,.ms382-intro){color:var(--home-ink)!important}
+html.ms-home-lake body.ms375-home .ms382-navigation a{color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home .ms382-navigation .ms382-current{border-bottom-color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home .ms382-navigation a:is(:hover,:focus-visible){border-bottom-color:var(--home-green)!important;color:var(--home-blue-deep)!important}
+html.ms-home-lake body.ms375-home .ms382-magnifier{background:var(--home-blue-light)!important;color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home .ms382-search{background:var(--home-blue-light)!important}
+html.ms-home-lake body.ms375-home .ms382-search-icon{color:var(--home-blue)!important}
+html.ms-home-lake body.ms375-home .ms382-hero{background:var(--home-sand)!important}
+html.ms-home-lake body.ms375-home .ms382-hero::after{background:linear-gradient(90deg,#F4F2E9 0%,rgba(244,242,233,.99) 21%,rgba(244,242,233,.93) 37%,rgba(244,242,233,.3) 59%,rgba(244,242,233,0) 79%)}
 }
 </style></head>
 <body class="ms375 ms375-home"><a class="ms375-skip" href="#ms375-main">Siirry sisältöön</a><header class="ms382-header"><div class="ms382-nav-wrap"><a class="ms382-brand" href="index.html" aria-label="Matkalla Suomessa – etusivu"><svg viewBox="0 0 70 64" aria-hidden="true" class="ms382-logo"><path fill="#3c7d51" d="M7 41 24 13l14 28Z"/><path fill="#245f3e" d="M26 42 45 5l20 37Z"/><path fill="#6ca252" d="M2 44 13 29l11 15Z"/><path stroke="#1885a9" stroke-width="6" stroke-linecap="round" fill="none" d="M4 52c16-12 25 10 42 0 7-4 10-5 18-3"/><path stroke="#075f83" stroke-width="4" stroke-linecap="round" fill="none" d="M7 59c16-9 29 9 50-1"/></svg><span><strong>Matkalla Suomessa</strong><em>Vapaus kulkea · Ilo löytää</em></span></a><nav aria-label="Tietokoneen päävalikko" class="ms382-navigation"><a class="ms382-current" href="index.html" aria-current="page">Koti</a><a href="maakunnat.html">Paikkakunnat</a><a href="leirintaalueet.html">Yöpyminen</a><a href="pysahdy-matkalla.html">Pysähdy matkalla</a><a href="lahella-minua.html">Lähellä minua</a></nav><div class="ms382-utilities"><a class="ms382-magnifier" href="#ms382-haku" aria-label="Siirry hakuun"><svg aria-hidden="true" viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg></a></div></div></header>
