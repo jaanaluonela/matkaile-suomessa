@@ -182,3 +182,60 @@ html#ms-guide-layout body #ms-guide-nav,html#ms-guide-layout body #ms-guide-nav>
 html#ms-guide-layout body.ms375-home .ms480-search{width:100%!important;display:flex!important;align-items:stretch!important}
 html#ms-guide-layout body.ms375-home .ms480-search input{flex:1 1 0%!important;width:0!important;max-width:none!important;min-width:0!important}
 html#ms-guide-layout body.ms375-home .ms480-search>button{flex:0 0 54px!important;align-self:stretch!important;margin:0!important}
+
+/* Same lake-blue theme on every main screen; preserve road signs and coat-of-arms. */
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"],
+html#ms-guide-layout body.maakunnat383,
+html#ms-guide-layout body.ms302-stops-page{background:var(--guide-bg)!important;color:var(--guide-ink)!important}
+html#ms-guide-layout body.maakunnat383 #ms375-main>h1,
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms318-hero--camp h1,
+html#ms-guide-layout body.ms302-stops-page .stop-intro h1,
+html#ms-guide-layout main.near-page h1{
+  color:var(--guide-ink)!important;font:800 clamp(26px,6.8vw,36px)/1.12 var(--guide-font)!important;
+  letter-spacing:-.6px!important;margin:0 0 6px!important;
+}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] main.page>.ms302-crumb,
+html#ms-guide-layout body.maakunnat383 #ms375-main>.breadcrumb,
+html#ms-guide-layout body.ms302-stops-page main>.ms302-crumb{
+  display:flex!important;align-items:center!important;gap:6px!important;
+  color:var(--guide-ink)!important;font:650 13px/1.3 var(--guide-font)!important;
+  margin:0 0 10px!important;padding:0!important;min-height:0!important;height:auto!important;background:none!important;
+}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] main.page>.ms302-crumb *,
+html#ms-guide-layout body.maakunnat383 #ms375-main>.breadcrumb *{color:inherit!important}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms318-hero--camp{padding:0!important;margin:0 0 12px!important;background:transparent!important}
+html#ms-guide-layout body.maakunnat383 #regions-list .ms-region-direct,
+html#ms-guide-layout body.maakunnat383 #regions-list .region-card{border-color:var(--guide-line)!important}
+html#ms-guide-layout body.maakunnat383 #regions-list .ms-region-name,
+html#ms-guide-layout body.maakunnat383 #regions-list .ms-region-direct::after,
+html#ms-guide-layout body.maakunnat383 #regions-list .region-card summary::after{color:var(--guide-ink)!important}
+html#ms-guide-layout body.maakunnat383 #regions-list .ms-region-count{color:var(--guide-muted)!important}
+html#ms-guide-layout body.maakunnat383 #regions-list .ms-region-direct:hover{background:var(--guide-active)!important;border-color:var(--guide-ink)!important}
+html#ms-guide-layout body.maakunnat383 .ms-region-view button[aria-pressed=false]{color:var(--guide-ink)!important;background:transparent!important}
+html#ms-guide-layout body.maakunnat383 .ms-region-view button[aria-pressed=true]{color:white!important;background:var(--guide-ink)!important}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] #ms424-search-submit,
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms347-kinds button[data-ms347-kind="all"][aria-pressed=true],
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] #ms425-show{
+  background:var(--guide-ink)!important;color:white!important;border-color:var(--guide-ink)!important;
+}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms347-kinds button{
+  border-color:var(--guide-line)!important;
+}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms347-kinds button[data-ms347-kind="all"][aria-pressed=true]{
+  box-shadow:0 0 0 2px var(--guide-active)!important;
+}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms347-kinds button[data-ms347-kind]:not([data-ms347-kind="all"])[aria-pressed=true]{
+  background:white!important;color:var(--guide-ink)!important;border-color:var(--guide-ink)!important;
+  box-shadow:inset 0 0 0 2px var(--guide-ink),0 0 0 2px var(--guide-active)!important;
+}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms347-kinds button[data-ms347-kind]:not([data-ms347-kind="all"])[aria-pressed=true]::after{background:var(--guide-ink)!important}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] :is(.v243-filter-grid,.v243-filter-field select,.ms275-services-choices label,.ms318-camp-sidebar,.ms483-extra,.ms483-near,.ms296-note){
+  border-color:var(--guide-line)!important;
+}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms296-note{background:var(--guide-bg)!important;color:var(--guide-ink)!important}
+html#ms-guide-layout body.ms302-stops-page .np-primary{border-color:var(--guide-line)!important}
+html#ms-guide-layout body.ms302-stops-page .location-fields select{
+  font-size:15px!important;font-weight:650!important;padding:8px 7px!important;min-width:0!important;
+}
+html#ms-guide-layout body.ms302-stops-page .location-fields select:disabled{color:#71838A!important}
+@media(max-width:350px){html#ms-guide-layout body.ms302-stops-page .location-fields{grid-template-columns:1fr!important}}
