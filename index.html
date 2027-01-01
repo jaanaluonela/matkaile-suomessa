@@ -221,12 +221,13 @@ html.ms-home-lake body.ms375-home .ms480-map-quick {border-color:var(--home-blue
     font-weight:700!important;letter-spacing:-.2px;
   }
 }
+/* Use the same light, standard-height navigation as the other pages. */
 html.ms-home-lake :is(#ms-unified-bottom,#ms-approved-nav,.ms375-bottom){
-  background:var(--home-blue)!important;border-color:var(--home-blue-deep)!important;
-  box-shadow:0 -1px 0 rgba(41,71,82,.18)!important;
+  background:#fff!important;border-color:var(--home-blue-line)!important;
+  box-shadow:0 -1px 0 var(--home-blue-line)!important;
 }
 html.ms-home-lake :is(#ms-unified-bottom,#ms-approved-nav,.ms375-bottom) a {
-  color:var(--home-nav-text)!important;
+  color:var(--home-blue)!important;
 }
 html.ms-home-lake :is(#ms-unified-bottom,#ms-approved-nav,.ms375-bottom) a svg {
   color:inherit!important;stroke:currentColor!important;
@@ -236,7 +237,7 @@ html.ms-home-lake body nav#ms-approved-nav a:nth-child(3) svg{
   color:inherit!important;stroke:currentColor!important;
 }
 html.ms-home-lake :is(#ms-unified-bottom,#ms-approved-nav,.ms375-bottom) a[aria-current=page]{
-  background:rgba(255,255,255,.12)!important;color:var(--home-accent)!important;
+  background:var(--home-blue-light)!important;color:var(--home-blue-deep)!important;
 }
 @media(min-width:1051px){
   html.ms-home-lake body.ms375-home .ms382-header{background:var(--home-blue)!important;border-color:var(--home-blue-deep)!important}
