@@ -176,3 +176,9 @@ html#ms-guide-layout main .ms302-actions a:first-child{background:var(--guide-in
   html#ms-guide-layout body.ms302-stops-page main.ms302-stops,
   html#ms-guide-layout main.near-page{padding:18px 24px 12px!important}
 }
+
+/* Legacy navigation styles must not hide the shared bar. */
+html#ms-guide-layout body #ms-guide-nav,html#ms-guide-layout body #ms-guide-nav>a{visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+html#ms-guide-layout body.ms375-home .ms480-search{width:100%!important;display:flex!important;align-items:stretch!important}
+html#ms-guide-layout body.ms375-home .ms480-search input{flex:1 1 0%!important;width:0!important;max-width:none!important;min-width:0!important}
+html#ms-guide-layout body.ms375-home .ms480-search>button{flex:0 0 54px!important;align-self:stretch!important;margin:0!important}
