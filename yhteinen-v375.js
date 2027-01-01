@@ -73,3 +73,6 @@ function init(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+/* Load the shared 2027 page frame for older pages as well. */
+(()=>{if(document.querySelector('script[src*="matkaopas-yhteinen-v2.js"]'))return;const src=document.currentScript?.src||location.href;const s=document.createElement('script');s.src=new URL('matkaopas-yhteinen-v2.js?v=20270101a',src).href;s.defer=true;document.head.append(s)})();
