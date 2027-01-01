@@ -26,18 +26,16 @@ function apply(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
 })();
 
-/* Maakunnissa kaikki kunnat näkyvät ilman erillistä hakua. */
+/* Maakunnissa kaikki kunnat näkyvät aakkosjärjestyksessä ilman hakua. */
 (function(){
  function simplify(){
   const wrap=document.getElementById('ph-all-towns');
   if(!wrap)return;
   const cards=[...wrap.querySelectorAll('.ms334-municipality')];
   if(!cards.length)return;
-  const style=document.createElement('style');
-  style.textContent='#ph-all-towns .ph-town-search,#ph-toggle-towns,#ms334-count{display:none!important} #ph-all-towns{display:block!important;max-height:none!important;overflow:visible!important} #ph-all-towns .ms334-municipality{display:flex!important}';
-  document.head.appendChild(style);
+  wrap.classList.add('ph-open');
   const grid=cards[0].parentElement;
   cards.sort((a,b)=>(a.dataset.town||a.textContent).localeCompare(b.dataset.town||b.textContent,'fi')).forEach(c=>{c.hidden=false;grid.appendChild(c)});
  }
- if(document.readyState==='complete')simplify();else window.addEventListener('load',simplify,{once:true});
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',simplify,{once:true});else simplify();
 })();
