@@ -8,7 +8,7 @@ const links=[['index.html','Koti','<path d="m3 11 9-8 9 8v10H3zM9 21v-7h6v7"/>']
 function init(){
  if(document.getElementById('ms-guide-header'))return;
  document.documentElement.id='ms-guide-layout';
- if(!document.querySelector('link[href*="matkaopas-yhteinen-v2.css"]')){const css=document.createElement('link');css.rel='stylesheet';css.href=href('matkaopas-yhteinen-v2.css?v=20270101a');document.head.append(css)}
+ if(!document.querySelector('link[href*="matkaopas-yhteinen-v2.css"]')){const css=document.createElement('link');css.rel='stylesheet';css.href=href('matkaopas-yhteinen-v2.css?v=20270101b');document.head.append(css)}
  let meta=document.querySelector('meta[name=theme-color]');if(!meta){meta=document.createElement('meta');meta.name='theme-color';document.head.append(meta)}meta.content='#365662';
  const head=document.createElement('header');head.id='ms-guide-header';
  head.innerHTML='<a class="ms-guide-brand" href="'+href('index.html')+'"><svg viewBox="0 0 72 68" aria-hidden="true"><path fill="#C3DED2" d="M9 44 24 14l15 30ZM27 44 47 4l21 40Z"/><path fill="#83B2A0" d="M0 47 13 27l12 20Z"/><path d="M2 57C22 33 35 57 69 42M2 64C25 40 41 65 69 50" fill="none" stroke="#F4D255" stroke-width="6"/></svg><span>Matkalla Suomessa</span></a><p class="ms-guide-tagline">Karavaanarin matkaopas</p>';
