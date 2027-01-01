@@ -41,7 +41,7 @@
    const food=p.type==='stop' && foodRx.test(norm(p.name+' '+(p.description||'')));
    return {...p,city:window.msTownDirectory?.canonical(p.city)||p.city,nature,food,child:!!p.child||childNames.has(p.city+'|'+p.name),kind:p.type==='ruukki'?'ruukki':p.type==='nature'?'sight':p.type};
  }).filter(p=>{
-   const key=norm(p.city).replace(/\W/g,'')+'|'+norm(p.name).replace(/\W/g,'');
+   const key=norm(p.city).replace(/\W/g,'')+'|'+(/kellokas/.test(norm(p.name))&&/luontokeskus/.test(norm(p.name))?'kellokas-entinen-luontokeskus':norm(p.name).replace(/\W/g,''));
    if(known.has(key))return false;
    known.add(key);return true;
  }).sort((a,b)=>String(a.city).localeCompare(String(b.city),'fi')||String(a.name).localeCompare(String(b.name),'fi'));
@@ -80,7 +80,7 @@
    if(category==='special')return !!p.special;
    if(category==='child')return !!p.child;
    if(category==='ruukki')return p.kind==='ruukki';
-   if(category==='outlet')return p.kind==='outlet';
+   if(category==='outlet')return p.kind==='outlet'||p.shop===true;
    if(category==='nature')return p.nature;
    if(category==='sight')return p.special||p.kind==='sight'&&!p.nature;
    if(category==='stop')return p.kind==='stop'&&!p.food;
