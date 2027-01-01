@@ -198,28 +198,28 @@ window.caravanPlaces=[
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=Hummelparantie+161+Porvoo"
   },
   {
-  "id": "loviisa-camping",
-  "name": "Loviisa Camping",
-  "city": "Loviisa",
-  "address": "Kapteenintie 1, 07900 Loviisa",
-  "description": "Merenrantaleirintäalue matkailuautoille, vaunuille ja teltoille. WC:t, suihkut, keittiö, pyykinpesu ja sauna sekä septitankin tyhjennys.",
-  "type": "camping",
-  "url": "loviisa-camping.html",
-  "map": "https://www.google.com/maps/search/?api=1&query=Kapteenintie%201%2C%2007900%20Loviisa",
-  "navigate": "https://www.google.com/maps/dir/?api=1&destination=Kapteenintie%201%2C%2007900%20Loviisa",
-  "website": "https://www.loviisa.fi/kulttuuri-ja-vapaa-aika/loviisa-camping/",
-  "season": "28.5.–15.9.2027",
-  "extra": "Varaa paikka etukäteen. Kaudella 2027 perusmaksu on 25 €/vrk (SFC-jäsenille 23 €/vrk) + 5 €/hlö. Sähkö 5,10 €/vrk.",
-  "lat": 60.4412226,
-  "lon": 26.237114,
-  "coordinate_source": "OpenStreetMap / Photon",
-  "osm_id": 738309725,
-  "checked": "2026-12-31",
-  "openingSource": "https://www.loviisa.fi/kulttuuri-ja-vapaa-aika/loviisa-camping/",
-  "openingChecked": "2026-12-31",
-  "openingStatus": "seasonal",
-  "verifiedOpeningStatus": "seasonal"
-},
+    "id": "loviisa-camping",
+    "name": "Loviisa Camping",
+    "city": "Loviisa",
+    "address": "Kapteenintie 1, 07900 Loviisa",
+    "description": "Merenrantaleirintäalue matkailuautoille, vaunuille ja teltoille. WC:t, suihkut, keittiö, pyykinpesu ja sauna sekä septitankin tyhjennys.",
+    "type": "camping",
+    "url": "loviisa-camping.html",
+    "map": "https://www.google.com/maps/search/?api=1&query=Kapteenintie%201%2C%2007900%20Loviisa",
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Kapteenintie%201%2C%2007900%20Loviisa",
+    "website": "https://www.loviisa.fi/kulttuuri-ja-vapaa-aika/loviisa-camping/",
+    "season": "28.5.–15.9.2027",
+    "extra": "Varaa paikka etukäteen. Kaudella 2027 perusmaksu on 25 €/vrk (SFC-jäsenille 23 €/vrk) + 5 €/hlö. Sähkö 5,10 €/vrk.",
+    "lat": 60.4412226,
+    "lon": 26.237114,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "osm_id": 738309725,
+    "checked": "2026-12-31",
+    "openingSource": "https://www.loviisa.fi/kulttuuri-ja-vapaa-aika/loviisa-camping/",
+    "openingChecked": "2026-12-31",
+    "openingStatus": "seasonal",
+    "verifiedOpeningStatus": "seasonal"
+  },
   {
     "id": "loviisan-matkaparkki",
     "name": "Loviisan keskustan matkaparkki",
@@ -599,13 +599,15 @@ window.caravanPlaces=[
     "city": "Hyrynsalmi",
     "address": "Hallantie 6, 89400 Hyrynsalmi",
     "type": "camping",
-    "description": "Caravan- ja telttapaikkoja sekä leirintämökkejä Hyrynjärven rannalla. Hiekkaranta, sauna- ja ravintolapalveluja. Tarkista kausi, sähkö ja huoltopalvelut varauksen yhteydessä.",
+    "description": "Caravan- ja telttapaikkoja sekä leirintämökkejä Hyrynjärven rannalla. Hiekkaranta, sauna- ja ravintolapalveluja. Varauspalvelu ilmoittaa kauden alkavan 1.5.2027. Varmista päivämäärä ja palvelut suoraan kohteelta.",
     "url": "hyrynsalmi-vonkka.html",
     "map": "https://www.google.com/maps/search/?api=1&query=Camping%20Vonkka%20Hallantie%206%2C%2089400%20Hyrynsalmi",
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=Camping%20Vonkka%20Hallantie%206%2C%2089400%20Hyrynsalmi",
     "website": "https://www.campingvonkka.fi/",
-    "season": "Varmista kausi",
-    "checked": "2026-10-07"
+    "season": "Varauspalvelu: 1.5.2027 – varmista kausi",
+    "checked": "2027-01-01",
+    "openingSource": "https://www.campcation.com/fi/campsite/camping-vonkka/",
+    "openingChecked": "2027-01-01"
   },
   {
     "id": "ristijarvi-pirtti",
@@ -613,15 +615,15 @@ window.caravanPlaces=[
     "city": "Ristijärvi",
     "address": "Viitostie 48, 88400 Ristijärvi",
     "type": "camping",
-    "description": "Leirintäalue ja mökkimajoitusta Iijärven rannalla. Huoltorakennuksessa WC, suihku ja keittiö; palveluihin kuuluu kemiallisen WC:n ja harmaaveden tyhjennys sekä veden täyttö huoltorakennuksen ollessa avoinna. Vuoden 2027 caravan-kauden päivämäärät varmistettava. Muulloin sovi mahdollisesta majoittumisesta puhelimitse.",
+    "description": "Leirintäalue ja mökkimajoitusta Iijärven rannalla. Huoltorakennuksessa WC, suihku ja keittiö; palveluihin kuuluu kemiallisen WC:n ja harmaaveden tyhjennys sekä veden täyttö huoltorakennuksen ollessa avoinna. Varauspalvelu ilmoittaa kauden alkavan 29.4.2027. Yrittäjän omalla sivulla vuoden 2027 kausipäiviä ei ole vielä julkaistu. Sovi saapumisesta etukäteen.",
     "url": "ristijarvi-pirtti.html",
     "map": "https://www.google.com/maps/search/?api=1&query=Ristij%C3%A4rven%20Pirtti%20Viitostie%2048%2C%2088400%20Ristij%C3%A4rvi",
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=Ristij%C3%A4rven%20Pirtti%20Viitostie%2048%2C%2088400%20Ristij%C3%A4rvi",
     "website": "https://www.ristijarvenpirtti.fi/",
-    "season": "Kausiluonteinen – vuoden 2027 päivämäärät varmistettava",
-    "checked": "2026-12-31",
-    "openingSource": "https://www.ristijarvenpirtti.fi/yhteystiedot",
-    "openingChecked": "2026-12-31"
+    "season": "Varauspalvelu: 29.4.2027 – varmista kausi",
+    "checked": "2027-01-01",
+    "openingSource": "https://www.campcation.com/fi/campsite/ristijarven-pirtti-camping/",
+    "openingChecked": "2027-01-01"
   },
   {
     "id": "hossa-lumo",
@@ -691,7 +693,8 @@ window.caravanPlaces=[
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=Hotelli%20Kajaanin%20matkaparkki%20Onnelantie%201%2C%2087100%20Kajaani",
     "website": "https://hotellikajaani.fi/",
     "season": "Matkaparkki",
-    "checked": "2026-10-07"
+    "checked": "2027-01-01",
+    "source": "https://hotellikajaani.fi/"
   },
   {
     "id": "puolanka-camping",
@@ -736,6 +739,23 @@ window.caravanPlaces=[
     "checked": "2026-12-31",
     "openingSource": "https://hossanluontokeskus.fi/camping/",
     "openingChecked": "2026-12-31"
+  },
+  {
+    "id": "puolanka-pororaja",
+    "name": "Pororajan Majoitus ja Caravan",
+    "city": "Puolanka",
+    "region": "Kainuu",
+    "address": "Pudasjärventie 1, 89200 Puolanka",
+    "type": "park",
+    "description": "Matkailuautojen ja vaunujen paikkoja kirkonkylän caravan-keskuksessa. Alueella on kahvila ja nestekaasun myynti. Sovi yöpymisestä, sähkön ja huoltopalvelujen saatavuudesta sekä hinnasta etukäteen.",
+    "website": "https://pororajanmajoitus.fi/",
+    "source": "https://pororajanmajoitus.fi/",
+    "url": "kainuu-yopyminen.html#puolanka-pororaja",
+    "map": "https://www.google.com/maps/search/?api=1&query=Pororajan%20Majoitus%20ja%20Caravan%20Pudasj%C3%A4rventie%201%2C%2089200%20Puolanka%20Puolanka%20Suomi",
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Pororajan%20Majoitus%20ja%20Caravan%20Pudasj%C3%A4rventie%201%2C%2089200%20Puolanka%20Puolanka%20Suomi",
+    "checked": "2027-01-01",
+    "season": "Varmista varaus",
+    "verifiedServices": []
   }
 ];
 
