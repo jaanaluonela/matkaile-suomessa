@@ -135,3 +135,12 @@ Kunkin kohteen lähde, sijainti tai käyntialue ja olosuhteiden rajaukset aineis
 | Yhteensä | 57 | 33 |
 
 Maakunnan vastuumuseon paikallismuseoluettelo, Päheet museot -lista sekä kuntien, museoiden ja seurakuntien sivut. Mukana pieniä kylämuseoita, ei oleteta niille säännöllisiä aukioloaikoja tai kesän 2027 aikoja. Iitin kirkon, Hartolan kirkon ja Kärkölän kirkon osoitteet korjattu, Heinolan pitäjänkirkko merkitty suljetuksi korjaustöiden ajaksi. Muut vanhat nähtävyydet on säilytetty erikseen ja niille tehdään seuraava kierros. [Tiedot ja lähteet](paijat-hame-museot.json).
+
+
+## Päivitys 1.1.2027 – uusi kuntapohja ja karavaanarin palvelut
+
+Aiemman 31.12.2026 seurannan jälkeen toteutettiin erillisissä julkaisuissa kaikille kymmenelle kunnalle Asikkalan pohjaan perustuva yhtenäinen kuntarakenne (0298cc0b), kuuden kunnan puuttuvia palveluryhmiä täydennettiin (76edefd5), ruokalistauksia tarkennettiin (553b5ae9), nähtävyys- ja luontosisältöä laajennettiin (3f366ecb) sekä tilapuoteja, palveluja ja leirintätietoja tarkennettiin (c640fcb0). Näiden muutosten kattavuutta ei ole tässä uudelleen lähdetarkistettu; aikaisemmat lukumäärät ovat kierrosten historiatietoja.
+
+1.1.2027 kuntasivujen yhteinen korttipohja tarkastettiin lähdekoodista: kaikissa samat otsikot ja järjestys, avattavat natiivikortit. Korttien sisävärit korjattiin yhteiseen siniharmaaseen teemaan; etusivua tai kuvia ei muutettu. Kaikissa kunnissa oma Karavaanarin palvelut -ryhmä, ensimmäisellä kierroksella 14 palvelukorttia (nestekaasu, tankkaus ja asunto-osan huolto). Kärkölässä ja Padasjoella nestekaasun myyntipaikkaa ei ole vielä vahvistettu; kummassakin vahvistettu tankkauspiste. Vesi- ja WC-huoltopalveluihin linkitetty kuntakohtainen yöpymisryhmä; käyttö ilman yöpymistä on erikseen varmistettava. Tämä ei ole täydellinen huoltopisteiden rekisteri. [Palvelut ja lähteet](paijat-hame-karavaanari.json).
+
+Auki: kesän 2027 julkaisemattomat kausipäivät, epävarmat kyläkaupat ja muut toimintatilaltaan avoimet kohteet, huoltopalvelujen lisäkierros sekä valtakunnallisten hakujen vastaavuus. Lopullinen erillinen mobiilivarmistus tarvitaan.

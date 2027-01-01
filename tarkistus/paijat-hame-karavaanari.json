@@ -1,0 +1,136 @@
+{
+  "checked": "2027-01-01",
+  "coverage": "Ensimmäinen verkkokierros; ei täydellinen huoltopisteiden rekisteri.",
+  "municipalities": {
+    "asikkala": [
+      {
+        "name": "Tokmanni Vääksy",
+        "address": "Kartanotie 2, 17200 Vääksy",
+        "phone": "0300 472 273",
+        "source": "https://www.tokmanni.fi/store/tokmanni-vaaksy",
+        "type": "Nestekaasu",
+        "description": "Myymälän palveluihin kuuluu nestekaasumyynti. Tarkista sopivan pullon saatavuus. Puhelin on Tokmannin keskitetty asiakaspalvelu."
+      },
+      {
+        "name": "K-Market Lampinen",
+        "address": "Siltatie 2, 17240 Kalkkinen",
+        "phone": "044 774 4340",
+        "source": "https://www.kalkkinen.fi/palvelut/",
+        "type": "Tankkaus",
+        "description": "Kyläkaupan yhteydessä polttonesteautomaatti. Kaupassa ruokatarvikkeita ja apteekin palvelupiste.",
+        "secondary": "https://www.k-ruoka.fi/kauppa/k-market-lampinen"
+      }
+    ],
+    "hartola": [
+      {
+        "name": "Jari-Pekka Hartola",
+        "address": "Yhdystie 2, 19600 Hartola",
+        "phone": "0201 557 701",
+        "source": "https://jari-pekka.fi/hartola/",
+        "type": "Nestekaasu ja tankkaus",
+        "description": "Aseman palveluihin kuuluvat nestekaasu, tankkaus, ravintola ja ruokakauppa."
+      },
+      {
+        "name": "Linden palvelupiste – Rauni Salmela Oy",
+        "address": "Yhdystie 10, 19600 Hartola",
+        "phone": "0400 510 513",
+        "source": "https://myyntipisteet.linde-gas.fi/hartola/yhdystie-10/linden-palvelupiste-rauni-salmela-oy",
+        "type": "Nestekaasu",
+        "description": "Nestekaasua ja muita kaasutuotteita. Tarkista sopivan pullon saatavuus."
+      }
+    ],
+    "heinola": [
+      {
+        "name": "AGA-nestekaasuautomaatti – K-Citymarket Heinola",
+        "address": "Hevossaarentie 1, 18100 Heinola",
+        "source": "https://myyntipisteet.linde-gas.fi/heinola/hevossaarentie-1/aga-nestekaasuautomaatti-k-citymarket-heinola",
+        "phone": "010 242 2000",
+        "type": "Nestekaasu",
+        "description": "Nestekaasuautomaatti, käytettävissä ympäri vuorokauden. Myynnissä 5 ja 10 kg:n komposiittipullot. Tarkista pullotyyppi ja saatavuus lähdesivulta. Puhelin on Linden asiakaspalvelu."
+      }
+    ],
+    "hollola": [
+      {
+        "name": "Tokmanni Hollola",
+        "address": "Keskikankaantie 4, 15860 Hollola",
+        "phone": "0300 472 072",
+        "source": "https://www.tokmanni.fi/store/hollola",
+        "type": "Nestekaasu",
+        "description": "Myymälän palveluihin kuuluu nestekaasumyynti. Tarkista sopivan pullon saatavuus. Puhelin on Tokmannin keskitetty asiakaspalvelu."
+      },
+      {
+        "name": "Neste Hollola Matkakeidas",
+        "address": "Hopeakalliontie 2, 15870 Hollola",
+        "source": "https://asemat.neste.fi/neste-hollola-matkakeidas",
+        "type": "Tankkaus",
+        "description": "Polttoaineita, AdBlue, rengaspainepiste ja ravintola. Asema ilmoittaa sopivansa myös raskaille ajoneuvoille."
+      }
+    ],
+    "iitti": [
+      {
+        "name": "Tokmanni Iitti",
+        "address": "Kymenrannantie 4, 47400 Kausala",
+        "phone": "0200 472 04",
+        "source": "https://www.tokmanni.fi/store/tokmanni-iitti",
+        "type": "Nestekaasu",
+        "description": "Myymälän palveluihin kuuluu nestekaasumyynti. Tarkista sopivan pullon saatavuus. Puhelin on Tokmannin keskitetty asiakaspalvelu."
+      }
+    ],
+    "karkola": [
+      {
+        "name": "SEO Järvelä Peltotie",
+        "address": "Peltotie 2, 16600 Järvelä",
+        "source": "https://seo.fi/asema/seo-jarvela-peltotie",
+        "type": "Tankkaus",
+        "description": "Polttoaineiden jakelupiste. Nestekaasupullojen myyntiä ei ole vahvistettu."
+      }
+    ],
+    "lahti": [
+      {
+        "name": "AGA-nestekaasuautomaatti – K-Citymarket Lahti Laune",
+        "address": "Ajokatu 53, 15500 Lahti",
+        "source": "https://myyntipisteet.linde-gas.fi/lahti/ajokatu-53/aga-nestekaasuautomaatti-k-citymarket-lahti-laune",
+        "phone": "010 242 2000",
+        "type": "Nestekaasu",
+        "description": "Nestekaasuautomaatti, käytettävissä ympäri vuorokauden. Myynnissä 5 ja 10 kg:n komposiittipullot. Tarkista pullotyyppi ja saatavuus lähdesivulta. Puhelin on Linden asiakaspalvelu."
+      },
+      {
+        "name": "Matkape",
+        "address": "Erstantie 22, 15540 Lahti",
+        "phone": "050 575 5902",
+        "source": "https://www.matkape.fi/huolto",
+        "type": "Matkailuajoneuvojen huolto",
+        "description": "Matkailuautojen ja vaunujen asunto-osien huoltoa, asennuksia ja kosteusmittauksia. Varaa huoltoaika etukäteen."
+      }
+    ],
+    "orimattila": [
+      {
+        "name": "Tokmanni Orimattila",
+        "address": "Lahdentie 109, 16300 Orimattila",
+        "phone": "0300 472 142",
+        "source": "https://www.tokmanni.fi/store/orimattila",
+        "type": "Nestekaasu",
+        "description": "Myymälän palveluihin kuuluu nestekaasumyynti. Tarkista sopivan pullon saatavuus. Puhelin on Tokmannin keskitetty asiakaspalvelu."
+      }
+    ],
+    "padasjoki": [
+      {
+        "name": "SEO Padasjoki",
+        "address": "Taulunmäentie 2, 17500 Padasjoki",
+        "source": "https://seo.fi/asema/seo-padasjoki",
+        "type": "Tankkaus",
+        "description": "Polttoaineiden jakelupiste. Nestekaasupullojen myyntiä ei ole vahvistettu."
+      }
+    ],
+    "sysma": [
+      {
+        "name": "Tokmanni Sysmä",
+        "address": "Ohrasaarentie 2, 19700 Sysmä",
+        "phone": "0300 472 170",
+        "source": "https://www.tokmanni.fi/store/sysma",
+        "type": "Nestekaasu",
+        "description": "Myymälän palveluihin kuuluu nestekaasumyynti. Tarkista sopivan pullon saatavuus. Puhelin on Tokmannin keskitetty asiakaspalvelu."
+      }
+    ]
+  }
+}
