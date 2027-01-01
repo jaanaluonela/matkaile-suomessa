@@ -39,3 +39,25 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',simplify,{once:true});else simplify();
 })();
+
+/* Vanhoissa kuntakorteissa on liian tiukat inline-leveydet ja nowrap-tyylit. */
+(function(){
+ const mq=window.matchMedia('(max-width:700px)');
+ const saved=new Map();
+ function fit(){
+  const cards=document.querySelectorAll('body.ms334-page .ms334-municipalities > .ms334-municipality');
+  if(mq.matches){
+   cards.forEach(card=>{
+    if(saved.has(card))return;
+    const elements=[card,...card.querySelectorAll('span,strong')];
+    saved.set(card,elements.map(el=>[el,el.getAttribute('style')]));
+    elements.forEach(el=>{for(const prop of ['height','min-height','padding','white-space','font-size','letter-spacing','word-break','overflow-wrap','overflow','text-overflow'])el.style.removeProperty(prop);});
+   });
+  }else{
+    for(const entries of saved.values())for(const [el,style] of entries){if(style===null)el.removeAttribute('style');else el.setAttribute('style',style);}
+    saved.clear();
+  }
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fit,{once:true});else fit();
+ mq.addEventListener('change',fit);
+})();

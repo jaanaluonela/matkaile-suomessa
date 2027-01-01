@@ -9,3 +9,14 @@ main .pp-categories>a:nth-child(4n+4),main .ks-categories>a:nth-child(4n+4),main
 main .pp-categories>a h2,main .ks-categories>a h3,main .categories>a h3{font-size:clamp(15px,2.5vw,20px)!important;line-height:1.2!important;margin:3px 0!important;color:#155548!important}
 main .pp-categories>a strong,main .ks-categories>a strong,main .categories>a strong{font-size:13px!important;line-height:1.3!important;margin-top:auto!important;padding-top:8px!important;color:#155548!important}
 @media(max-width:650px){main .pp-categories>a,main .ks-categories>a,main .categories>a{min-height:157px!important;padding:13px!important;border-radius:19px!important}main .pp-categories>a p,main .ks-categories>a p,main .categories>a p{display:none!important}}
+
+/* Mobiilin kuntavalikko: kolme tasalevyistä korttia, nimet kokonaisina. */
+@media(max-width:700px){
+ html body.ms334-page main.ms334-main .ms334-municipalities{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;align-items:stretch!important}
+ html body.ms334-page main.ms334-main .ms334-municipalities>a.ms334-municipality:not([hidden]){height:auto!important;min-height:94px!important;padding:8px 4px!important;min-width:0!important;overflow:visible!important}
+ html body.ms334-page main.ms334-main .ms334-municipalities>a.ms334-municipality>span:not(.ms334-arrow){display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;white-space:normal!important;overflow:visible!important;text-align:center!important}
+ html body.ms334-page main.ms334-main .ms334-municipalities>a.ms334-municipality strong{display:block!important;font:800 13px/1.2 system-ui,sans-serif!important;letter-spacing:normal!important;white-space:normal!important;word-break:normal!important;overflow-wrap:anywhere!important;hyphens:auto!important;overflow:visible!important;text-overflow:clip!important}
+}
+@media(max-width:345px){
+ html body.ms334-page main.ms334-main .ms334-municipalities{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}

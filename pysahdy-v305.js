@@ -30,15 +30,37 @@
    'Sotkamo|Holiday Club Katinkulta – kylpylä'
  ]);
  // Prioritize the dedicated ruukkikyla entries, then shared visit highlights and nearby items.
- const originalRaw=[...(window.msTownAuditSights||[]),...(window.ms364LastenKohteet||[]),...(window.ms305Erikoiset||[]),...(window.ms302Ruukit||[]),...(window.msFactoryOutlets||[]),{name:'Pyynikin munkkikahvila ja näkötorni',city:'Tampere',address:'Näkötornintie 20, Tampere',description:'Munkki- ja kahvitauko Pyynikin näkötornin juurella sekä järvimaisemia tornista.',type:'stop',url:'tampere-pyynikin-munkkikahvila.html'},...(window.visitHighlights||[]),...(window.nearbyData||[]),...(window.caravanPlaces||[])];
+ const legacyRaw=[...(window.msTownAuditSights||[]),...(window.ms364LastenKohteet||[]),...(window.ms305Erikoiset||[]),...(window.ms302Ruukit||[]),...(window.msFactoryOutlets||[]),{name:'Pyynikin munkkikahvila ja näkötorni',city:'Tampere',address:'Näkötornintie 20, Tampere',description:'Munkki- ja kahvitauko Pyynikin näkötornin juurella sekä järvimaisemia tornista.',type:'stop',url:'tampere-pyynikin-munkkikahvila.html'},...(window.visitHighlights||[]),...(window.nearbyData||[]),...(window.caravanPlaces||[])];
+ // Kuntakorttien kategoriat ovat ensisijaisia; säilytetään vanhat tarkemmat
+ // kohdesivut, koordinaatit ja lähdelinkit. Sama kohde voi kuulua useaan luokkaan.
+ const cityName=p=>window.msTownDirectory?.canonical(p.city)||p.city;
+ const normalizedName=s=>norm(s).replace(/[^a-z0-9]/g,'');
+ const keyOf=p=>normalizedName(cityName(p))+'|'+normalizedName(p.name);
+ const municipal=new Map((window.msMunicipalStopSights||[]).map(p=>[keyOf(p),p]));
+ const originalRaw=legacyRaw.map(p=>{
+   if(!p||!p.name||!p.city)return p;
+   const m=municipal.get(keyOf(p));
+   if(!m)return p;
+   return {...p,...m,
+     url:m.url.includes('#')&&p.url?p.url:m.url,
+     website:m.website||p.website,
+     address:m.address||p.address,
+     mapUrl:m.mapUrl||p.mapUrl,
+     categoryTags:[...new Set([...(p.categoryTags||[]),...m.categoryTags])],
+     child:!!(p.child||m.child), shop:!!(p.shop||m.shop),
+     special:!!(p.special||m.special)};
+ });
+ const indexed=new Set(legacyRaw.filter(p=>p&&p.city&&p.name).map(keyOf));
+ originalRaw.push(...[...municipal.entries()].filter(([k])=>!indexed.has(k)).map(([,p])=>p));
  const parkKey=s=>norm(s).replace(/[^a-z0-9]/g,'');
  const parks=(window.msNationalParks||[]).map(p=>{const old=originalRaw.find(q=>q&&parkKey(q.name)===parkKey(p.name)&&q.lat!=null&&q.lon!=null);return old?{...p,lat:old.lat,lon:old.lon}:p;});
  const parkKeys=new Set(parks.map(p=>parkKey(p.name)));
- const raw=[...parks,...originalRaw.filter(p=>p&&!parkKeys.has(parkKey(p.name)))];
+ const raw=[...parks,...originalRaw.filter(p=>p&&!parkKeys.has(parkKey(p.name))&&!(p.city==='Sotkamo'&&parkKey(p.name)==='tiilikkajarvenkansallispuistosotkamonpuoli'))];
  const known=new Set();
  const items=raw.filter(p=>p && p.name && p.city && ['ruukki','sight','stop','nature','outlet','camping','park'].includes(p.type)).map(p=>{
-   const nature=p.type==='nature'||(p.type==='sight' && (natureName.test(norm(p.name))||natureDesc.test(norm(p.description))));
-   const food=p.type==='stop' && foodRx.test(norm(p.name+' '+(p.description||'')));
+   const tags=p.categoryTags||[];
+   const nature=tags.length?tags.includes('nature'):p.type==='nature'||(p.type==='sight' && (natureName.test(norm(p.name))||natureDesc.test(norm(p.description))));
+   const food=tags.includes('food')||p.food===true||(!tags.length&&p.type==='stop' && foodRx.test(norm(p.name+' '+(p.description||''))));
    return {...p,city:window.msTownDirectory?.canonical(p.city)||p.city,nature,food,child:!!p.child||childNames.has(p.city+'|'+p.name),kind:p.type==='ruukki'?'ruukki':p.type==='nature'?'sight':p.type};
  }).filter(p=>{
    const key=norm(p.city).replace(/\W/g,'')+'|'+(/kellokas/.test(norm(p.name))&&/luontokeskus/.test(norm(p.name))?'kellokas-entinen-luontokeskus':norm(p.name).replace(/\W/g,''));
@@ -75,19 +97,19 @@
    if(['camping','park'].includes(p.kind))return false;
    if(category==='all')return true;
    if(category==='nationalpark')return p.nationalPark===true;
-   if(category==='viewpoint')return /näköala|näkötorni|näköalapaikka|näköalatasanne|maisemapaikka|maisematorni|viewpoint/i.test(p.name+' '+(p.description||''));
+   if(category==='viewpoint')return p.viewpoint===true||/näköala|näkötorni|näköalapaikka|näköalatasanne|maisemapaikka|maisematorni|viewpoint/i.test(p.name+' '+(p.description||''));
    if(category==='camping'||category==='park')return p.kind===category;
    if(category==='special')return !!p.special;
    if(category==='child')return !!p.child;
    if(category==='ruukki')return p.kind==='ruukki';
    if(category==='outlet')return p.kind==='outlet'||p.shop===true;
    if(category==='nature')return p.nature;
-   if(category==='sight')return p.special||p.kind==='sight'&&!p.nature;
-   if(category==='stop')return p.kind==='stop'&&!p.food;
+   if(category==='sight')return p.special||(p.categoryTags?.length?p.categoryTags.includes('sight'):p.kind==='sight'&&!p.nature);
+   if(category==='stop')return p.categoryTags?.includes('stop')||p.kind==='stop'&&!p.food;
    if(category==='food')return p.food;
    return true;
  };
- const label=p=>p.nationalPark?'Kansallispuisto':p.kind==='camping'?'🏕️ Leirintäalue':p.kind==='park'?'🅿️ Matkaparkki':p.child?'🎈 Lapsille':p.special?'✨ Erikoinen nähtävyys':p.kind==='ruukki'?'🏭 Ruukkikylä':p.kind==='outlet'?'🛍️ '+(p.shopLabel||'Tehtaanmyymälä'):p.nature?'🌲 Luonto ja retket':p.kind==='sight'?'🏛️ Nähtävyys':p.food?'☕ Kahvila tai ravintola':'🚐 Taukopaikka';
+ const label=p=>category==='food'?'☕ Kahvila tai ravintola':category==='viewpoint'?'🏔️ Näköalapaikka':category==='child'?'🎈 Lapsille':category==='outlet'?'🛍️ '+(p.shopLabel||'Puoti tai ostoskohde'):category==='nature'&&!p.nationalPark?'🌲 Luonto ja retket':category==='sight'?'🏛️ Nähtävyys':p.nationalPark?'Kansallispuisto':p.kind==='camping'?'🏕️ Leirintäalue':p.kind==='park'?'🅿️ Matkaparkki':p.child?'🎈 Lapsille':p.special?'✨ Erikoinen nähtävyys':p.kind==='ruukki'?'🏭 Ruukkikylä':p.kind==='outlet'?'🛍️ '+(p.shopLabel||'Tehtaanmyymälä'):p.nature?'🌲 Luonto ja retket':p.kind==='sight'?'🏛️ Nähtävyys':p.food?'☕ Kahvila tai ravintola':'🚐 Taukopaikka';
  function favorites(){try {const a=JSON.parse(localStorage.getItem(favKey)||'[]');return Array.isArray(a)?a:[];}catch{return [];}}
  function makeFavorite(p){
     const a=document.createElement('button');a.type='button';a.className='ms302-favorite';
