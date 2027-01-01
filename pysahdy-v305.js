@@ -21,7 +21,7 @@
 
  const natureName=/kansallispuist|luontopol|retkeil|tuntur|vesiputou|koski|rotko|nakoal|nakotor|jarv|ranta|saari|harju|luola|pitkos|mets|luonto|vaellus|puisto/;
  const natureDesc=/kansallispuist|luontopol|luontokoh|luonnonsuojelualu|retkeilyreit|vaellusreit|nakoalapaik|nakoalatorn|vesiputou|pitkospuu/;
- const foodRx=/kahvil|kahvi|munkki|leipomo|teehetk|vohveli|cafe|paviljonki|ravintol|ruokail|lounas|bistro|illallinen|ruokaa|keittio|konditoria/;
+ const foodRx=/kahvil|kahvi|munkki|leipomo|teehetk|vohveli|cafe|paviljonki|ravintol|ruokail|ruokapaik|lounas|bistro|illallinen|ruokaa|keittio|konditoria/;
  const childNames=new Set([
    'Orimattila|Orimattilan kotieläinpuisto','Lahti|Launeen perhepuisto','Heinola|Perhepuisto Bongari',
    'Asikkala|Kalmarinranta – Vääksyn Riviera','Asikkala|Vääksyn lasten liikennepuisto',
@@ -131,7 +131,7 @@
  }
  function render(){
    const q=norm(input.value.trim());
-   const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))&&(!q||norm([p.name,...cities,p.region,p.description,p.address].join(' ')).includes(q));});
+   const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))&&(!q||norm([p.name,...cities,p.region,p.area,p.description,p.address].join(' ')).includes(q));});
    if(origin){
      for(let i=matches.length-1;i>=0;i--){
        if(!Number.isFinite(nearby.distance(origin,matches[i])))matches.splice(i,1);
