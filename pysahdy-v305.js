@@ -156,7 +156,7 @@
  function update(){visible=12;saveUrl();render();}
  buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.ms302Category;update();count.scrollIntoView({behavior:'smooth',block:'start'});}));
  categorySelect?.addEventListener('change',()=>{category=categorySelect.value;update();});
- function populateMunicipalities(){if(!municipality)return;const selected=municipality.value;municipality.replaceChildren(new Option(town.value?'Kaikki kunnat':'Valitse ensin maakunta...',''));for(const name of (regions[town.value]||[]).slice().sort((a,b)=>a.localeCompare(b,'fi')))municipality.add(new Option(name,name));municipality.disabled=!town.value;if([...municipality.options].some(o=>o.value===selected))municipality.value=selected;}
+ function populateMunicipalities(){if(!municipality)return;const selected=municipality.value;municipality.replaceChildren(new Option(town.value?'Kaikki kunnat':'Valitse kunta',''));for(const name of (regions[town.value]||[]).slice().sort((a,b)=>a.localeCompare(b,'fi')))municipality.add(new Option(name,name));municipality.disabled=!town.value;if([...municipality.options].some(o=>o.value===selected))municipality.value=selected;}
  populateMunicipalities();const initialMunicipality=window.msTownDirectory?.canonical(params.get('kunta'))||params.get('kunta');if(initialMunicipality&&municipality&&[...municipality.options].some(o=>norm(o.value)===norm(initialMunicipality)))municipality.value=[...municipality.options].find(o=>norm(o.value)===norm(initialMunicipality)).value;
  municipality?.addEventListener('change',update);
  input.addEventListener('input',update);town.addEventListener('change',()=>{if(municipality)municipality.value='';populateMunicipalities();update();});
