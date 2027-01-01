@@ -52,3 +52,127 @@ html#ms-guide-layout body.ms375-home .ms480-map-quick{display:flex!important;ali
 html#ms-guide-layout body.ms375-home .ms480-map-quick svg{width:24px!important;height:24px!important}
 html#ms-guide-layout body.ms375-home .ms480-map-quick strong{margin-left:auto}
 @media(min-width:900px){html#ms-guide-layout #ms-guide-header{min-height:88px}html#ms-guide-layout body.maakunnat383 #ms375-main,html#ms-guide-layout body[data-stay-combined=true] main.page,html#ms-guide-layout body.ms302-stops-page main,html#ms-guide-layout main.near-page{padding-inline:24px!important}}
+
+/* 2027-01-01: calm, compact main screens — no photographic banners. */
+html#ms-guide-layout{
+  --guide-ink:#365662;--guide-bg:#F3F6F6;--guide-line:#D4E0E4;--guide-active:#DFEBEF;
+  --guide-muted:#5C6E75;--guide-radius:14px;--guide-nav-height:72px;
+  --ms-guide-bg:var(--guide-bg);--ms-guide-green:var(--guide-ink);--ms-guide-border:var(--guide-line);--ms-guide-active:var(--guide-active);
+  background:var(--guide-bg)!important;
+}
+html#ms-guide-layout body{
+  --green:var(--guide-ink);--dark:#24353C;--muted:var(--guide-muted);--line:var(--guide-line);--bg:var(--guide-bg);--active:var(--guide-active);
+  box-sizing:border-box;overflow-x:clip;
+}
+html#ms-guide-layout #ms-guide-header{
+  min-height:72px!important;padding:8px 12px 9px!important;gap:3px!important;
+}
+html#ms-guide-layout #ms-guide-header .ms-guide-brand{font-size:clamp(19px,5.1vw,25px)!important}
+html#ms-guide-layout #ms-guide-header .ms-guide-brand svg{width:34px!important;height:34px!important}
+html#ms-guide-layout #ms-guide-header .ms-guide-tagline{font-size:13px!important}
+html#ms-guide-layout #ms-guide-nav{
+  min-height:72px!important;box-shadow:none!important;border-top:1px solid var(--guide-line)!important;
+}
+html#ms-guide-layout #ms-guide-nav>a{min-height:63px!important;font-weight:750!important;gap:4px!important}
+html#ms-guide-layout #ms-guide-nav>a svg{width:28px!important;height:28px!important;stroke:currentColor!important}
+html#ms-guide-layout body.maakunnat383 #ms375-main,
+html#ms-guide-layout body#ms483-stays main.page,
+html#ms-guide-layout body.ms302-stops-page main.ms302-stops,
+html#ms-guide-layout main.near-page,
+html#ms-guide-layout body.ms375-home main.ms480-page{
+  background:transparent!important;max-width:900px!important;width:100%!important;
+  margin:0 auto!important;box-sizing:border-box!important;
+}
+html#ms-guide-layout body.maakunnat383 #ms375-main,
+html#ms-guide-layout body#ms483-stays main.page,
+html#ms-guide-layout body.ms302-stops-page main.ms302-stops,
+html#ms-guide-layout main.near-page{padding:14px 12px 12px!important}
+html#ms-guide-layout body.maakunnat383 .breadcrumb,
+html#ms-guide-layout main .ms302-crumb,
+html#ms-guide-layout main.near-page .crumb{margin:0 0 9px!important;font-size:13px!important}
+html#ms-guide-layout main :is(.ms430-search,.ms424-search-row,.search-row,.ms480-search) {
+  min-height:46px!important;border-radius:14px!important;box-shadow:none!important;
+}
+html#ms-guide-layout main :is(.ms430-search,.ms424-search-row,.search-row,.ms480-search) input{
+  font-size:16px!important;min-height:44px!important;color:#24353C!important;
+}
+html#ms-guide-layout main :is(.ms430-search,.ms424-search-row,.search-row,.ms480-search) input::placeholder{color:#65787E!important;opacity:1}
+html#ms-guide-layout main :is(.ms430-search,.ms424-search-row,.search-row,.ms480-search)>button{min-height:44px!important}
+html#ms-guide-layout body.ms375-home main.ms480-page{
+  display:block!important;min-height:0!important;height:auto!important;padding:0!important;
+}
+html#ms-guide-layout body.ms375-home .ms480-body{
+  display:flex!important;flex:0 0 auto!important;gap:10px!important;
+  padding:15px 12px 12px!important;min-height:0!important;height:auto!important;
+}
+html#ms-guide-layout body.ms375-home .ms-home-intro{
+  display:block!important;margin:0 0 2px!important;padding:0 3px!important;
+  font:500 15px/1.45 var(--guide-font)!important;color:var(--guide-muted)!important;
+  text-align:center;
+}
+html#ms-guide-layout body.ms375-home .ms480-grid{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-rows:minmax(108px,1fr)!important;gap:10px!important;flex:none!important;height:auto!important;min-height:0!important;align-items:stretch!important;
+}
+html#ms-guide-layout body.ms375-home .ms480-grid>a.ms480-card.ms-new-tile{
+  display:grid!important;grid-column:auto!important;
+  grid-template-columns:minmax(0,1fr)!important;grid-template-rows:40px minmax(34px,auto)!important;
+  place-items:center!important;align-content:center!important;min-height:108px!important;height:100%!important;
+  padding:10px 6px!important;gap:5px!important;border-radius:var(--guide-radius)!important;
+  box-shadow:0 2px 6px rgba(41,71,82,.045)!important;text-align:center!important;
+}
+html#ms-guide-layout body.ms375-home .ms480-grid>a.ms480-card.ms-new-tile>.ms480-icon{
+  grid-column:1!important;grid-row:1!important;display:flex!important;align-items:center!important;justify-content:center!important;
+  height:40px!important;width:100%!important;margin:0!important;gap:5px!important;
+}
+html#ms-guide-layout body.ms375-home .ms480-grid>a.ms480-card.ms-new-tile .ms480-icon svg{
+  width:39px!important;height:39px!important;margin:0!important;flex:none!important;
+}
+html#ms-guide-layout body.ms375-home .ms480-grid>a.ms480-card.ms-new-tile>.ms480-copy{
+  grid-column:1!important;grid-row:2!important;width:100%!important;margin:0!important;
+}
+html#ms-guide-layout body.ms375-home .ms480-grid>a.ms480-card.ms-new-tile .ms480-copy strong{
+  font:750 clamp(14px,4vw,16px)/1.2 var(--guide-font)!important;white-space:normal!important;text-align:center!important;hyphens:none!important;
+}
+html#ms-guide-layout body.ms375-home .ms480-map-quick{min-height:48px!important;padding:10px 12px!important;border-radius:var(--guide-radius)!important;font-size:16px!important;box-shadow:none}
+html#ms-guide-layout body.maakunnat383 #regions-list .ms-region-direct,
+html#ms-guide-layout body.maakunnat383 #regions-list .region-card summary{
+  min-height:65px!important;color:var(--guide-ink)!important;
+}
+html#ms-guide-layout body.maakunnat383 .ms-region-view,
+html#ms-guide-layout body.ms302-stops-page .stop-search,
+html#ms-guide-layout body#ms483-stays .ms318-camp-sidebar{
+  border-color:var(--guide-line)!important;
+}
+html#ms-guide-layout body#ms483-stays[data-stay-design="483"] .ms347-kinds button{
+  min-height:87px!important;gap:5px!important;border-radius:var(--guide-radius)!important;padding:9px 5px!important;
+  font:750 13px/1.18 var(--guide-font)!important;
+}
+html#ms-guide-layout body#ms483-stays .ms347-kinds .ms-stay-visual{height:42px!important}
+html#ms-guide-layout body#ms483-stays .ms347-kinds .ms-road-symbol{width:40px!important;height:40px!important}
+html#ms-guide-layout body#ms483-stays .ms347-kinds .ms483-all{height:42px!important;min-height:0!important}
+html#ms-guide-layout body#ms483-stays .ms347-kinds .ms483-all svg{width:32px!important;height:32px!important}
+html#ms-guide-layout body.ms302-stops-page .category-grid button,
+html#ms-guide-layout main.near-page .category-grid button{
+  min-height:61px!important;border-radius:var(--guide-radius)!important;gap:8px!important;
+}
+html#ms-guide-layout body.ms302-stops-page .np-primary .np-art{background:var(--guide-ink)!important}
+html#ms-guide-layout body.ms302-stops-page .np-primary small{color:var(--guide-muted)!important}
+html#ms-guide-layout body.ms302-stops-page .np-primary[aria-pressed=true] small{color:#fff!important}
+html#ms-guide-layout body.ms302-stops-page .stop-route-link,
+html#ms-guide-layout body.ms302-stops-page .location-fields label,
+html#ms-guide-layout main.near-page label{color:var(--guide-ink)!important}
+html#ms-guide-layout body#ms483-stays .ms318-camp-layout :is(label,legend),
+html#ms-guide-layout body#ms483-stays .ms318-camp-layout select{color:var(--guide-ink)!important}
+html#ms-guide-layout main :is(.stop-route-link,.location-fields select,.ms302-result,.ms302-actions a,.filters,.near-page button,.ms318-camp-sidebar,.ms318-camp-list){border-color:var(--guide-line)!important}
+html#ms-guide-layout main.near-page :is(#locate,#choose,#search){background:var(--guide-ink)!important;color:#fff!important;border-color:var(--guide-ink)!important}
+html#ms-guide-layout main :is(.ms302-actions a:first-child,.ms302-more,.ms-near-filter button,.ms-region-view button[aria-pressed=false]){border-color:var(--guide-line)!important}
+html#ms-guide-layout main .ms302-actions a:first-child{background:var(--guide-ink)!important;color:#fff!important}
+@media(min-width:700px){
+  html#ms-guide-layout body.ms375-home .ms480-body{padding:18px 24px!important}
+  html#ms-guide-layout body.ms375-home .ms480-grid>a.ms480-card.ms-new-tile{min-height:110px!important}
+  html#ms-guide-layout body.maakunnat383 #ms375-main,
+  html#ms-guide-layout body#ms483-stays main.page,
+  html#ms-guide-layout body.ms302-stops-page main.ms302-stops,
+  html#ms-guide-layout main.near-page{padding:18px 24px 12px!important}
+}
