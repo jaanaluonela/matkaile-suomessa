@@ -244,8 +244,7 @@
      const sorted=cards.slice().sort((a,b)=>(origin?distances.get(a)-distances.get(b):0)||originalOrder.get(a)-originalOrder.get(b));
      if(sorted.some((card,i)=>card!==cards[i]))container.append(...sorted);
      if(nearButton){
-       const label={camping:'Leirintäalueet',park:'Matkaparkit',all:'Yöpymispaikat'}[kind];
-       nearButton.textContent=label+' lähellä minua';
+       nearButton.textContent=origin?'Poista sijaintirajaus':'Lähellä minua';
      }
      const category=kind==='park'?'matkaparkkia':kind==='camping'?'leirintäaluetta':'yöpymispaikkaa';
      if(status)status.textContent=(city?.value||region?.value||'Koko Suomi')+' · '+visible+' '+category;
