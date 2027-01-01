@@ -11,5 +11,5 @@ const aliases={
  "Saimaanharju":{"town":"Taipalsaari","url":"taipalsaari.html"},"Sarviniemi":{"town":"Taipalsaari","url":"taipalsaari.html#retket"},"Päihäniemi":{"town":"Taipalsaari","url":"taipalsaari.html#retket"},"Haikkaanlahti":{"town":"Taipalsaari","url":"taipalsaari.html#retket"},"Röytty":{"town":"Taipalsaari","url":"taipalsaari.html#helmet"}
 };
 Object.assign(window.msPlaceAliases253||(window.msPlaceAliases253={}),aliases);
-Object.assign(window.msRegionGuides254||(window.msRegionGuides254={}),{"Etelä-Karjala":"etela-karjala.html"});
+Object.assign(window.msRegionGuides254||(window.msRegionGuides254={}),{"Etelä-Karjala":"etela-karjala-2027.html"});
 })();
