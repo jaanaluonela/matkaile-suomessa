@@ -250,11 +250,11 @@
    const caravanOnly=category==='caravan';
    document.body.classList.toggle('ms-caravan-only',caravanOnly);
    const categories=document.querySelector('.stop-categories');
-   if(categories)categories.hidden=caravanOnly;
+   if(categories)categories.hidden=false;
    if(groupPanel)groupPanel.hidden=!caravanOnly;
    groupButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.caravanGroup===serviceGroup)));
    const route=document.querySelector('.stop-route-link');
-   if(route)route.hidden=caravanOnly;
+   if(route)route.hidden=false;
    const other=document.getElementById('ms302-other-stops');
    if(other)other.hidden=!caravanOnly;
    const note=document.querySelector('.ms302-note');
@@ -310,8 +310,12 @@
  groupButtons.forEach(b=>b.addEventListener('click',()=>{serviceGroup=b.dataset.caravanGroup;update();scrollToResults();}));
  showResults?.addEventListener('click',()=>{if(!serviceGroup&&!origin&&!town.value&&!input.value.trim())serviceGroup='all';update();scrollToResults();});
  editSearch?.addEventListener('click',()=>groupPanel?.scrollIntoView({behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}));
- buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.ms302Category;update();count.scrollIntoView({behavior:'smooth',block:'start'});}));
- categorySelect?.addEventListener('change',()=>{category=categorySelect.value;update();});
+ function selectCategory(next){
+   if(next!==category)serviceGroup=next==='caravan'?'all':'';
+   category=next;update();scrollToResults();
+ }
+ buttons.forEach(b=>b.addEventListener('click',()=>selectCategory(b.dataset.ms302Category)));
+ categorySelect?.addEventListener('change',()=>selectCategory(categorySelect.value));
  function populateMunicipalities(){if(!municipality)return;const selected=municipality.value;municipality.replaceChildren(new Option(town.value?'Kaikki kunnat':'Valitse kunta',''));for(const name of (regions[town.value]||[]).slice().sort((a,b)=>a.localeCompare(b,'fi')))municipality.add(new Option(name,name));municipality.disabled=!town.value;if([...municipality.options].some(o=>o.value===selected))municipality.value=selected;}
  populateMunicipalities();const initialMunicipality=window.msTownDirectory?.canonical(params.get('kunta'))||params.get('kunta');if(initialMunicipality&&municipality&&[...municipality.options].some(o=>norm(o.value)===norm(initialMunicipality)))municipality.value=[...municipality.options].find(o=>norm(o.value)===norm(initialMunicipality)).value;
  municipality?.addEventListener('change',()=>{update();if(category==='caravan')scrollToResults();});
