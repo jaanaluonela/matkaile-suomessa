@@ -344,7 +344,17 @@ window.msCaravanServices=[
     "coordinate_source": "OpenStreetMap / Photon",
     "coordinateApprox": false,
     "cities": [
-      "Lappeenranta"
+      "Lappeenranta",
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
+    ],
+    "also": [
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
     ]
   },
   {
@@ -365,7 +375,17 @@ window.msCaravanServices=[
     "coordinate_source": "OpenStreetMap / Photon",
     "coordinateApprox": false,
     "cities": [
-      "Lappeenranta"
+      "Lappeenranta",
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
+    ],
+    "also": [
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
     ]
   },
   {
@@ -375,18 +395,28 @@ window.msCaravanServices=[
     "address": "Myllymäenkatu 25, Lappeenranta",
     "description": "Matkailuautojen ja vaunujen huolto; varmista työn saatavuus.",
     "phone": "040 586 4189",
-    "website": "https://www.rintajouppi.fi/huolto-ja-varaosat/caravanhuolto/",
+    "website": "https://www.caravanhuoltojuvakka.com/",
     "townpage": "lappeenranta.html",
     "checked": "2027-01-02",
     "type": "caravan",
-    "url": "https://www.rintajouppi.fi/huolto-ja-varaosat/caravanhuolto/",
+    "url": "https://www.caravanhuoltojuvakka.com/",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Caravanhuolto%20Juvakka%20Myllym%C3%A4enkatu%2025%2C%20Lappeenranta",
     "lat": 61.0392085,
     "lon": 28.2008875,
     "coordinate_source": "OpenStreetMap / Photon",
     "coordinateApprox": false,
     "cities": [
-      "Lappeenranta"
+      "Lappeenranta",
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
+    ],
+    "also": [
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
     ]
   },
   {
@@ -394,7 +424,7 @@ window.msCaravanServices=[
     "city": "Lappeenranta",
     "region": "Etelä-Karjala",
     "address": "",
-    "description": "Hinaus ja tiepalvelu alueella. Kerro ajoneuvon mitat ja paino.",
+    "description": "24 h hinaus, tiepalvelu ja raskaan kaluston hinaus; myös rengasrikkoapu. Kerro ajoneuvon mitat ja paino.",
     "phone": "010 418 2880",
     "website": "https://www.hinauspalvelu247.fi/tiepalvelu/",
     "townpage": "lappeenranta.html",
@@ -403,9 +433,22 @@ window.msCaravanServices=[
     "url": "https://www.hinauspalvelu247.fi/tiepalvelu/",
     "mapUrl": null,
     "cities": [
-      "Lappeenranta"
+      "Lappeenranta",
+      "Imatra",
+      "Savitaipale",
+      "Luumäki",
+      "Taipalsaari",
+      "Ruokolahti"
     ],
-    "serviceArea": true
+    "serviceArea": true,
+    "also": [
+      "Imatra",
+      "Savitaipale",
+      "Luumäki",
+      "Taipalsaari",
+      "Ruokolahti"
+    ],
+    "emergency24h": true
   },
   {
     "name": "Kaasupullon vaihto – Gigantti Lappeenranta",
@@ -1087,6 +1130,646 @@ window.msCaravanServices=[
     ],
     "lon": 25.7729383,
     "lat": 60.9926183,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Myllys Yhtiöt",
+    "city": "Imatra",
+    "region": "Etelä-Karjala",
+    "address": "Vihnekatu 2, 55800 Imatra",
+    "description": "Matkailuautojen ja raskaan kaluston korjaamo; myös korkeiden ajoneuvojen ohjauskulmat.",
+    "phone": "044 974 0969",
+    "website": "https://raskaskalustokorjaamo.fi/korjaamo/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://raskaskalustokorjaamo.fi/korjaamo/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Myllys%20Yhti%C3%B6t%20Vihnekatu%202%2C%2055800%20Imatra",
+    "cities": [
+      "Imatra",
+      "Ruokolahti",
+      "Rautjärvi",
+      "Parikkala"
+    ],
+    "also": [
+      "Ruokolahti",
+      "Rautjärvi",
+      "Parikkala"
+    ],
+    "lon": 28.8489879,
+    "lat": 61.2322976,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Hinausautot Purhonen – Jeesaus",
+    "city": "Imatra",
+    "region": "Etelä-Karjala",
+    "address": "",
+    "description": "24 h hinaus ja tiepalvelu myös raskaalle kalustolle Kaakkois-Suomessa.",
+    "phone": "05 4720 072",
+    "website": "https://jeesaus.fi/yhteystiedot/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://jeesaus.fi/yhteystiedot/",
+    "mapUrl": null,
+    "cities": [
+      "Imatra",
+      "Lappeenranta",
+      "Parikkala",
+      "Rautjärvi",
+      "Ruokolahti",
+      "Puumala"
+    ],
+    "also": [
+      "Lappeenranta",
+      "Parikkala",
+      "Rautjärvi",
+      "Ruokolahti",
+      "Puumala"
+    ],
+    "serviceArea": true,
+    "emergency24h": true
+  },
+  {
+    "name": "TMS-Huolto",
+    "city": "Lappeenranta",
+    "region": "Etelä-Karjala",
+    "address": "Yhteistyönkatu 7, Lappeenranta",
+    "description": "Matkailuautojen huolto ja korjaus, vianhaku, ilmastointi ja ohjauskulmat. Varmista auton mitat ja paino.",
+    "phone": "05 416 3404",
+    "website": "https://www.tms-huolto.fi/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.tms-huolto.fi/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=TMS-Huolto%20Yhteisty%C3%B6nkatu%207%2C%20Lappeenranta",
+    "cities": [
+      "Lappeenranta",
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
+    ],
+    "also": [
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
+    ],
+    "lon": 28.2572526,
+    "lat": 61.0667151,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Vianor Lappeenranta",
+    "city": "Lappeenranta",
+    "region": "Etelä-Karjala",
+    "address": "Toikansuontie 10, 53500 Lappeenranta",
+    "description": "Renkaan paikkaus ja raskaan kaluston rengaspalvelu. Päivystys raskaille renkaille 24 h: 010 401 247.",
+    "phone": "010 401 3010",
+    "website": "https://vianor.fi/palvelupisteet/vianor-lappeenranta/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://vianor.fi/palvelupisteet/vianor-lappeenranta/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vianor%20Lappeenranta%20Toikansuontie%2010%2C%2053500%20Lappeenranta",
+    "cities": [
+      "Lappeenranta",
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
+    ],
+    "also": [
+      "Lemi",
+      "Luumäki",
+      "Savitaipale",
+      "Taipalsaari"
+    ],
+    "lon": 28.1971619,
+    "lat": 61.0432245,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "RengasCenter Lappeenranta",
+    "city": "Lappeenranta",
+    "region": "Etelä-Karjala",
+    "address": "Seponkatu 6, 53300 Lappeenranta",
+    "description": "Raskaiden renkaiden korjaus ja rengaspalvelut. Varmista matkailuauton rengaskoko.",
+    "phone": "0400 850 292",
+    "website": "https://rengascenter.fi/rengasliikkeet/rengascenter-lappeenranta/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://rengascenter.fi/rengasliikkeet/rengascenter-lappeenranta/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=RengasCenter%20Lappeenranta%20Seponkatu%206%2C%2053300%20Lappeenranta",
+    "cities": [
+      "Lappeenranta"
+    ],
+    "lon": 28.2620575,
+    "lat": 61.0606492,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Euromaster Imatra Vuoksenniska",
+    "city": "Imatra",
+    "region": "Etelä-Karjala",
+    "address": "Tiilitehtaankatu 30, 55800 Imatra",
+    "description": "Renkaan paikkaus ja rengastyöt myös matkailuajoneuvoille ja raskaalle kalustolle. Varmista rengaskoko.",
+    "phone": "05 677 4460",
+    "website": "https://www.euromaster.fi/palvelupisteet/etelae-karjala/imatra/euromaster-imatra-vuoksenniska",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.euromaster.fi/palvelupisteet/etelae-karjala/imatra/euromaster-imatra-vuoksenniska",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Euromaster%20Imatra%20Vuoksenniska%20Tiilitehtaankatu%2030%2C%2055800%20Imatra",
+    "cities": [
+      "Imatra",
+      "Ruokolahti",
+      "Rautjärvi",
+      "Parikkala"
+    ],
+    "also": [
+      "Ruokolahti",
+      "Rautjärvi",
+      "Parikkala"
+    ],
+    "lon": 28.8375632,
+    "lat": 61.223204,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Luumäen Rengaspalvelu / First Stop",
+    "city": "Luumäki",
+    "region": "Etelä-Karjala",
+    "address": "Sepänkuja 3, 54500 Taavetti",
+    "description": "Rengaspalvelu ja autohuolto. Varmista matkailuauton koko, paino ja rengaskoko.",
+    "phone": "05 541 1050",
+    "website": "https://www.firststop.fi/myymalat/first-stop-taavetti",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.firststop.fi/myymalat/first-stop-taavetti",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Luum%C3%A4en%20Rengaspalvelu%20%2F%20First%20Stop%20Sep%C3%A4nkuja%203%2C%2054500%20Taavetti",
+    "cities": [
+      "Luumäki"
+    ],
+    "lon": 27.5757059,
+    "lat": 60.9248281,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Koneurakointi Mutikainen",
+    "city": "Rautjärvi",
+    "region": "Etelä-Karjala",
+    "address": "Vihviläsuonkatu 5, Rautjärvi",
+    "description": "Raskaan kaluston korjaus, rengastyöt sekä Webasto- ja Eberspächer-lämmittimien huolto. Kysy sopivuus matkailuautoosi.",
+    "phone": "040 731 2587",
+    "website": "https://koneurakointi.org/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://koneurakointi.org/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Koneurakointi%20Mutikainen%20Vihvil%C3%A4suonkatu%205%2C%20Rautj%C3%A4rvi",
+    "cities": [
+      "Rautjärvi"
+    ],
+    "lon": 29.3573979,
+    "lat": 61.4240195,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Nestekaasu – Sale Kuukanniemi",
+    "city": "Lemi",
+    "region": "Etelä-Karjala",
+    "address": "Raikulitie 1, Kuukanniemi",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "",
+    "website": "https://www.s-kaupat.fi/myymala/sale-kuukanniemi/708269097",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.s-kaupat.fi/myymala/sale-kuukanniemi/708269097",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Sale%20Kuukanniemi%20Raikulitie%201%2C%20Kuukanniemi",
+    "cities": [
+      "Lemi"
+    ],
+    "lon": 27.9563556,
+    "lat": 61.0790141,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – S-market Taavetti",
+    "city": "Luumäki",
+    "region": "Etelä-Karjala",
+    "address": "Linnalantie 42, Taavetti",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-taavetti/503200057",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-taavetti/503200057",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20S-market%20Taavetti%20Linnalantie%2042%2C%20Taavetti",
+    "cities": [
+      "Luumäki"
+    ],
+    "lon": 27.5674187,
+    "lat": 60.921977,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – Tokmanni Parikkala",
+    "city": "Parikkala",
+    "region": "Etelä-Karjala",
+    "address": "Puistokatu 4, 59100 Parikkala",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "",
+    "website": "https://www.tokmanni.fi/store/parikkala",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.tokmanni.fi/store/parikkala",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Tokmanni%20Parikkala%20Puistokatu%204%2C%2059100%20Parikkala",
+    "cities": [
+      "Parikkala"
+    ],
+    "lon": 29.5040893,
+    "lat": 61.5543192,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – K-Market Röksä",
+    "city": "Parikkala",
+    "region": "Etelä-Karjala",
+    "address": "Kirjavalantie 66, Kirjavala",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "",
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-roksa",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.k-ruoka.fi/kauppa/k-market-roksa",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20K-Market%20R%C3%B6ks%C3%A4%20Kirjavalantie%2066%2C%20Kirjavala",
+    "cities": [
+      "Parikkala"
+    ],
+    "lon": 29.6477314,
+    "lat": 61.6674731,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – Maasälpä",
+    "city": "Rautjärvi",
+    "region": "Etelä-Karjala",
+    "address": "Asemakatu 29, 56800 Simpele",
+    "description": "Woikosken nestekaasupullot. Varmista pullotyyppi.",
+    "phone": "010 778 1200",
+    "website": "https://maasalpa.fi/woikoski-kaasut/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://maasalpa.fi/woikoski-kaasut/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Maas%C3%A4lp%C3%A4%20Asemakatu%2029%2C%2056800%20Simpele",
+    "cities": [
+      "Rautjärvi"
+    ],
+    "lon": 29.3726476,
+    "lat": 61.4332946,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Hinaus Andersson",
+    "city": "Kouvola",
+    "region": "Kymenlaakso",
+    "address": "",
+    "description": "24 h raskaan kaluston rengaspäivystys ja hinaus liikkuvana palveluna Kymenlaaksossa. Kerro auton koko ja paino.",
+    "phone": "010 501 7900",
+    "website": "https://hinausandersson.fi/raskaan-kaluston-rengaspaivystys/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://hinausandersson.fi/raskaan-kaluston-rengaspaivystys/",
+    "mapUrl": null,
+    "cities": [
+      "Kouvola",
+      "Kotka",
+      "Hamina",
+      "Miehikkälä",
+      "Virolahti",
+      "Pyhtää",
+      "Luumäki"
+    ],
+    "also": [
+      "Kotka",
+      "Hamina",
+      "Miehikkälä",
+      "Virolahti",
+      "Pyhtää",
+      "Luumäki"
+    ],
+    "serviceArea": true,
+    "emergency24h": true
+  },
+  {
+    "name": "Hinauspalvelu Ihalainen",
+    "city": "Kotka",
+    "region": "Kymenlaakso",
+    "address": "",
+    "description": "24 h tiepalvelu, hinaus ja rengasrikkoapu myös raskaalle kalustolle.",
+    "phone": "05 3535 001",
+    "website": "https://hinausihalainen.fi/tiepalvelu/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://hinausihalainen.fi/tiepalvelu/",
+    "mapUrl": null,
+    "cities": [
+      "Kotka",
+      "Hamina",
+      "Kouvola",
+      "Pyhtää"
+    ],
+    "also": [
+      "Hamina",
+      "Kouvola",
+      "Pyhtää"
+    ],
+    "serviceArea": true,
+    "emergency24h": true
+  },
+  {
+    "name": "Kotkan Caaraklinikka",
+    "city": "Kotka",
+    "region": "Kymenlaakso",
+    "address": "Naulakatu 5, 48770 Kotka",
+    "description": "Matkailuautojen moottori- ja alustahuollot, vianhaku sekä rengastyöt.",
+    "phone": "0400 555 281",
+    "website": "https://www.caaraklinikka.com/matkailuauton-huolto",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.caaraklinikka.com/matkailuauton-huolto",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kotkan%20Caaraklinikka%20Naulakatu%205%2C%2048770%20Kotka",
+    "cities": [
+      "Kotka",
+      "Pyhtää",
+      "Hamina"
+    ],
+    "also": [
+      "Pyhtää",
+      "Hamina"
+    ],
+    "lon": 26.9686802,
+    "lat": 60.5435727,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Haminan Autokorjaamo",
+    "city": "Hamina",
+    "region": "Kymenlaakso",
+    "address": "Korjaamotie 2, 49400 Hamina",
+    "description": "Matkailuautojen huolto ja korjaus. Kysy auton kokorajoitukset ja vian korjausmahdollisuus.",
+    "phone": "010 322 9300",
+    "website": "https://haminanautokorjaamo.fi/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://haminanautokorjaamo.fi/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Haminan%20Autokorjaamo%20Korjaamotie%202%2C%2049400%20Hamina",
+    "cities": [
+      "Hamina",
+      "Miehikkälä",
+      "Virolahti"
+    ],
+    "also": [
+      "Miehikkälä",
+      "Virolahti"
+    ],
+    "lon": 27.1590253,
+    "lat": 60.5754284,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Kouvolan Vaunu Paajanen",
+    "city": "Kouvola",
+    "region": "Kymenlaakso",
+    "address": "Verstaskatu 3, 45130 Kouvola",
+    "description": "Matkailuajoneuvojen merkkihuollot (Dethleffs, LMC, Sunlight, Kabe) ja tarvikkeet. Kysy asunto-osan laiteviasta erikseen.",
+    "phone": "05 311 9077",
+    "website": "https://www.netticaravan.fi/kauppiaat/kouvolan-vaunu-paajanen-oy",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.netticaravan.fi/kauppiaat/kouvolan-vaunu-paajanen-oy",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kouvolan%20Vaunu%20Paajanen%20Verstaskatu%203%2C%2045130%20Kouvola",
+    "cities": [
+      "Kouvola",
+      "Kotka",
+      "Hamina",
+      "Miehikkälä",
+      "Virolahti",
+      "Pyhtää"
+    ],
+    "also": [
+      "Kotka",
+      "Hamina",
+      "Miehikkälä",
+      "Virolahti",
+      "Pyhtää"
+    ],
+    "lon": 26.6445039,
+    "lat": 60.8623198,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Euromaster Kouvola",
+    "city": "Kouvola",
+    "region": "Kymenlaakso",
+    "address": "Eräpolku 1, 45130 Kouvola",
+    "description": "Renkaan paikkaus ja rengastyöt myös matkailuajoneuvoille ja raskaalle kalustolle. Varmista rengaskoko.",
+    "phone": "05 371 3686",
+    "website": "https://www.euromaster.fi/palvelupisteet/kymenlaakso/kouvola/euromaster-kouvola",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.euromaster.fi/palvelupisteet/kymenlaakso/kouvola/euromaster-kouvola",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Euromaster%20Kouvola%20Er%C3%A4polku%201%2C%2045130%20Kouvola",
+    "cities": [
+      "Kouvola"
+    ],
+    "lon": 26.6765347,
+    "lat": 60.8674339,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Euromaster Kotka Hakamäki",
+    "city": "Kotka",
+    "region": "Kymenlaakso",
+    "address": "Sutelantie 287, 48400 Kotka",
+    "description": "Renkaan paikkaus ja rengastyöt myös matkailuajoneuvoille ja raskaalle kalustolle. Varmista rengaskoko.",
+    "phone": "05 228 5030",
+    "website": "https://www.euromaster.fi/palvelupisteet/kymenlaakso/kotka/euromaster-kotka-hakamaeki",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.euromaster.fi/palvelupisteet/kymenlaakso/kotka/euromaster-kotka-hakamaeki",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Euromaster%20Kotka%20Hakam%C3%A4ki%20Sutelantie%20287%2C%2048400%20Kotka",
+    "cities": [
+      "Kotka",
+      "Pyhtää",
+      "Hamina"
+    ],
+    "also": [
+      "Pyhtää",
+      "Hamina"
+    ],
+    "lon": 26.8508222,
+    "lat": 60.4980147,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasuautomaatti – Torkkari",
+    "city": "Kouvola",
+    "region": "Kymenlaakso",
+    "address": "Utinkatu 65, 45200 Kouvola",
+    "description": "AGA 5 ja 10 kg komposiittipullot. Automaattiin voi palauttaa myös 5 ja 11 kg teräspulloja.",
+    "phone": "",
+    "website": "https://myyntipisteet.linde-gas.fi/kouvola/utinkatu-65/aga-nestekaasuautomaatti-k-supermarket-kouvola-torkkari",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://myyntipisteet.linde-gas.fi/kouvola/utinkatu-65/aga-nestekaasuautomaatti-k-supermarket-kouvola-torkkari",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasuautomaatti%20%E2%80%93%20Torkkari%20Utinkatu%2065%2C%2045200%20Kouvola",
+    "cities": [
+      "Kouvola"
+    ],
+    "lon": 26.7406234,
+    "lat": 60.8742506,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – St1 Myllykoski",
+    "city": "Kouvola",
+    "region": "Kymenlaakso",
+    "address": "Hämeentie 3, 46800 Myllykoski",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "",
+    "website": "https://st1.fi/asemat/kouvola-myllykoski",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://st1.fi/asemat/kouvola-myllykoski",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20St1%20Myllykoski%20H%C3%A4meentie%203%2C%2046800%20Myllykoski",
+    "cities": [
+      "Kouvola"
+    ],
+    "lon": 26.7844787,
+    "lat": 60.764981,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – ABC Valkeala",
+    "city": "Kouvola",
+    "region": "Kymenlaakso",
+    "address": "Kalevantie 1, 45370 Valkeala",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "",
+    "website": "https://www.s-kaupat.fi/myymala/abc-valkeala-kouvola/509486643",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.s-kaupat.fi/myymala/abc-valkeala-kouvola/509486643",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20ABC%20Valkeala%20Kalevantie%201%2C%2045370%20Valkeala",
+    "cities": [
+      "Kouvola"
+    ],
+    "lon": 26.799389,
+    "lat": 60.9299248,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – Prisma Kotka",
+    "city": "Kotka",
+    "region": "Kymenlaakso",
+    "address": "Hakamäentie 1, 48400 Kotka",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "",
+    "website": "https://www.s-kaupat.fi/myymala/prisma-kotka/515205409",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.s-kaupat.fi/myymala/prisma-kotka/515205409",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Prisma%20Kotka%20Hakam%C3%A4entie%201%2C%2048400%20Kotka",
+    "cities": [
+      "Kotka"
+    ],
+    "lon": 26.869144,
+    "lat": 60.501232,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – Tokmanni Hamina",
+    "city": "Hamina",
+    "region": "Kymenlaakso",
+    "address": "Rautatienkatu 14, 49400 Hamina",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "",
+    "website": "https://www.tokmanni.fi/store/hamina",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.tokmanni.fi/store/hamina",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Tokmanni%20Hamina%20Rautatienkatu%2014%2C%2049400%20Hamina",
+    "cities": [
+      "Hamina",
+      "Miehikkälä",
+      "Virolahti"
+    ],
+    "also": [
+      "Miehikkälä",
+      "Virolahti"
+    ],
+    "lon": 27.1908404,
+    "lat": 60.5745185,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – ABC Kippari",
+    "city": "Hamina",
+    "region": "Kymenlaakso",
+    "address": "Satamakatu 2, 49400 Hamina",
+    "description": "Nestekaasupullojen myynti ja vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "010 763 5810",
+    "website": "https://www.s-kaupat.fi/myymala/abc-kippari-hamina/503219669",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.s-kaupat.fi/myymala/abc-kippari-hamina/503219669",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20ABC%20Kippari%20Satamakatu%202%2C%2049400%20Hamina",
+    "cities": [
+      "Hamina"
+    ],
+    "lon": 27.1902192,
+    "lat": 60.5661626,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Kymen Sammutinhuolto – nestekaasu",
+    "city": "Hamina",
+    "region": "Kymenlaakso",
+    "address": "Teollisuuskatu 30, 49400 Hamina",
+    "description": "AGA-nestekaasut ja kaasupullojen vaihto. Varmista pullotyyppi ja saatavuus.",
+    "phone": "05 344 6130",
+    "website": "https://myyntipisteet.linde-gas.fi/hamina/teollisuuskatu-30/linden-palvelupiste-kymen-sammutinhuolto-riku-olli-ky",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://myyntipisteet.linde-gas.fi/hamina/teollisuuskatu-30/linden-palvelupiste-kymen-sammutinhuolto-riku-olli-ky",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kymen%20Sammutinhuolto%20%E2%80%93%20nestekaasu%20Teollisuuskatu%2030%2C%2049400%20Hamina",
+    "cities": [
+      "Hamina"
+    ],
+    "lon": 27.1820742,
+    "lat": 60.5804938,
     "coordinate_source": "OpenStreetMap / Photon",
     "coordinateApprox": false
   }
