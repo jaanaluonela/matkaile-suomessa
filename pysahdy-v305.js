@@ -156,6 +156,19 @@
    url.searchParams.delete('q');history.replaceState(null,'',url);
  }
  function render(){
+   const caravanOnly=category==='caravan';
+   document.body.classList.toggle('ms-caravan-only',caravanOnly);
+   const categories=document.querySelector('.stop-categories');
+   if(categories)categories.hidden=caravanOnly;
+   const route=document.querySelector('.stop-route-link');
+   if(route)route.hidden=caravanOnly;
+   const other=document.getElementById('ms302-other-stops');
+   if(other)other.hidden=!caravanOnly;
+   const note=document.querySelector('.ms302-note');
+   if(note)note.textContent=caravanOnly?'Tarkista aukioloajat ja matkailuautosi soveltuvuus huollolta.':'Tarkista aukioloajat ja palvelut kohteesta. Kansallispuistojen retkeily- ja saapumisohjeet: Metsähallituksen Luontoon-palvelu.';
+   const crumb=document.querySelector('.ms302-crumb');
+   if(crumb&&crumb.lastChild?.nodeType===3)crumb.lastChild.textContent=caravanOnly?' › Karavaanarin palvelut':' › Pysähdy matkalla';
+   document.title=(caravanOnly?'Karavaanarin palvelut':'Pysähdy matkalla')+' – Matkalla Suomessa';
    const h=document.querySelector('main h1');if(h){h.textContent=category==='caravan'?'Karavaanarin palvelut':'Pysähdy matkalla';if(h.nextElementSibling?.tagName==='P')h.nextElementSibling.textContent=category==='caravan'?'Löydä renkaat, hinaus, moottori- ja asunto-osan huolto sekä kaasu. Lista täydentyy.':'Löydä käyntikohteet ja taukopaikat.';}
    const q=norm(input.value.trim());
    const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(p.nationwide||((!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))))&&(!q||norm([p.name,...cities,p.region,p.area,p.description,p.address].join(' ')).includes(q));});
@@ -189,7 +202,7 @@
  municipality?.addEventListener('change',update);
  input.addEventListener('input',update);town.addEventListener('change',()=>{if(municipality)municipality.value='';populateMunicipalities();update();});
  more.addEventListener('click',()=>{visible+=12;render();});
- reset.addEventListener('click',()=>{if(origin)nearButton.click();category='all';town.value='';if(municipality)municipality.value='';populateMunicipalities();input.value='';update();input.focus();});
+ reset.addEventListener('click',()=>{if(origin)nearButton.click();if(category!=='caravan')category='all';town.value='';if(municipality)municipality.value='';populateMunicipalities();input.value='';update();input.focus();});
  render();
 })();
 
