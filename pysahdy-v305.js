@@ -137,7 +137,7 @@
    card.append(tag,title);
    if(origin){
      const distance=document.createElement('p');
-     const km=nearby.distance(origin,p);distance.textContent=p.kind==='caravan'&&p.serviceArea?(p.nationwide?'Palvelee koko Suomessa, 24 h':'Palvelee alueella, soita päivystykseen'):Number.isFinite(km)?(p.coordinateApprox?'Noin ':'')+km.toFixed(1).replace('.',',')+' km linnuntietä':'Tarkkaa etäisyyttä ei ole saatavilla';
+     const km=nearby.distance(origin,p);distance.textContent=p.kind==='caravan'&&p.serviceArea?(p.nationwide?'Palvelee koko Suomessa, 24 h':(p.emergency24h?'Palvelee alueella, 24 h':'Liikkuva palvelu, kysy saatavuutta')):Number.isFinite(km)?(p.coordinateApprox?'Noin ':'')+km.toFixed(1).replace('.',',')+' km linnuntietä':'Tarkkaa etäisyyttä ei ole saatavilla';
      card.append(distance);
    }
    if(p.kind==='caravan'&&p.address){const line=document.createElement('p');line.textContent=p.address;card.append(line);}

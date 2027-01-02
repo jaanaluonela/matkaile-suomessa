@@ -58,7 +58,8 @@ window.msCaravanServices=[
     "cities": [
       "Asikkala"
     ],
-    "serviceArea": true
+    "serviceArea": true,
+    "emergency24h": true
   },
   {
     "name": "JSK Huolto",
@@ -555,7 +556,8 @@ window.msCaravanServices=[
       "Padasjoki",
       "Sysmä"
     ],
-    "serviceArea": true
+    "serviceArea": true,
+    "emergency24h": true
   },
   {
     "name": "Euromaster Heinola",
@@ -945,6 +947,146 @@ window.msCaravanServices=[
     ],
     "lon": 25.6791205,
     "lat": 61.5013217,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Vaden Autohuolto",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Ajokatu 65, 15500 Lahti",
+    "description": "Matkailuautojen huolto ja korjaukset, vianhaku, jarrut, ilmastointi ja rengastyöt. Varmista auton mitat ja paino.",
+    "phone": "050 549 9377",
+    "website": "https://vadenautohuolto.com/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://vadenautohuolto.com/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vaden%20Autohuolto%20Ajokatu%2065%2C%2015500%20Lahti",
+    "cities": [
+      "Lahti"
+    ],
+    "lon": 25.6558374,
+    "lat": 60.9631845,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Euromaster Lahti",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Ansiokatu 6, 15610 Lahti",
+    "description": "Matkailuautot ja raskas kalusto: rengasrikkojen korjaus, renkaanvaihto, tasapainotus sekä jarru- ja huoltotyöt. Varmista ajoneuvon koko.",
+    "phone": "03 875 110",
+    "website": "https://yritykset.euromaster.fi/centre/lahti/ygxoeoj-euromaster-lahti",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://yritykset.euromaster.fi/centre/lahti/ygxoeoj-euromaster-lahti",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Euromaster%20Lahti%20Ansiokatu%206%2C%2015610%20Lahti",
+    "cities": [
+      "Lahti"
+    ],
+    "lon": 25.6447905,
+    "lat": 60.9539211,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Lapin Kumi Lahti – Rengastoppi",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Laatukatu 10, 15680 Lahti",
+    "description": "Paketti- ja raskaan kaluston rengaspalvelu. Raskaan kaluston rengasrikko 24 h: 0203 20050. Varmista sopiva matkailuauton rengaskoko.",
+    "phone": "040 122 5599",
+    "website": "https://lapinkumi.fi/store-locator/lahti-yhteystiedot/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://lapinkumi.fi/store-locator/lahti-yhteystiedot/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lapin%20Kumi%20Lahti%20%E2%80%93%20Rengastoppi%20Laatukatu%2010%2C%2015680%20Lahti",
+    "cities": [
+      "Lahti"
+    ],
+    "lon": 25.6347197,
+    "lat": 60.9392078,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Erolan Kumi",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Mestarinkatu 8, 15800 Lahti",
+    "description": "Rengasmyynti ja asennukset myös isoihin ajoneuvoihin ja kuorma-autoihin. Soita rengaskoon ja kantavuuden varmistamiseksi.",
+    "phone": "03 752 5532",
+    "website": "https://www.erolankumi.fi/renkaanvaihto",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.erolankumi.fi/renkaanvaihto",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Erolan%20Kumi%20Mestarinkatu%208%2C%2015800%20Lahti",
+    "cities": [
+      "Lahti"
+    ],
+    "lon": 25.6252792,
+    "lat": 60.9780778,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Kumi- ja Lasihuolto",
+    "city": "Orimattila",
+    "region": "Päijät-Häme",
+    "address": "Kärrytie 13, 16300 Orimattila",
+    "description": "Renkaan paikkaus, vaihto ja raskaan kaluston renkaat. Myös tuulilasipalvelut; varmista matkailuauton soveltuvuus.",
+    "phone": "03 777 1670",
+    "website": "https://kumilasi.fi/rengaspalvelut",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://kumilasi.fi/rengaspalvelut",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kumi-%20ja%20Lasihuolto%20K%C3%A4rrytie%2013%2C%2016300%20Orimattila",
+    "cities": [
+      "Orimattila"
+    ],
+    "lon": 25.7428394,
+    "lat": 60.80255,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Vianor Lahti Laune",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Aukeankatu 4, 15610 Lahti",
+    "description": "Renkaan paikkaus ja vaihto myös raskaille ajoneuvoille. Raskaan kaluston 24 h rengaspäivystys 010 401 247; varmista sopiva rengaskoko.",
+    "phone": "010 401 3100",
+    "website": "https://vianor.fi/palvelupisteet/vianor-lahti-laune/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://vianor.fi/palvelupisteet/vianor-lahti-laune/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vianor%20Lahti%20Laune%20Aukeankatu%204%2C%2015610%20Lahti",
+    "cities": [
+      "Lahti"
+    ],
+    "lon": 25.6521477,
+    "lat": 60.9515806,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "CMA Huoltokorjaamo – rengaspalvelu",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Kirjosillankatu 7, 15300 Lahti",
+    "description": "Matkailuauton renkaanvaihto ja rengaspalvelut. Kysy rengasrikon korjausta sekä varmista ajoneuvon koko ja paino.",
+    "phone": "040 580 3279",
+    "website": "https://cmahuolto.fi/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://cmahuolto.fi/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=CMA%20Huoltokorjaamo%20%E2%80%93%20rengaspalvelu%20Kirjosillankatu%207%2C%2015300%20Lahti",
+    "cities": [
+      "Lahti"
+    ],
+    "lon": 25.7729383,
+    "lat": 60.9926183,
     "coordinate_source": "OpenStreetMap / Photon",
     "coordinateApprox": false
   }
