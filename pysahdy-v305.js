@@ -15,6 +15,10 @@
  let category=allowed.has(params.get('tyyppi'))?params.get('tyyppi'):'all';
  const groupButtons=[...document.querySelectorAll('[data-caravan-group]')];
  const groupPanel=document.getElementById('ms-caravan-groups');
+ const resultNav=document.getElementById('ms-caravan-result-nav');
+ const resultLabel=document.getElementById('ms-caravan-result-label');
+ const showResults=document.getElementById('ms-caravan-show-results');
+ const editSearch=document.getElementById('ms-caravan-edit-search');
  const groupLabels={auto:'Autohuolto ja tiepalvelut',living:'Karavaanihuolto ja tarvikkeet'};
  let serviceGroup=['auto','living','all'].includes(params.get('palvelu'))?params.get('palvelu'):'';
  const groupsOf=p=>Array.isArray(p.serviceGroups)&&p.serviceGroups.length?p.serviceGroups:['auto','living'];
@@ -22,7 +26,7 @@
  let origin=null;
  const nearButton=document.getElementById('ms-stop-near');
  const nearby=window.msSijaintihaku;
- if(nearButton&&nearby)nearby.bind(nearButton,coords=>{origin=coords;visible=12;if(coords&&category==='caravan'){town.value='';if(municipality)municipality.value='';populateMunicipalities();saveUrl();}render();});
+ if(nearButton&&nearby)nearby.bind(nearButton,coords=>{origin=coords;visible=12;if(coords&&category==='caravan'){town.value='';if(municipality)municipality.value='';populateMunicipalities();saveUrl();}render();if(coords&&category==='caravan')scrollToResults();});
 
  const natureName=/kansallispuist|luontopol|retkeil|tuntur|vesiputou|koski|rotko|nakoal|nakotor|jarv|ranta|saari|harju|luola|pitkos|mets|luonto|vaellus|puisto/;
  const natureDesc=/kansallispuist|luontopol|luontokoh|luonnonsuojelualu|retkeilyreit|vaellusreit|nakoalapaik|nakoalatorn|vesiputou|pitkospuu/;
@@ -197,6 +201,9 @@
    if(category==='caravan'&&!origin)matches.sort((a,b)=>Number(!!b.nationwide)-Number(!!a.nationwide));
    if(category==='nationalpark'&&!origin)matches.sort((a,b)=>a.name.localeCompare(b.name,'fi'));
    const waiting=caravanOnly&&!serviceGroup&&!origin&&!q&&!town.value&&!municipality?.value;
+   if(resultNav)resultNav.hidden=!caravanOnly||waiting;
+   if(showResults)showResults.hidden=!caravanOnly;
+   if(resultLabel)resultLabel.textContent=groupLabels[serviceGroup]||'Kaikki karavaanarin palvelut';
    const uniqueCount=matches.length;
    count.textContent=(origin?'Lähellä minua':municipality?.value||town.value||'Koko Suomi')+' · '+uniqueCount+(category==='nationalpark'?' kansallispuistoa':uniqueCount===1?' kohde':' kohdetta');
    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ms302Category===category)));
@@ -212,13 +219,19 @@
    more.hidden=matches.length<=limit;
    if(!more.hidden)more.textContent='Näytä lisää ('+Math.min(12,matches.length-limit)+' seuraavaa)';
  }
+ function scrollToResults(){
+   const target=category==='caravan'&&resultNav&&!resultNav.hidden?resultNav:count;
+   target.scrollIntoView({behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+ }
  function update(){visible=12;saveUrl();render();}
- groupButtons.forEach(b=>b.addEventListener('click',()=>{serviceGroup=serviceGroup===b.dataset.caravanGroup?'':b.dataset.caravanGroup;update();}));
+ groupButtons.forEach(b=>b.addEventListener('click',()=>{serviceGroup=b.dataset.caravanGroup;update();scrollToResults();}));
+ showResults?.addEventListener('click',()=>{if(!serviceGroup&&!origin&&!town.value&&!input.value.trim())serviceGroup='all';update();scrollToResults();});
+ editSearch?.addEventListener('click',()=>groupPanel?.scrollIntoView({behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}));
  buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.ms302Category;update();count.scrollIntoView({behavior:'smooth',block:'start'});}));
  categorySelect?.addEventListener('change',()=>{category=categorySelect.value;update();});
  function populateMunicipalities(){if(!municipality)return;const selected=municipality.value;municipality.replaceChildren(new Option(town.value?'Kaikki kunnat':'Valitse kunta',''));for(const name of (regions[town.value]||[]).slice().sort((a,b)=>a.localeCompare(b,'fi')))municipality.add(new Option(name,name));municipality.disabled=!town.value;if([...municipality.options].some(o=>o.value===selected))municipality.value=selected;}
  populateMunicipalities();const initialMunicipality=window.msTownDirectory?.canonical(params.get('kunta'))||params.get('kunta');if(initialMunicipality&&municipality&&[...municipality.options].some(o=>norm(o.value)===norm(initialMunicipality)))municipality.value=[...municipality.options].find(o=>norm(o.value)===norm(initialMunicipality)).value;
- municipality?.addEventListener('change',update);
+ municipality?.addEventListener('change',()=>{update();if(category==='caravan')scrollToResults();});
  input.addEventListener('input',update);town.addEventListener('change',()=>{if(municipality)municipality.value='';populateMunicipalities();update();});
  more.addEventListener('click',()=>{visible+=12;render();});
  reset.addEventListener('click',()=>{if(origin)nearButton.click();if(category!=='caravan')category='all';serviceGroup='';town.value='';if(municipality)municipality.value='';populateMunicipalities();input.value='';update();input.focus();});
