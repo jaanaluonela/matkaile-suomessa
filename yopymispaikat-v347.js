@@ -144,7 +144,7 @@
      card.dataset.stayType=(kind==='park'&&place.alsoPark?'park':place.type)||'';
      let type=card.querySelector('.ms347-type');
      if(!type){type=document.createElement('span');type.className='ms347-type';card.prepend(type);}
-     type.textContent=(place?.type==='park'||place?.alsoPark?'🅿 ': '')+typeName(place);
+     type.textContent=typeName(place);
      type.classList.toggle('ms420-park',place.type==='park');
      type.classList.toggle('ms420-camp',place.type==='camping');
      const detail=card.querySelector('.buttons a.btn:not(.secondary)');
