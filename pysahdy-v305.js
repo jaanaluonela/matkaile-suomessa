@@ -10,14 +10,14 @@
  const municipality=document.getElementById('ms302-municipality');
  const favKey='ms_favorites_v301';
  const norm=s=>String(s||'').toLocaleLowerCase('fi').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
- const allowed=new Set(['all','sight','special','nature','stop','ruukki','food','child','outlet','camping','park','viewpoint','nationalpark']);
+ const allowed=new Set(['all','sight','special','nature','stop','ruukki','food','child','outlet','camping','park','viewpoint','nationalpark','caravan']);
  const params=new URLSearchParams(location.search);
  let category=allowed.has(params.get('tyyppi'))?params.get('tyyppi'):'all';
  let visible=12;
  let origin=null;
  const nearButton=document.getElementById('ms-stop-near');
  const nearby=window.msSijaintihaku;
- if(nearButton&&nearby)nearby.bind(nearButton,coords=>{origin=coords;visible=12;render();});
+ if(nearButton&&nearby)nearby.bind(nearButton,coords=>{origin=coords;visible=12;if(coords&&category==='caravan'){town.value='';if(municipality)municipality.value='';populateMunicipalities();saveUrl();}render();});
 
  const natureName=/kansallispuist|luontopol|retkeil|tuntur|vesiputou|koski|rotko|nakoal|nakotor|jarv|ranta|saari|harju|luola|pitkos|mets|luonto|vaellus|puisto/;
  const natureDesc=/kansallispuist|luontopol|luontokoh|luonnonsuojelualu|retkeilyreit|vaellusreit|nakoalapaik|nakoalatorn|vesiputou|pitkospuu/;
@@ -30,7 +30,7 @@
    'Sotkamo|Holiday Club Katinkulta – kylpylä'
  ]);
  // Prioritize the dedicated ruukkikyla entries, then shared visit highlights and nearby items.
- const legacyRaw=[...(window.msTownAuditSights||[]),...(window.ms364LastenKohteet||[]),...(window.ms305Erikoiset||[]),...(window.ms302Ruukit||[]),...(window.msFactoryOutlets||[]),{name:'Pyynikin munkkikahvila ja näkötorni',city:'Tampere',address:'Näkötornintie 20, Tampere',description:'Munkki- ja kahvitauko Pyynikin näkötornin juurella sekä järvimaisemia tornista.',type:'stop',url:'tampere-pyynikin-munkkikahvila.html'},...(window.visitHighlights||[]),...(window.nearbyData||[]),...(window.caravanPlaces||[])];
+ const legacyRaw=[...(window.msCaravanServices||[]),...(window.msTownAuditSights||[]),...(window.ms364LastenKohteet||[]),...(window.ms305Erikoiset||[]),...(window.ms302Ruukit||[]),...(window.msFactoryOutlets||[]),{name:'Pyynikin munkkikahvila ja näkötorni',city:'Tampere',address:'Näkötornintie 20, Tampere',description:'Munkki- ja kahvitauko Pyynikin näkötornin juurella sekä järvimaisemia tornista.',type:'stop',url:'tampere-pyynikin-munkkikahvila.html'},...(window.visitHighlights||[]),...(window.nearbyData||[]),...(window.caravanPlaces||[])];
  // Kuntakorttien kategoriat ovat ensisijaisia; säilytetään vanhat tarkemmat
  // kohdesivut, koordinaatit ja lähdelinkit. Sama kohde voi kuulua useaan luokkaan.
  const cityName=p=>window.msTownDirectory?.canonical(p.city)||p.city;
@@ -57,7 +57,7 @@
  const parkKeys=new Set(parks.map(p=>parkKey(p.name)));
  const raw=[...parks,...originalRaw.filter(p=>p&&!parkKeys.has(parkKey(p.name))&&!(p.city==='Sotkamo'&&parkKey(p.name)==='tiilikkajarvenkansallispuistosotkamonpuoli'))];
  const known=new Set();
- const items=raw.filter(p=>p && p.name && p.city && ['ruukki','sight','stop','nature','outlet','camping','park'].includes(p.type)).map(p=>{
+ const items=raw.filter(p=>p && p.name && p.city && ['ruukki','sight','stop','nature','outlet','camping','park','caravan'].includes(p.type)).map(p=>{
    const tags=p.categoryTags||[];
    const nature=tags.length?tags.includes('nature'):p.type==='nature'||(p.type==='sight' && (natureName.test(norm(p.name))||natureDesc.test(norm(p.description))));
    const food=tags.includes('food')||p.food===true||(!tags.length&&p.type==='stop' && foodRx.test(norm(p.name+' '+(p.description||''))));
@@ -96,6 +96,8 @@
  const matchesType=p=>{
    if(['camping','park'].includes(p.kind))return false;
    if(category==='all')return true;
+   if(category==='caravan')return p.kind==='caravan';
+   if(p.kind==='caravan')return false;
    if(category==='nationalpark')return p.nationalPark===true;
    if(category==='viewpoint')return p.viewpoint===true||/näköala|näkötorni|näköalapaikka|näköalatasanne|maisemapaikka|maisematorni|viewpoint/i.test(p.name+' '+(p.description||''));
    if(category==='camping'||category==='park')return p.kind===category;
@@ -109,7 +111,7 @@
    if(category==='food')return p.food;
    return true;
  };
- const label=p=>category==='food'?'☕ Kahvila tai ravintola':category==='viewpoint'?'🏔️ Näköalapaikka':category==='child'?'🎈 Lapsille':category==='outlet'?'🛍️ '+(p.shopLabel||'Puoti tai ostoskohde'):category==='nature'&&!p.nationalPark?'🌲 Luonto ja retket':category==='sight'?'🏛️ Nähtävyys':p.nationalPark?'Kansallispuisto':p.kind==='camping'?'🏕️ Leirintäalue':p.kind==='park'?'🅿️ Matkaparkki':p.child?'🎈 Lapsille':p.special?'✨ Erikoinen nähtävyys':p.kind==='ruukki'?'🏭 Ruukkikylä':p.kind==='outlet'?'🛍️ '+(p.shopLabel||'Tehtaanmyymälä'):p.nature?'🌲 Luonto ja retket':p.kind==='sight'?'🏛️ Nähtävyys':p.food?'☕ Kahvila tai ravintola':'🚐 Taukopaikka';
+ const label=p=>p.kind==='caravan'?'Karavaanarin palvelut':category==='food'?'☕ Kahvila tai ravintola':category==='viewpoint'?'🏔️ Näköalapaikka':category==='child'?'🎈 Lapsille':category==='outlet'?'🛍️ '+(p.shopLabel||'Puoti tai ostoskohde'):category==='nature'&&!p.nationalPark?'🌲 Luonto ja retket':category==='sight'?'🏛️ Nähtävyys':p.nationalPark?'Kansallispuisto':p.kind==='camping'?'🏕️ Leirintäalue':p.kind==='park'?'🅿️ Matkaparkki':p.child?'🎈 Lapsille':p.special?'✨ Erikoinen nähtävyys':p.kind==='ruukki'?'🏭 Ruukkikylä':p.kind==='outlet'?'🛍️ '+(p.shopLabel||'Tehtaanmyymälä'):p.nature?'🌲 Luonto ja retket':p.kind==='sight'?'🏛️ Nähtävyys':p.food?'☕ Kahvila tai ravintola':'🚐 Taukopaikka';
  function favorites(){try {const a=JSON.parse(localStorage.getItem(favKey)||'[]');return Array.isArray(a)?a:[];}catch{return [];}}
  function makeFavorite(p){
     const a=document.createElement('button');a.type='button';a.className='ms302-favorite';
@@ -123,26 +125,28 @@
  function action(parent,txt,href){
    if(!href)return;
    const u=String(href).trim();
-   if(!(/^https:\/\//i.test(u)||/^[\w./%-]+\.html(?:[?#][^\s]*)?$/i.test(u)))return;
+   if(!(/^https:\/\//i.test(u)||/^tel:\+?[0-9]+$/i.test(u)||/^[\w./%-]+\.html(?:[?#][^\s]*)?$/i.test(u)))return;
    const a=document.createElement('a');a.textContent=txt;a.href=u;
    if(/^https:\/\//i.test(u)){a.target='_blank';a.rel='noopener noreferrer';}
    parent.append(a);
  }
  function card(p){
    const card=document.createElement('article');card.className='ms302-result';
-   const tag=document.createElement('span');tag.className='ms302-tag';tag.textContent=(p.cities?.join(' · ')||p.city)+' · '+label(p);
+   const tag=document.createElement('span');tag.className='ms302-tag';tag.textContent=(p.kind==='caravan'?p.city:(p.cities?.join(' · ')||p.city))+' · '+label(p);
    const title=document.createElement('strong');title.textContent=p.name;
    card.append(tag,title);
    if(origin){
      const distance=document.createElement('p');
-     distance.textContent=nearby.distance(origin,p).toFixed(1).replace('.',',')+' km linnuntietä';
+     const km=nearby.distance(origin,p);distance.textContent=p.kind==='caravan'&&p.serviceArea?(p.nationwide?'Palvelee koko Suomessa, 24 h':'Palvelee alueella, soita päivystykseen'):Number.isFinite(km)?(p.coordinateApprox?'Noin ':'')+km.toFixed(1).replace('.',',')+' km linnuntietä':'Tarkkaa etäisyyttä ei ole saatavilla';
      card.append(distance);
    }
+   if(p.kind==='caravan'&&p.address){const line=document.createElement('p');line.textContent=p.address;card.append(line);}
    if(p.description){const d=document.createElement('p');d.textContent=p.description;card.append(d);}
    const actions=document.createElement('div');actions.className='ms302-actions';
-   action(actions,p.nationalPark?'Reitit ja saapuminen':'Tutustu',p.url);
+   if(p.kind==='caravan'&&p.phone)action(actions,'Soita '+p.phone,'tel:'+p.phone.replace(/[^+\d]/g,''));
+   action(actions,p.nationalPark?'Reitit ja saapuminen':p.kind==='caravan'?'Kohdetiedot':'Tutustu',p.url);
    if(p.website&&p.website!==p.url)action(actions,'Omat sivut',p.website);
-   if(!p.nationalPark)action(actions,'Kartalle',p.mapUrl||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.city));
+   if(!p.nationalPark&&!p.serviceArea)action(actions,'Kartalle',p.mapUrl||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.city));
    card.append(actions);return card;
  }
  function saveUrl(){const url=new URL(location.href);
@@ -152,14 +156,16 @@
    url.searchParams.delete('q');history.replaceState(null,'',url);
  }
  function render(){
+   const h=document.querySelector('main h1');if(h){h.textContent=category==='caravan'?'Karavaanarin palvelut':'Pysähdy matkalla';if(h.nextElementSibling?.tagName==='P')h.nextElementSibling.textContent=category==='caravan'?'Löydä renkaat, hinaus, moottori- ja asunto-osan huolto sekä kaasu. Lista täydentyy.':'Löydä käyntikohteet ja taukopaikat.';}
    const q=norm(input.value.trim());
-   const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))&&(!q||norm([p.name,...cities,p.region,p.area,p.description,p.address].join(' ')).includes(q));});
+   const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(p.nationwide||((!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))))&&(!q||norm([p.name,...cities,p.region,p.area,p.description,p.address].join(' ')).includes(q));});
    if(origin){
      for(let i=matches.length-1;i>=0;i--){
-       if(!Number.isFinite(nearby.distance(origin,matches[i])))matches.splice(i,1);
+       if(!Number.isFinite(nearby.distance(origin,matches[i]))&&category!=='caravan')matches.splice(i,1);
      }
      matches.sort((a,b)=>nearby.distance(origin,a)-nearby.distance(origin,b));
    }
+   if(category==='caravan')matches.sort((a,b)=>Number(!!b.nationwide)-Number(!!a.nationwide));
    if(category==='nationalpark'&&!origin)matches.sort((a,b)=>a.name.localeCompare(b.name,'fi'));
    const uniqueCount=matches.length;
    count.textContent=(origin?'Lähellä minua':municipality?.value||town.value||'Koko Suomi')+' · '+uniqueCount+(category==='nationalpark'?' kansallispuistoa':uniqueCount===1?' kohde':' kohdetta');
@@ -171,7 +177,7 @@
    const limit=category==='nationalpark'?Math.max(41,visible):visible;
    results.replaceChildren(...matches.slice(0,limit).map(card));
    if(!matches.length){const empty=document.createElement('p');empty.className='ms302-empty';
-     empty.textContent=items.length?(origin?'Ei kohteita näillä rajauksilla, joista olisi sijaintitieto. Poista sijaintirajaus tai kokeile toista hakua.':'Ei osumia. Vaihda paikkakuntaa, hakusanaa tai kohdeluokkaa.'):'Kohdetietoja ei voitu ladata. Kokeile päivittää sivu.';results.append(empty);}
+     empty.textContent=category==='caravan'?'Tämän alueen palvelulistaa täydennetään. Kokeile koko Suomen hakua tai Lähellä minua -painiketta.':items.length?(origin?'Ei kohteita näillä rajauksilla, joista olisi sijaintitieto. Poista sijaintirajaus tai kokeile toista hakua.':'Ei osumia. Vaihda paikkakuntaa, hakusanaa tai kohdeluokkaa.'):'Kohdetietoja ei voitu ladata. Kokeile päivittää sivu.';results.append(empty);}
    more.hidden=matches.length<=limit;
    if(!more.hidden)more.textContent='Näytä lisää ('+Math.min(12,matches.length-limit)+' seuraavaa)';
  }
