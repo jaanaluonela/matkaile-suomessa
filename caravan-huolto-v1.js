@@ -145,7 +145,9 @@ window.msCaravanServices=[
     "website": "https://hyotyajoneuvokeskus.com/caravan/caravanhuollot/",
     "townpage": "lahti.html",
     "also": [
-      "Asikkala"
+      "Asikkala",
+      "Hollola",
+      "Heinola"
     ],
     "checked": "2027-01-02",
     "type": "caravan",
@@ -157,7 +159,9 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "cities": [
       "Lahti",
-      "Asikkala"
+      "Asikkala",
+      "Hollola",
+      "Heinola"
     ],
     "serviceGroups": [
       "living"
@@ -170,12 +174,14 @@ window.msCaravanServices=[
     "city": "Lahti",
     "region": "Päijät-Häme",
     "address": "Erstantie 22, 15540 Lahti",
-    "description": "Caravanhuolto Lahdessa. Matkailuauton asunto-osan ja asuntovaunun vuosihuollot, asennukset ja kaasulaitteiden tarkastukset. Huoltoa myös asiakkaan luona. Kysy käyntiä Vääksyyn.",
+    "description": "Caravanhuolto Lahdessa. Matkailuauton asunto-osan ja asuntovaunun vuosihuollot, asennukset ja kaasulaitteiden tarkastukset. Huoltoa myös asiakkaan luona. Varmista käyntialue ja matkakulut puhelimitse.",
     "phone": "050 575 5902",
     "website": "https://www.matkape.fi/huolto",
     "townpage": "lahti.html",
     "also": [
-      "Asikkala"
+      "Asikkala",
+      "Hollola",
+      "Heinola"
     ],
     "checked": "2027-01-02",
     "type": "caravan",
@@ -187,7 +193,9 @@ window.msCaravanServices=[
     "coordinateApprox": true,
     "cities": [
       "Lahti",
-      "Asikkala"
+      "Asikkala",
+      "Hollola",
+      "Heinola"
     ],
     "serviceGroups": [
       "living"
@@ -5012,6 +5020,33 @@ window.msCaravanServices=[
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vasarakatu%204%2C%2015700%20Lahti",
     "lat": 60.98,
     "lon": 25.66,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "ML Caravan Oy",
+    "city": "Orimattila",
+    "region": "Päijät-Häme",
+    "address": "Kauniaistentie 5 B, 16300 Orimattila",
+    "phone": "0400 369 983",
+    "openingHours": "Varmista käyntiaika soittamalla",
+    "url": "https://www.mlcaravan.fi/n25-huoltohinnasto-2026-fi.html",
+    "website": "https://www.mlcaravan.fi/n25-huoltohinnasto-2026-fi.html",
+    "description": "Caravanhuolto Orimattilassa. Matkailuauton asunto-osan ja matkailuvaunun vuosihuollot, kosteusmittaukset, kaasulaitteiden koeponnistukset ja rengastyöt. Sovi varaosien ja tarvikkeiden noudosta etukäteen.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Orimattila"
+    ],
+    "area": "karavaanihuolto caravan huolto asunto-osan huolto asuntovaunuhuolto vaunuhuolto",
+    "serviceGroups": [
+      "living",
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kauniaistentie%205%20B%2C%2016300%20Orimattila",
+    "lat": 60.804,
+    "lon": 25.73,
     "coordinateApprox": true,
     "localityOnly": true,
     "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
