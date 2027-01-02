@@ -93,13 +93,13 @@
     labelLayer.replaceChildren();
     const vb=national.viewBox.baseVal;
     const unit=vb.width/national.getBoundingClientRect().width;
-    const font=11*unit;
-    national.style.setProperty('--preview-region-font',12*unit+'px');
-    national.style.setProperty('--preview-region-stroke',2*unit+'px');
+    const font=(national.getBoundingClientRect().width<500?10:11)*unit;
+    national.style.setProperty('--preview-region-font',9*unit+'px');
+    national.style.setProperty('--preview-region-stroke',1.5*unit+'px');
     const occupied=[];
     const fits=(b)=>b.x>=vb.x&&b.y>=vb.y&&b.x+b.width<=vb.x+vb.width&&b.y+b.height<=vb.y+vb.height&&!occupied.some(a=>b.x<a.x+a.width&&b.x+b.width>a.x&&b.y<a.y+a.height&&b.y+b.height>a.y);
     // Keep labels within the viewport and move crowded names using short leader lines.
-    const offsets=[[0,0],[0,-14],[0,14],[-25,0],[25,0],[-25,-14],[25,-14],[-25,14],[25,14],[0,-29],[0,29],[-48,0],[48,0],[-48,-25],[48,-25],[-48,25],[48,25],[0,-44],[0,44],[-65,0],[65,0],[-65,-40],[65,-40],[-65,40],[65,40]];
+    const offsets=[[0,0],[0,-14],[0,14],[-25,0],[25,0],[-25,-14],[25,-14],[-25,14],[25,14],[0,-29],[0,29],[-48,0],[48,0],[-48,-25],[48,-25],[-48,25],[48,25],[0,-44],[0,44],[-65,0],[65,0],[-65,-40],[65,-40],[-65,40],[65,40],[-80,-14],[80,-14],[-80,14],[80,14],[-48,-55],[48,-55],[-48,55],[48,55],[0,-62],[0,62],[-90,0],[90,0]];
     for(const {town,x,y} of previewLabels){
       // Don't drag offscreen labels onto the visible portion of the map.
       if(x<vb.x||x>vb.x+vb.width||y<vb.y||y>vb.y+vb.height)continue;
