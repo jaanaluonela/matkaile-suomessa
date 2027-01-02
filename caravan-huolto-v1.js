@@ -1,7 +1,7 @@
 /* Karavaanarin palvelut: tarkistetut palvelut ja paikkakunnat. Lähde jokaisessa kortissa. */
 window.msCaravanServices=[
   {
-    "name": "Tokmanni Vääksy",
+    "name": "Nestekaasu – Tokmanni Vääksy",
     "city": "Asikkala",
     "region": "Päijät-Häme",
     "address": "Kartanotie 2, 17200 Vääksy",
@@ -15,27 +15,6 @@ window.msCaravanServices=[
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tokmanni%20V%C3%A4%C3%A4ksy%20Kartanotie%202%2C%2017200%20V%C3%A4%C3%A4ksy",
     "lat": 61.1705565,
     "lon": 25.5530455,
-    "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false,
-    "cities": [
-      "Asikkala"
-    ]
-  },
-  {
-    "name": "K-Market Lampinen",
-    "city": "Asikkala",
-    "region": "Päijät-Häme",
-    "address": "Siltatie 2, 17240 Kalkkinen",
-    "description": "Polttonesteautomaatti kyläkaupan yhteydessä.",
-    "phone": "044 774 4340",
-    "website": "https://www.k-ruoka.fi/kauppa/k-market-lampinen",
-    "townpage": "asikkala.html",
-    "checked": "2027-01-02",
-    "type": "caravan",
-    "url": "https://www.k-ruoka.fi/kauppa/k-market-lampinen",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=K-Market%20Lampinen%20Siltatie%202%2C%2017240%20Kalkkinen",
-    "lat": 61.2972411,
-    "lon": 25.6815818,
     "coordinate_source": "OpenStreetMap / Photon",
     "coordinateApprox": false,
     "cities": [
@@ -203,28 +182,7 @@ window.msCaravanServices=[
     ]
   },
   {
-    "name": "Autohuolto Miksa",
-    "city": "Pudasjärvi",
-    "region": "Pohjois-Pohjanmaa",
-    "address": "Teollisuustie 4, 93100 Pudasjärvi",
-    "description": "Paikallinen moottori- ja jarruhuolto sekä rengaspalvelu. Varmista matkailuauton huoltokelpoisuus mittojen ja painon perusteella.",
-    "phone": "040 748 2182",
-    "website": "https://autohuoltomiksa.fi/",
-    "townpage": "pudasjarvi.html",
-    "checked": "2027-01-02",
-    "type": "caravan",
-    "url": "https://autohuoltomiksa.fi/",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Autohuolto%20Miksa%20Teollisuustie%204%2C%2093100%20Pudasj%C3%A4rvi",
-    "lat": 65.3443929,
-    "lon": 26.9671013,
-    "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false,
-    "cities": [
-      "Pudasjärvi"
-    ]
-  },
-  {
-    "name": "Kuljetuspudas",
+    "name": "Nestekaasu – Kuljetuspudas",
     "city": "Pudasjärvi",
     "region": "Pohjois-Pohjanmaa",
     "address": "Teollisuustie 6, 93100 Pudasjärvi",
@@ -245,7 +203,7 @@ window.msCaravanServices=[
     ]
   },
   {
-    "name": "Tokmanni Pudasjärvi",
+    "name": "Nestekaasu – Tokmanni Pudasjärvi",
     "city": "Pudasjärvi",
     "region": "Pohjois-Pohjanmaa",
     "address": "Pietarilantie 48, 93100 Pudasjärvi",
@@ -449,7 +407,7 @@ window.msCaravanServices=[
     "serviceArea": true
   },
   {
-    "name": "Gigantti Lappeenranta",
+    "name": "Kaasupullon vaihto – Gigantti Lappeenranta",
     "city": "Lappeenranta",
     "cities": [
       "Lappeenranta"
