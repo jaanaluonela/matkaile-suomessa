@@ -374,7 +374,9 @@ window.msCaravanServices=[
     "website": "https://www.ouluncaravanhuolto.fi/huolto/",
     "townpage": "oulu.html",
     "also": [
-      "Pudasjärvi"
+      "Pudasjärvi",
+      "Ii",
+      "Hailuoto"
     ],
     "checked": "2027-01-02",
     "type": "caravan",
@@ -386,25 +388,40 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "cities": [
       "Oulu",
-      "Pudasjärvi"
+      "Pudasjärvi",
+      "Ii",
+      "Hailuoto"
     ],
     "serviceGroups": [
       "living"
     ],
-    "openingHours": "ma–to 9–16.30, pe 9–14"
+    "openingHours": "ma–to 9–16.30, pe 9–14",
+    "caravanWorkshop": true
   },
   {
     "name": "Arctic Caravan Service",
     "city": "Kempele",
     "region": "Pohjois-Pohjanmaa",
     "address": "Linnunrata 30 C1, 90440 Kempele",
-    "description": "Matkailuauton moottori, voimansiirto, alusta, renkaat, lämmittimet, kaasujärjestelmä ja sähkö; myös pitkät ja painavat autot.",
+    "description": "Matkailuauton moottori, voimansiirto, alusta, renkaat, lämmittimet, kaasujärjestelmä ja sähkö; myös pitkät ja painavat autot. Kysy myös liikkuvaa huoltoa.",
     "phone": "050 505 2222",
     "website": "https://www.arcticcaravanservice.fi/",
     "townpage": "kempele.html",
     "also": [
       "Pudasjärvi",
-      "Oulu"
+      "Oulu",
+      "Hailuoto",
+      "Ii",
+      "Liminka",
+      "Lumijoki",
+      "Tyrnävä",
+      "Muhos",
+      "Utajärvi",
+      "Vaala",
+      "Siikajoki",
+      "Siikalatva",
+      "Taivalkoski",
+      "Kuusamo"
     ],
     "checked": "2027-01-02",
     "type": "caravan",
@@ -417,13 +434,26 @@ window.msCaravanServices=[
     "cities": [
       "Kempele",
       "Pudasjärvi",
-      "Oulu"
+      "Oulu",
+      "Hailuoto",
+      "Ii",
+      "Liminka",
+      "Lumijoki",
+      "Tyrnävä",
+      "Muhos",
+      "Utajärvi",
+      "Vaala",
+      "Siikajoki",
+      "Siikalatva",
+      "Taivalkoski",
+      "Kuusamo"
     ],
     "serviceGroups": [
       "auto",
       "living"
     ],
-    "openingHours": "ma–pe 8–16, muulloin sopimuksesta"
+    "openingHours": "ma–pe 8–16, muulloin sopimuksesta",
+    "caravanWorkshop": true
   },
   {
     "name": "Caravan Lappeenranta",
@@ -3235,18 +3265,23 @@ window.msCaravanServices=[
     "type": "caravan",
     "checked": "2027-01-02",
     "cities": [
-      "Haapajärvi"
+      "Haapajärvi",
+      "Reisjärvi",
+      "Pyhäjärvi"
     ],
     "serviceGroups": [
       "auto",
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kauppakatu%2045%2C%2085800%20Haapaj%C3%A4rvi",
-    "lat": 63.75,
-    "lon": 25.32,
+    "lat": 63.7486647,
+    "lon": 25.3180898,
     "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "OpenStreetMap / Photon – lyhyt katu, osoite varmistettava reittiohjeesta",
+    "also": [
+      "Reisjärvi",
+      "Pyhäjärvi"
+    ]
   },
   {
     "name": "Nestekaasu – Laaksojen Rauta Oy",
@@ -3267,11 +3302,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Laitakalliontie%202%2C%2086600%20Haapavesi",
-    "lat": 64.14,
-    "lon": 25.37,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.1466394,
+    "lon": 25.3669708,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – Sale Hailuoto",
@@ -3292,11 +3326,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Luovontie%20136%2C%2090480%20Hailuoto",
-    "lat": 65.01,
-    "lon": 24.71,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 65.0126839,
+    "lon": 24.7292031,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – S-market Ii",
@@ -3317,11 +3350,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kisatie%202%2C%2091100%20Ii",
-    "lat": 65.32,
-    "lon": 25.37,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 65.3217399,
+    "lon": 25.3756096,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Vianor Kalajoki",
@@ -3336,18 +3368,23 @@ window.msCaravanServices=[
     "type": "caravan",
     "checked": "2027-01-02",
     "cities": [
-      "Kalajoki"
+      "Kalajoki",
+      "Alavieska",
+      "Merijärvi"
     ],
     "serviceGroups": [
       "auto",
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vierivainiontie%207%2C%2085100%20Kalajoki",
-    "lat": 64.26,
-    "lon": 23.95,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.2632746,
+    "lon": 23.9479149,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "also": [
+      "Alavieska",
+      "Merijärvi"
+    ]
   },
   {
     "name": "Nestekaasu – S-market Zeniitti",
@@ -3368,11 +3405,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Huilaajanpolku%202%2C%2090450%20Kempele",
-    "lat": 64.91,
-    "lon": 25.51,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.9404282,
+    "lon": 25.5406095,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – Wetteri Auto Oy",
@@ -3393,11 +3429,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kitkantie%2083%2C%2093600%20Kuusamo",
-    "lat": 65.96,
-    "lon": 29.19,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 65.9845554,
+    "lon": 29.1688581,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – Laaksojen Rauta Oy",
@@ -3418,11 +3453,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Keskuskatu%208%2C%2086710%20K%C3%A4rs%C3%A4m%C3%A4ki",
-    "lat": 63.98,
-    "lon": 25.76,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 63.9768608,
+    "lon": 25.7574516,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – ABC Tupos Liminka",
@@ -3443,11 +3477,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tuposkorva%201%2C%2091910%20Tupos",
-    "lat": 64.85,
-    "lon": 25.51,
+    "lat": 64.8556959,
+    "lon": 25.5163947,
     "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "OpenStreetMap / Photon – lyhyt katu, osoite varmistettava reittiohjeesta"
   },
   {
     "name": "Nestekaasu – Sale Lumijoki",
@@ -3518,11 +3551,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tiiliniityntie%201%2C%2085500%20Nivala",
-    "lat": 63.93,
-    "lon": 24.96,
+    "lat": 63.9388979,
+    "lon": 24.9425719,
     "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "OpenStreetMap / Photon – lyhyt katu, osoite varmistettava reittiohjeesta"
   },
   {
     "name": "Nestekaasu – Konemyynti Pekka Saari Oy",
@@ -3568,11 +3600,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Metsokankaantie%205%2C%2090430%20Oulu",
-    "lat": 65.01,
-    "lon": 25.47,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.9566452,
+    "lon": 25.5285144,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – S-market Pudasjärvi",
@@ -3593,11 +3624,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kauppatie%208%2C%2093100%20Pudasj%C3%A4rvi",
-    "lat": 65.36,
-    "lon": 27,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 65.3598187,
+    "lon": 26.9955563,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – S-market Pyhäjoki",
@@ -3618,11 +3648,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kokkolantie%2053%2C%2086100%20Pyh%C3%A4joki",
-    "lat": 64.46,
-    "lon": 24.26,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.4611781,
+    "lon": 24.2577962,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – ABC Pyhäjärvi",
@@ -3643,11 +3672,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Liiketie%202%2C%2086800%20Pyh%C3%A4salmi",
-    "lat": 63.68,
-    "lon": 25.98,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 63.7158688,
+    "lon": 25.9188067,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – Sale Pyhäntä",
@@ -3668,11 +3696,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kairantie%205%2C%2092930%20Pyh%C3%A4nt%C3%A4",
-    "lat": 64.1,
-    "lon": 26.33,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.0968966,
+    "lon": 26.3370558,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Ouluntien Autohuolto – Vianor Raahe",
@@ -3687,18 +3714,23 @@ window.msCaravanServices=[
     "type": "caravan",
     "checked": "2027-01-02",
     "cities": [
-      "Raahe"
+      "Raahe",
+      "Pyhäjoki",
+      "Siikajoki"
     ],
     "serviceGroups": [
       "auto",
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kes%C3%A4l%C3%A4ntulli%202%2C%2092130%20Raahe",
-    "lat": 64.68,
-    "lon": 24.48,
+    "lat": 64.68678,
+    "lon": 24.5074372,
     "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "OpenStreetMap / Photon – lyhyt katu, osoite varmistettava reittiohjeesta",
+    "also": [
+      "Pyhäjoki",
+      "Siikajoki"
+    ]
   },
   {
     "name": "Nestekaasu – S-market Reisjärvi",
@@ -3719,11 +3751,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Reisj%C3%A4rventie%2017%2C%2085900%20Reisj%C3%A4rvi",
-    "lat": 63.61,
-    "lon": 24.9,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 63.6043508,
+    "lon": 24.9408932,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – Sale Ruukki",
@@ -3744,11 +3775,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Siikasavontie%209%2C%2092400%20Ruukki",
-    "lat": 64.66,
-    "lon": 25.09,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.6664997,
+    "lon": 25.1017188,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – S-market Pulkkila",
@@ -3769,11 +3799,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pulkkilantie%202%2C%2092600%20Pulkkila",
-    "lat": 64.27,
-    "lon": 25.86,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.2656143,
+    "lon": 25.866001,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – S-market Joki-Jussi",
@@ -3794,11 +3823,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kauppatie%2011%2C%2093400%20Taivalkoski",
-    "lat": 65.58,
-    "lon": 28.24,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 65.5753586,
+    "lon": 28.2433887,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – Sale Utajärvi",
@@ -3819,11 +3847,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Koulutie%207%2C%2091600%20Utaj%C3%A4rvi",
-    "lat": 64.76,
-    "lon": 26.42,
+    "lat": 64.7623356,
+    "lon": 26.413457,
     "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "OpenStreetMap / Photon – lyhyt katu, osoite varmistettava reittiohjeesta"
   },
   {
     "name": "Nestekaasu – ABC Vaala",
@@ -3844,11 +3871,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vaalantie%20285%2C%2091700%20Vaala",
-    "lat": 64.56,
-    "lon": 26.84,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.5666401,
+    "lon": 26.87385,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Nestekaasu – Ojan Rauta Oy",
@@ -3894,11 +3920,10 @@ window.msCaravanServices=[
       "auto"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Huoparintie%208%2C%2093600%20Kuusamo",
-    "lat": 65.96,
-    "lon": 29.19,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 65.9597741,
+    "lon": 29.1588767,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Lapin Kumi Ylivieska",
@@ -3919,11 +3944,10 @@ window.msCaravanServices=[
       "auto"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Savarinv%C3%A4yl%C3%A4%209%2C%2084100%20Ylivieska",
-    "lat": 64.07,
-    "lon": 24.54,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.063724,
+    "lon": 24.5464995,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Lapin Kumi Oulu – Limingantulli",
@@ -3944,11 +3968,10 @@ window.msCaravanServices=[
       "auto"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alasintie%206%2C%2090400%20Oulu",
-    "lat": 65.01,
-    "lon": 25.47,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.9978873,
+    "lon": 25.4658304,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Askon Auto",
@@ -3963,17 +3986,28 @@ window.msCaravanServices=[
     "type": "caravan",
     "checked": "2027-01-02",
     "cities": [
-      "Sievi"
+      "Sievi",
+      "Alavieska",
+      "Merijärvi",
+      "Reisjärvi",
+      "Nivala",
+      "Ylivieska"
     ],
     "serviceGroups": [
       "auto"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mets%C3%A4tie%2014%2C%2085340%20Sievi",
-    "lat": 63.91,
-    "lon": 24.52,
+    "lat": 63.9222922,
+    "lon": 24.4063137,
     "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "OpenStreetMap / Photon – lyhyt katu, osoite varmistettava reittiohjeesta",
+    "also": [
+      "Alavieska",
+      "Merijärvi",
+      "Reisjärvi",
+      "Nivala",
+      "Ylivieska"
+    ]
   },
   {
     "name": "Vieskan Caravanhuolto",
@@ -3982,15 +4016,30 @@ window.msCaravanServices=[
     "address": "Jokiniittytie 35, 84540 Ylivieska",
     "phone": "050 383 4455",
     "openingHours": "ma–pe 9–17",
-    "url": "https://vieskancaravanhuolto.fi/yhteystiedot/",
-    "website": "https://vieskancaravanhuolto.fi/yhteystiedot/",
-    "description": "Matkailuautojen ja vaunujen huolto, varaosat ja tarvikemyymälä. Huoltoneuvontaa ei anneta puhelimitse 1.4.–30.9.",
+    "url": "https://vieskancaravanhuolto.fi/huolto/",
+    "website": "https://vieskancaravanhuolto.fi/huolto/",
+    "description": "Asunto-osan laitteiden, kaasun, lämmityksen ja jääkaappien huolto sekä pienet alustakorjaukset, öljyt ja jakohihnat. Varaosat ja tarvikemyymälä. Huoltoneuvontaa ei anneta puhelimitse 1.4.–30.9.",
     "type": "caravan",
     "checked": "2027-01-02",
     "cities": [
-      "Ylivieska"
+      "Ylivieska",
+      "Alavieska",
+      "Kalajoki",
+      "Merijärvi",
+      "Sievi",
+      "Nivala",
+      "Oulainen",
+      "Haapavesi",
+      "Haapajärvi",
+      "Kärsämäki",
+      "Reisjärvi",
+      "Pyhäjärvi",
+      "Pyhäjoki",
+      "Pyhäntä",
+      "Siikalatva"
     ],
     "serviceGroups": [
+      "auto",
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jokiniittytie%2035%2C%2084540%20Ylivieska",
@@ -3998,7 +4047,24 @@ window.msCaravanServices=[
     "lon": 24.54,
     "coordinateApprox": true,
     "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti",
+    "also": [
+      "Alavieska",
+      "Kalajoki",
+      "Merijärvi",
+      "Sievi",
+      "Nivala",
+      "Oulainen",
+      "Haapavesi",
+      "Haapajärvi",
+      "Kärsämäki",
+      "Reisjärvi",
+      "Pyhäjärvi",
+      "Pyhäjoki",
+      "Pyhäntä",
+      "Siikalatva"
+    ],
+    "caravanWorkshop": true
   },
   {
     "name": "ProCaravan Ylivieska – huolto",
@@ -4009,13 +4075,18 @@ window.msCaravanServices=[
     "openingHours": "ma–pe 9–17",
     "url": "https://www.procaravan.fi/sivut/yhteystiedot/ylivieska",
     "website": "https://www.procaravan.fi/sivut/yhteystiedot/ylivieska",
-    "description": "Matkailuajoneuvojen huolto ja varustelu. Huolto sijaitsee eri osoitteessa kuin ajoneuvomyynti.",
+    "description": "Matkailuajoneuvojen asunto-osan ja alustan vuosihuolto, korjaukset ja varustelu. Huollon osoite eri kuin ajoneuvomyynti.",
     "type": "caravan",
     "checked": "2027-01-02",
     "cities": [
-      "Ylivieska"
+      "Ylivieska",
+      "Alavieska",
+      "Merijärvi",
+      "Sievi",
+      "Kalajoki"
     ],
     "serviceGroups": [
+      "auto",
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Korjaamontie%2018%2C%2084100%20Ylivieska",
@@ -4023,7 +4094,14 @@ window.msCaravanServices=[
     "lon": 24.54,
     "coordinateApprox": true,
     "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti",
+    "also": [
+      "Alavieska",
+      "Merijärvi",
+      "Sievi",
+      "Kalajoki"
+    ],
+    "caravanWorkshop": true
   },
   {
     "name": "Caravanpalvelu Caraven",
@@ -4038,17 +4116,21 @@ window.msCaravanServices=[
     "type": "caravan",
     "checked": "2027-01-02",
     "cities": [
-      "Oulu"
+      "Oulu",
+      "Ii"
     ],
     "serviceGroups": [
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Konetie%2019%20D%201%2C%2090620%20Oulu",
-    "lat": 65.01,
-    "lon": 25.47,
+    "lat": 65.0460748,
+    "lon": 25.5639167,
     "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "Yrityksen yhteystietosivun kartta",
+    "also": [
+      "Ii"
+    ],
+    "caravanWorkshop": true
   },
   {
     "name": "Puuilo Oulu Rusko",
@@ -4094,11 +4176,10 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kamutantie%2022%2C%2092140%20Raahe",
-    "lat": 64.68,
-    "lon": 24.48,
-    "coordinateApprox": true,
-    "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "lat": 64.6861986,
+    "lon": 24.5710113,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
   },
   {
     "name": "Oulu Hinaus",
@@ -5120,17 +5201,631 @@ window.msCaravanServices=[
     "coordinateApprox": true,
     "localityOnly": true,
     "coordinate_source": "Villähteen suuntaa antava sijainti"
+  },
+  {
+    "name": "Vesami – caravanhuolto",
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Akselikuja 2, 90440 Kempele",
+    "description": "Matkailuautojen ja vaunujen korjaus ja huolto, Truma, kaasu- ja sähkötyöt, varaosat ja tarvikkeet. Kolarikorjaukset.",
+    "phone": "0300 472 036",
+    "website": "https://www.vesami.fi/huollot-ja-korjaukset",
+    "url": "https://www.vesami.fi/huollot-ja-korjaukset",
+    "openingHours": "ma–to 8–16, pe 8–15",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "living"
+    ],
+    "cities": [
+      "Kempele"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vesami%20%E2%80%93%20caravanhuolto%20Akselikuja%202%2C%2090440%20Kempele",
+    "caravanWorkshop": true,
+    "lat": 64.9303512,
+    "lon": 25.5137079,
+    "coordinateApprox": true,
+    "coordinate_source": "OpenStreetMap – Akselikuja, lyhyt katu"
+  },
+  {
+    "name": "Rinta-Joupin Autoliike – caravanhuolto",
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kuokkamaantie 146, 90440 Kempele",
+    "description": "Matkailuautojen alusta- ja asunto-osan huolto, kaasulaitteet, sähkö, vesi ja varaosat. Merkkihuollot ja monimerkkihuolto.",
+    "phone": "020 777 2553",
+    "website": "https://www.rinta-jouppi.com/osta/caravan/caravan-huolto/kempele/",
+    "url": "https://www.rinta-jouppi.com/osta/caravan/caravan-huolto/kempele/",
+    "openingHours": "ma–pe 7.30–16.30",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto",
+      "living"
+    ],
+    "cities": [
+      "Kempele",
+      "Liminka",
+      "Tyrnävä",
+      "Lumijoki",
+      "Oulu",
+      "Muhos"
+    ],
+    "also": [
+      "Liminka",
+      "Tyrnävä",
+      "Lumijoki",
+      "Oulu",
+      "Muhos"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rinta-Joupin%20Autoliike%20%E2%80%93%20caravanhuolto%20Kuokkamaantie%20146%2C%2090440%20Kempele",
+    "caravanWorkshop": true,
+    "lon": 25.5215007,
+    "lat": 64.8984895,
+    "coordinateApprox": true,
+    "coordinate_source": "OpenStreetMap / Photon – lyhyt katu, osoite varmistettava reittiohjeesta"
+  },
+  {
+    "name": "TT Auto- ja konehuolto",
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kurikkatie 17, 90440 Kempele",
+    "description": "Kookkaiden paketti- ja matkailuautojen huolto ja korjaukset, vianhaku. Varmista auton mitat ja paino.",
+    "phone": "041 319 2880",
+    "website": "https://www.tt-autohuolto.fi/palvelut",
+    "url": "https://www.tt-autohuolto.fi/palvelut",
+    "openingHours": "ma–pe 8–16.30",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Kempele",
+      "Liminka",
+      "Tyrnävä",
+      "Lumijoki"
+    ],
+    "also": [
+      "Liminka",
+      "Tyrnävä",
+      "Lumijoki"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=TT%20Auto-%20ja%20konehuolto%20Kurikkatie%2017%2C%2090440%20Kempele",
+    "lon": 25.508528,
+    "lat": 64.9081877,
+    "coordinateApprox": false,
+    "coordinate_source": "Yrityksen verkkosivuston karttapaikka"
+  },
+  {
+    "name": "Wetteri Oulu – matkailuautohuolto",
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Äimäkuja 2, 90400 Oulu",
+    "description": "Matkailuauton alusta, moottori ja vauriokorjaus; Fiat-, Ford-, Renault- ja Mercedes-Benz-alustat. Myös rengas- ja tuulilasipalvelut.",
+    "phone": "020 7788 903",
+    "website": "https://www.wetteri.fi/huolto-ja-korjaus/matkailuautohuolto.html",
+    "url": "https://www.wetteri.fi/huolto-ja-korjaus/matkailuautohuolto.html",
+    "openingHours": "ma–pe 7–17",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Oulu",
+      "Ii",
+      "Hailuoto"
+    ],
+    "also": [
+      "Ii",
+      "Hailuoto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wetteri%20Oulu%20%E2%80%93%20matkailuautohuolto%20%C3%84im%C3%A4kuja%202%2C%2090400%20Oulu",
+    "lat": 64.9855734,
+    "lon": 25.4706596,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
+  },
+  {
+    "name": "Viitamaa Caravan",
+    "city": "Ylivieska",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Savarinkatu 3, 84100 Ylivieska",
+    "description": "Matkailuautojen ja vaunujen huolto, asunto-osan lämmitys, jääkaappi, kaasu, sähkö ja vesi. Hobby-, Dethleffs-, Sunlight- ja Poksi-merkkihuolto.",
+    "phone": "08 423 327",
+    "website": "https://viitamaacaravan.fi/fi/huolto",
+    "url": "https://viitamaacaravan.fi/fi/huolto",
+    "openingHours": "ma–pe 9–17, la 10–14",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "living"
+    ],
+    "cities": [
+      "Ylivieska",
+      "Alavieska",
+      "Kalajoki",
+      "Merijärvi",
+      "Sievi",
+      "Nivala",
+      "Oulainen",
+      "Haapavesi",
+      "Haapajärvi",
+      "Kärsämäki",
+      "Reisjärvi",
+      "Pyhäjärvi",
+      "Pyhäjoki",
+      "Pyhäntä",
+      "Siikalatva"
+    ],
+    "also": [
+      "Alavieska",
+      "Kalajoki",
+      "Merijärvi",
+      "Sievi",
+      "Nivala",
+      "Oulainen",
+      "Haapavesi",
+      "Haapajärvi",
+      "Kärsämäki",
+      "Reisjärvi",
+      "Pyhäjärvi",
+      "Pyhäjoki",
+      "Pyhäntä",
+      "Siikalatva"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Viitamaa%20Caravan%20Savarinkatu%203%2C%2084100%20Ylivieska",
+    "caravanWorkshop": true
+  },
+  {
+    "name": "Raahen Rengas ja Laite – Raahe",
+    "city": "Raahe",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Ahertajankatu 3, 92160 Saloinen",
+    "description": "Renkaiden asennus ja korjaus myös raskaalle kalustolle. Varmista matkailuauton rengaskoko ja saatavuus.",
+    "phone": "050 369 4940",
+    "website": "https://www.raahenrengasjalaite.fi/yhteystiedot/",
+    "url": "https://www.raahenrengasjalaite.fi/yhteystiedot/",
+    "openingHours": "ma–pe 8–17, la 9–14",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Raahe",
+      "Pyhäjoki",
+      "Siikajoki"
+    ],
+    "also": [
+      "Pyhäjoki",
+      "Siikajoki"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Raahen%20Rengas%20ja%20Laite%20%E2%80%93%20Raahe%20Ahertajankatu%203%2C%2092160%20Saloinen",
+    "lat": 64.65373173,
+    "lon": 24.49440975,
+    "coordinateApprox": true,
+    "coordinate_source": "Yrityksen yhteystietosivun kartta"
+  },
+  {
+    "name": "Raahen Rengas ja Laite – Liminka",
+    "city": "Liminka",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kedonperäntie 70, 91900 Liminka",
+    "description": "Renkaiden asennus ja korjaus myös raskaalle kalustolle. Varmista matkailuauton rengaskoko ja saatavuus.",
+    "phone": "044 5565 035",
+    "website": "https://www.raahenrengasjalaite.fi/yhteystiedot/",
+    "url": "https://www.raahenrengasjalaite.fi/yhteystiedot/",
+    "openingHours": "ma–pe 8–17, la 9–14",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Liminka",
+      "Tyrnävä",
+      "Lumijoki"
+    ],
+    "also": [
+      "Tyrnävä",
+      "Lumijoki"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Raahen%20Rengas%20ja%20Laite%20%E2%80%93%20Liminka%20Kedonper%C3%A4ntie%2070%2C%2091900%20Liminka",
+    "lon": 25.46366302,
+    "lat": 64.81046408,
+    "coordinateApprox": true,
+    "coordinate_source": "Yrityksen yhteystietosivun kartta"
+  },
+  {
+    "name": "Raahen Rengas ja Laite – Kuusamo",
+    "city": "Kuusamo",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Ruijantie 29, 93600 Kuusamo",
+    "description": "Renkaiden asennus ja korjaus myös raskaalle kalustolle. Varmista matkailuauton rengaskoko ja saatavuus.",
+    "phone": "044 5565 037",
+    "website": "https://www.raahenrengasjalaite.fi/yhteystiedot/",
+    "url": "https://www.raahenrengasjalaite.fi/yhteystiedot/",
+    "openingHours": "ma–pe 8–17, la sesonkina 9–14",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Kuusamo",
+      "Taivalkoski"
+    ],
+    "also": [
+      "Taivalkoski"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Raahen%20Rengas%20ja%20Laite%20%E2%80%93%20Kuusamo%20Ruijantie%2029%2C%2093600%20Kuusamo",
+    "lat": 65.96060615,
+    "lon": 29.16414744,
+    "coordinateApprox": true,
+    "coordinate_source": "Yrityksen yhteystietosivun kartta"
+  },
+  {
+    "name": "Euromaster Raahe",
+    "city": "Raahe",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kummatinkatu 1, 92150 Raahe",
+    "description": "Renkaiden asennus ja korjaus myös raskaalle kalustolle. Varmista matkailuauton rengaskoko ja saatavuus.",
+    "phone": "020 778 0688",
+    "website": "https://www.euromaster.fi/palvelupisteet/pohjois-pohjanmaa/raahe/euromaster-raahe",
+    "url": "https://www.euromaster.fi/palvelupisteet/pohjois-pohjanmaa/raahe/euromaster-raahe",
+    "openingHours": "ma–pe 8–17",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Raahe"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Euromaster%20Raahe%20Kummatinkatu%201%2C%2092150%20Raahe"
+  },
+  {
+    "name": "Euromaster Oulu Oritkari",
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Terminaalitie 6, 90400 Oulu",
+    "description": "Renkaiden asennus ja korjaus myös raskaalle kalustolle. Varmista matkailuauton rengaskoko ja saatavuus.",
+    "phone": "08 538 0400",
+    "website": "https://www.euromaster.fi/palvelupisteet/pohjois-pohjanmaa/oulu/euromaster-oulu-oritkari",
+    "url": "https://www.euromaster.fi/palvelupisteet/pohjois-pohjanmaa/oulu/euromaster-oulu-oritkari",
+    "openingHours": "ma–pe 8–17",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Oulu",
+      "Hailuoto"
+    ],
+    "also": [
+      "Hailuoto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Euromaster%20Oulu%20Oritkari%20Terminaalitie%206%2C%2090400%20Oulu",
+    "lat": 64.9858762,
+    "lon": 25.4441037,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
+  },
+  {
+    "name": "Koivusaari – rengaspalvelu",
+    "city": "Nivala",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Teollisuustie 4, 85500 Nivala",
+    "description": "Renkaiden korjaus ja asennus myös raskaan kaluston tarpeisiin. Webasto- ja Eberspächer-lisälämmittimien huolto; varmista sopivuus matkailuautoon.",
+    "phone": "050 550 6406",
+    "website": "https://www.autohuoltonivala.fi/rengasmyynti-nivala",
+    "url": "https://www.autohuoltonivala.fi/rengasmyynti-nivala",
+    "openingHours": "ma–pe 8–17",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Nivala",
+      "Haapavesi",
+      "Sievi",
+      "Kärsämäki"
+    ],
+    "also": [
+      "Haapavesi",
+      "Sievi",
+      "Kärsämäki"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Koivusaari%20%E2%80%93%20rengaspalvelu%20Teollisuustie%204%2C%2085500%20Nivala"
+  },
+  {
+    "name": "Haapajärven Kumikeskus",
+    "city": "Haapajärvi",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kolakatu 18, 85800 Haapajärvi",
+    "description": "Rengaskorjaukset, asennus ja renkaiden myynti myös työkonerenkaille. Varmista matkailuauton koko ja rengaskoko.",
+    "phone": "08 762 093",
+    "website": "https://www.kumikeskus.fi/ota-yhteytta",
+    "url": "https://www.kumikeskus.fi/ota-yhteytta",
+    "openingHours": "ma–pe 7–17",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Haapajärvi",
+      "Reisjärvi",
+      "Pyhäjärvi",
+      "Kärsämäki"
+    ],
+    "also": [
+      "Reisjärvi",
+      "Pyhäjärvi",
+      "Kärsämäki"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Haapaj%C3%A4rven%20Kumikeskus%20Kolakatu%2018%2C%2085800%20Haapaj%C3%A4rvi"
+  },
+  {
+    "name": "Koillismaan vauriokorjaus",
+    "city": "Kuusamo",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Revontulentie 20, 93600 Kuusamo",
+    "description": "Matkailuautojen ajoneuvoilmastoinnin huolto, vuototestaus ja vianhaku. Muut korjaukset ja koko sovittava erikseen.",
+    "phone": "0400 188 094",
+    "website": "https://www.koillismaanvauriokorjaus.fi/ilmastointihuollot/",
+    "url": "https://www.koillismaanvauriokorjaus.fi/ilmastointihuollot/",
+    "openingHours": "ma–pe 8–16.30",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Kuusamo",
+      "Taivalkoski"
+    ],
+    "also": [
+      "Taivalkoski"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Koillismaan%20vauriokorjaus%20Revontulentie%2020%2C%2093600%20Kuusamo"
+  },
+  {
+    "name": "Vianor Oulainen",
+    "city": "Oulainen",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Takojankatu 1 A, 86300 Oulainen",
+    "description": "Rengasmyynti, renkaiden asennus ja tasapainotus. Varmista matkailuauton koko ja rengasrikon korjausmahdollisuus.",
+    "phone": "08 470 010",
+    "website": "https://vianor.fi/palvelupisteet/vianor-oulainen-partner/",
+    "url": "https://vianor.fi/palvelupisteet/vianor-oulainen-partner/",
+    "openingHours": "ma–pe 8–17",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Oulainen",
+      "Merijärvi",
+      "Haapavesi"
+    ],
+    "also": [
+      "Merijärvi",
+      "Haapavesi"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vianor%20Oulainen%20Takojankatu%201%20A%2C%2086300%20Oulainen"
+  },
+  {
+    "name": "Vianor Muhos",
+    "city": "Muhos",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Koivikontie 5, 91500 Muhos",
+    "description": "Rengaspalvelut ja autohuolto. Varmista matkailuauton koko, paino ja rengasrikon korjausmahdollisuus.",
+    "phone": "08 530 3100",
+    "website": "https://vianor.fi/palvelupisteet/vianor-muhos-partner/",
+    "url": "https://vianor.fi/palvelupisteet/vianor-muhos-partner/",
+    "openingHours": "ma–pe 8–17",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Muhos",
+      "Utajärvi",
+      "Vaala"
+    ],
+    "also": [
+      "Utajärvi",
+      "Vaala"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vianor%20Muhos%20Koivikontie%205%2C%2091500%20Muhos",
+    "lat": 64.814675,
+    "lon": 25.9723198,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
+  },
+  {
+    "name": "Iin Automaalaamo – Lapin Kumi",
+    "city": "Ii",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Pentintie 26, 91100 Ii",
+    "description": "Rengasliike ja renkaanvaihto. Kysy matkailuauton rengaskoko ja rengasrikon korjausmahdollisuus.",
+    "phone": "044 972 3559",
+    "website": "https://lapinkumi.fi/ii/",
+    "url": "https://lapinkumi.fi/ii/",
+    "openingHours": "ma–to 8–16.30, pe 8–14",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Ii"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iin%20Automaalaamo%20%E2%80%93%20Lapin%20Kumi%20Pentintie%2026%2C%2091100%20Ii",
+    "lat": 65.305356,
+    "lon": 25.3802901,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
+  },
+  {
+    "name": "Tyrnävän Autohuolto",
+    "city": "Tyrnävä",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Mestarintie 5, 91800 Tyrnävä",
+    "description": "Pakettiautojen rengas- ja vannetyöt, huolto ja korjaus. Varmista matkailuauton koko ja paino; navigaattorissa käytä Mestarintie 7.",
+    "phone": "050 326 4151",
+    "website": "https://www.tyrnavanautohuolto.fi/",
+    "url": "https://www.tyrnavanautohuolto.fi/",
+    "openingHours": "ma–pe 8–16.30, varmista paikallaolo",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Tyrnävä"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tyrn%C3%A4v%C3%A4n%20Autohuolto%20Mestarintie%205%2C%2091800%20Tyrn%C3%A4v%C3%A4",
+    "lat": 64.7521348,
+    "lon": 25.6423166,
+    "coordinateApprox": false,
+    "coordinate_source": "OpenStreetMap / Photon"
+  },
+  {
+    "name": "Hinauspalvelu Tauriainen – Koillismaa",
+    "city": "Kuusamo",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "",
+    "description": "24 h hinaus ja tiepalvelu myös raskaalle kalustolle Kuusamon, Rukan, Taivalkosken ja Pudasjärven alueella.",
+    "phone": "0400 280 645",
+    "website": "https://hinaustauriainen.fi/tiepalvelu/pudasjarvi/",
+    "url": "https://hinaustauriainen.fi/tiepalvelu/pudasjarvi/",
+    "openingHours": "24 h",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Kuusamo",
+      "Taivalkoski",
+      "Pudasjärvi"
+    ],
+    "also": [
+      "Taivalkoski",
+      "Pudasjärvi"
+    ],
+    "mapUrl": null,
+    "serviceArea": true,
+    "emergency24h": true,
+    "areaLabel": "Koillismaa"
+  },
+  {
+    "name": "Hinaus-Hartikainen",
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "",
+    "description": "24 h matkailuautojen ja raskaiden ajoneuvojen hinaus sekä tiepalvelu. Kerro ajoneuvon mitat, paino ja sijainti.",
+    "phone": "0400 383 633",
+    "website": "https://www.hinaushartikainen.fi/palvelut/raskaan-kaluston-hinauspalvelut/",
+    "url": "https://www.hinaushartikainen.fi/palvelut/raskaan-kaluston-hinauspalvelut/",
+    "openingHours": "24 h",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Oulu",
+      "Liminka",
+      "Muhos",
+      "Ii"
+    ],
+    "also": [
+      "Liminka",
+      "Muhos",
+      "Ii"
+    ],
+    "mapUrl": null,
+    "serviceArea": true,
+    "emergency24h": true,
+    "areaLabel": "Oulun seutu"
+  },
+  {
+    "name": "Express Hinauspalvelu – Iisalmi",
+    "city": "Iisalmi",
+    "region": "Pohjois-Savo",
+    "address": "",
+    "description": "24 h tiepalvelu; renkaan vaihto ja mahdollinen rengasrikon korjaus tien päällä. Kerro matkailuauton koko ja paino.",
+    "phone": "050 339 0361",
+    "website": "https://www.expresshinaus.fi/palvelut/tiepalvelut/rengaspalvelut",
+    "url": "https://www.expresshinaus.fi/palvelut/tiepalvelut/rengaspalvelut",
+    "openingHours": "24 h",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Iisalmi",
+      "Pyhäjärvi",
+      "Pyhäntä",
+      "Siikalatva",
+      "Kärsämäki"
+    ],
+    "also": [
+      "Pyhäjärvi",
+      "Pyhäntä",
+      "Siikalatva",
+      "Kärsämäki"
+    ],
+    "mapUrl": null,
+    "serviceArea": true,
+    "emergency24h": true,
+    "areaLabel": "Pohjois-Savo ja eteläinen Pohjois-Pohjanmaa"
+  },
+  {
+    "name": "Alavieskan SEO – rengas- ja korjaamopalvelu",
+    "city": "Alavieska",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Hankalantie 2, 85200 Alavieska",
+    "description": "Korjaamo sekä renkaat ja vanteet. Varmista puhelimitse matkailuauton koko ja rengasrikon korjausmahdollisuus.",
+    "phone": "050 390 2866",
+    "website": "https://www.seoalavieska.net/",
+    "url": "https://www.seoalavieska.net/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "serviceGroups": [
+      "auto"
+    ],
+    "cities": [
+      "Alavieska"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hankalantie%202%2C%20Alavieska",
+    "serviceScopeUnclear": true,
+    "lat": 64.1605382,
+    "lon": 24.301453,
+    "coordinateApprox": true,
+    "coordinate_source": "OpenStreetMap – Hankalantie, suuntaa antava katu"
   }
 ];
 
 /* Kunnan kortit käyttävät samaa tietokantaa kuin valtakunnallinen haku. */
 (()=>{
  const town=document.currentScript?.dataset.town;
+ const region=document.currentScript?.dataset.region;
  if(!town)return;
  function mount(){
   const target=document.querySelector('#karavaanari-huolto .ph-group-body');
   if(!target)return;
-  const list=window.msCaravanServices.filter(p=>p.nationwide||p.city===town||p.also?.includes(town));
+  const list=window.msCaravanServices.filter(p=>p.nationwide||p.city===town||p.also?.includes(town)).sort((a,b)=>Number(b.city===town)-Number(a.city===town)||Number(!!a.nationwide)-Number(!!b.nationwide)||a.name.localeCompare(b.name,'fi'));
   if(!list.length)return;
   const make=(tag,txt,cls)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt)a.textContent=txt;return a;};
   const link=(parent,txt,url)=>{if(!url)return;const a=make('a',txt);a.href=url;if(url.startsWith('https:')){a.target='_blank';a.rel='noopener noreferrer';}parent.append(a);};
@@ -5139,14 +5834,17 @@ window.msCaravanServices=[
     a.append(make('h4',p.name+(p.nationwide||p.city===town?'':' · '+p.city)));
     if(p.address)a.append(make('p',p.address,'ms-verified-address'));
     a.append(make('p',p.description));
+    const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Helsinki'});
+    const hours=p.closedThrough&&today<=p.closedThrough?'Suljettu '+p.closedThrough.split('-').reverse().join('.')+' asti':p.hoursByDate?.[today]||p.openingHours||p.hours||(p.emergency24h?'24 h':'Varmista soittamalla');
+    a.append(make('p','Aukiolo: '+hours,'ms-verified-hours'));
     const links=make('div','','ms-verified-links');
     if(p.phone)link(links,'Soita '+p.phone,'tel:'+p.phone.replace(/[^+\d]/g,''));
     link(links,'Kohdetiedot ↗',p.website);
-    if(p.mapUrl)link(links,'Kartta ↗',p.mapUrl);
+    if(!p.serviceArea&&p.address)link(links,'Reittiohje ↗','https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(p.address));
     a.append(links);return a;
   });
   const note=make('p','Tarkista saatavuus, kerro auton mitat ja paino sekä vika ennen huoltoon lähtemistä.','ms-verified-note');
-  const more=make('p');link(more,'Karavaanarin palvelut koko Suomessa →','pysahdy-matkalla.html?tyyppi=caravan');
+  const more=make('p');link(more,region?'Avaa palveluhaku →':'Karavaanarin palvelut koko Suomessa →','pysahdy-matkalla.html?tyyppi=caravan&palvelu=all'+(region?'&maakunta='+encodeURIComponent(region)+'&kunta='+encodeURIComponent(town):''));
   target.replaceChildren(...cards,note,more);
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();

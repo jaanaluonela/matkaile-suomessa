@@ -1,0 +1,15 @@
+/* Karavaanarin palvelut: yhteinen, paikallinen kortti vanhoilla kuntapohjilla. */
+#karavaanari-huolto.ms-pp-caravan{background:#fff;border:1px solid #d2e0d9;border-radius:20px;margin:16px 0;color:#254f48;overflow:hidden}
+#karavaanari-huolto.ms-pp-caravan summary{cursor:pointer;list-style:none;padding:17px 18px;font-size:1.16rem;font-weight:800;display:flex;align-items:center;gap:12px}
+#karavaanari-huolto.ms-pp-caravan summary::-webkit-details-marker{display:none}
+#karavaanari-huolto.ms-pp-caravan summary::after{content:"⌄";margin-left:auto;font-size:1.3em;line-height:1}
+#karavaanari-huolto.ms-pp-caravan[open] summary::after{content:"⌃"}
+#karavaanari-huolto.ms-pp-caravan .ph-group-body{padding:0 12px 14px;display:grid;gap:10px}
+#karavaanari-huolto.ms-pp-caravan .ms-verified-card{border:1px solid #d6e1d9;border-radius:15px;background:#f8faf8;padding:14px;min-width:0}
+#karavaanari-huolto.ms-pp-caravan h4{font-size:1.04rem;line-height:1.3;margin:0 0 7px;font-weight:800;color:#214f45}
+#karavaanari-huolto.ms-pp-caravan p{font-size:.92rem;margin:5px 0;line-height:1.45;color:#354b43}
+#karavaanari-huolto.ms-pp-caravan .ms-verified-address,#karavaanari-huolto.ms-pp-caravan .ms-verified-hours{font-weight:600}
+#karavaanari-huolto.ms-pp-caravan .ms-verified-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#karavaanari-huolto.ms-pp-caravan .ms-verified-links a{display:inline-flex;padding:8px 11px;background:#e6eee8;color:#255148;border-radius:9px;font-weight:750;text-decoration:none;font-size:.86rem;min-height:40px;align-items:center;box-sizing:border-box}
+#karavaanari-huolto.ms-pp-caravan .ms-verified-links a[href^="tel:"]{background:#315c56;color:#fff}
+#karavaanari-huolto.ms-pp-caravan .ms-verified-note{font-size:.85rem;color:#577066}
