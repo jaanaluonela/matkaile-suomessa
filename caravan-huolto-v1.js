@@ -4300,6 +4300,538 @@ window.msCaravanServices=[
         27
       ]
     ]
+  },
+  {
+    "name": "ABC Pickala – nestekaasu ja autotarvikkeet",
+    "city": "Siuntio",
+    "cities": [
+      "Siuntio"
+    ],
+    "region": "Uusimaa",
+    "address": "Rannikkotie 31, 02580 Siuntio",
+    "phone": "010 762 6780",
+    "openingHours": "yleensä päivittäin 6–24, tarkista poikkeusajat",
+    "url": "https://www.s-kaupat.fi/myymala/abc-pickala-siuntio/634691109",
+    "website": "https://www.abcasemat.fi/asemat/abc-pickala-siuntio-634691109/market",
+    "description": "Nestekaasu, moottoriöljyt, polttimot ja muut auton pientarvikkeet. Kysy sopivaa kaasupulloa ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto",
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rannikkotie%2031%2C%2002580%20Siuntio",
+    "lat": 60.14,
+    "lon": 24.23,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Kirkkonummen Rengashuolto – Siuntio",
+    "city": "Siuntio",
+    "cities": [
+      "Siuntio"
+    ],
+    "region": "Uusimaa",
+    "address": "Rannikkotie 62 B, 02580 Siuntio",
+    "phone": "040 500 9564",
+    "openingHours": "",
+    "url": "https://www.krh.fi/yhteystiedot/",
+    "website": "https://www.krh.fi/yhteystiedot/",
+    "description": "Rengastyöt ja autohuolto Siuntiossa. Tarkista matkailuauton soveltuvuus puhelimitse.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rannikkotie%2062%20B%2C%2002580%20Siuntio",
+    "lat": 60.14,
+    "lon": 24.23,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Siuntion Autohuolto",
+    "city": "Siuntio",
+    "cities": [
+      "Siuntio"
+    ],
+    "region": "Uusimaa",
+    "address": "Långmossantie 1, 02570 Siuntio",
+    "phone": "044 998 6491",
+    "openingHours": "",
+    "url": "https://locator.ad-europe.com/it/siuntion-autohuolto-oy",
+    "website": "https://vello.fi/siuntion-autohuolto-oy",
+    "description": "Autohuolto ajanvarauksella. Kysy matkailuauton mittojen ja painon sopivuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=L%C3%A5ngmossantie%201%2C%2002570%20Siuntio",
+    "lat": 60.203069,
+    "lon": 24.1879118,
+    "coordinateApprox": false,
+    "localityOnly": false,
+    "coordinate_source": "https://locator.ad-europe.com/it/siuntion-autohuolto-oy"
+  },
+  {
+    "name": "VIP Vaunuhuolto",
+    "city": "Lohja",
+    "cities": [
+      "Lohja"
+    ],
+    "region": "Uusimaa",
+    "address": "Teollisuuskatu 2 E, 08150 Lohja",
+    "phone": "040 680 3733",
+    "openingHours": "",
+    "url": "https://vipvaunuhuolto.fi/",
+    "website": "https://vipvaunuhuolto.fi/",
+    "description": "Asuntovaunujen huolto. Sovi käynnistä ja varmista huoltopaikka etukäteen.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teollisuuskatu%202%20E%2C%2008150%20Lohja",
+    "lat": 60.25,
+    "lon": 24.07,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Motonet-korjaamo Lohja",
+    "city": "Lohja",
+    "cities": [
+      "Lohja"
+    ],
+    "region": "Uusimaa",
+    "address": "Lehmijärventie 8, 08500 Lohja",
+    "phone": "040 849 8899",
+    "openingHours": "ma–pe 8–16.30",
+    "url": "https://www.motonet.fi/palvelut/korjaamot/lohja?id=88",
+    "website": "https://www.motonet.fi/palvelut/korjaamot/lohja?id=88",
+    "description": "Matkailuautojen huolto ja korjaus, vikadiagnoosit, alustan suuntaus ja renkaanvaihto.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lehmij%C3%A4rventie%208%2C%2008500%20Lohja",
+    "lat": 60.25,
+    "lon": 24.07,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "RengasCenter Lohja",
+    "city": "Lohja",
+    "cities": [
+      "Lohja"
+    ],
+    "region": "Uusimaa",
+    "address": "Tynninkuja 5, 08200 Lohja",
+    "phone": "050 544 7800",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://rengascenter.fi/rengasliikkeet/rengascenter-lohja/",
+    "website": "https://rengascenter.fi/rengasliikkeet/rengascenter-lohja/",
+    "description": "Rengastyöt ja renkaiden korjaus. Varmista matkailuauton koko ja rengaskoko soittamalla.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tynninkuja%205%2C%2008200%20Lohja",
+    "lat": 60.25,
+    "lon": 24.07,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "RengasCenter Kirkkonummi – Masala",
+    "city": "Kirkkonummi",
+    "cities": [
+      "Kirkkonummi"
+    ],
+    "region": "Uusimaa",
+    "address": "Kehänreuna 2, 02430 Masala",
+    "phone": "09 2977 078",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://www.kirkkonummenrengaspiste.fi/ota-yhteytta",
+    "website": "https://www.kirkkonummenrengaspiste.fi/ota-yhteytta",
+    "description": "Rengastyöt ja renkaiden korjaus. Varmista matkailuauton koko ja rengaskoko soittamalla.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Keh%C3%A4nreuna%202%2C%2002430%20Masala",
+    "lat": 60.12,
+    "lon": 24.44,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Renkaat Kyytiin",
+    "city": "Inkoo",
+    "cities": [
+      "Inkoo"
+    ],
+    "region": "Uusimaa",
+    "address": "Neitsytpolku 16, 10210 Inkoo",
+    "phone": "050 353 9833",
+    "openingHours": "",
+    "url": "https://www.renkaatkyytiin.fi/",
+    "website": "https://www.renkaatkyytiin.fi/",
+    "description": "Rengastyöt ja renkaiden korjaus. Varmista matkailuauton koko ja rengaskoko soittamalla.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Neitsytpolku%2016%2C%2010210%20Inkoo",
+    "lat": 60.05,
+    "lon": 24,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "JR Kodintavaratalo – nestekaasu",
+    "city": "Inkoo",
+    "cities": [
+      "Inkoo"
+    ],
+    "region": "Uusimaa",
+    "address": "Ola Westmanin puistotie 7, 10210 Inkoo",
+    "phone": "09 878 6282",
+    "openingHours": "ma–pe 9–19, la 9–18, su 10–18",
+    "url": "https://www.kodintavaratalo.fi/nestekaasut-inkoo",
+    "website": "https://www.kodintavaratalo.fi/nestekaasut-inkoo",
+    "description": "Uudet kaasupullot ja pullonvaihto. Teräs- ja komposiittipulloja eri kokoisina.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ola%20Westmanin%20puistotie%207%2C%2010210%20Inkoo",
+    "lat": 60.05,
+    "lon": 24,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "ProCaravan Nummela",
+    "city": "Vihti",
+    "cities": [
+      "Vihti"
+    ],
+    "region": "Uusimaa",
+    "address": "Hiidenmäentie 268, 03100 Nummela",
+    "phone": "045 277 3253",
+    "openingHours": "huolto ma–pe 8–16, myymälä ma–pe 9–17 ja la 10–14",
+    "url": "https://www.procaravan.fi/sivut/yhteystiedot/nummela",
+    "website": "https://www.procaravan.fi/sivut/yhteystiedot/nummela",
+    "description": "Matkailuajoneuvojen huolto ja pieni tarvikemyymälä. Soita-painike yhdistää huoltoon. Myymälä 020 728 9229.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hiidenm%C3%A4entie%20268%2C%2003100%20Nummela",
+    "lat": 60.33,
+    "lon": 24.32,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Vianor Nummela",
+    "city": "Vihti",
+    "cities": [
+      "Vihti"
+    ],
+    "region": "Uusimaa",
+    "address": "Veikkointie 18, 03100 Nummela",
+    "phone": "010 581 0842",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://vianor.fi/palvelupisteet/vianor-nummela-partner/",
+    "website": "https://vianor.fi/palvelupisteet/vianor-nummela-partner/",
+    "description": "Rengaspalvelut. Varaa aika puhelimitse ja varmista matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Veikkointie%2018%2C%2003100%20Nummela",
+    "lat": 60.33,
+    "lon": 24.32,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Puuilo Lohja",
+    "city": "Lohja",
+    "cities": [
+      "Lohja"
+    ],
+    "region": "Uusimaa",
+    "address": "Maksjoentie 11, 08700 Lohja",
+    "phone": "040 639 0925",
+    "openingHours": "ma–pe 8–20, la 9–18, su 10–18",
+    "url": "https://www.puuilo.fi/lohja",
+    "website": "https://www.puuilo.fi/autotarvikkeet/caravan-tarvikkeet/kemiallinen-wc-ja-wc-kemikaalit",
+    "description": "Ketjun valikoimassa on WC-kemikaaleja ja karavaanitarvikkeita. Varmista myymäläsaatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Maksjoentie%2011%2C%2008700%20Lohja",
+    "lat": 60.25,
+    "lon": 24.07,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Puuilo Kirkkonummi",
+    "city": "Kirkkonummi",
+    "cities": [
+      "Kirkkonummi"
+    ],
+    "region": "Uusimaa",
+    "address": "Munkinmäentie 5, 02400 Kirkkonummi",
+    "phone": "040 610 3124",
+    "openingHours": "ma–pe 8–20, la 9–18, su 10–18",
+    "url": "https://www.puuilo.fi/kirkkonummi",
+    "website": "https://www.puuilo.fi/autotarvikkeet/caravan-tarvikkeet/kemiallinen-wc-ja-wc-kemikaalit",
+    "description": "Ketjun valikoimassa on WC-kemikaaleja ja karavaanitarvikkeita. Varmista myymäläsaatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Munkinm%C3%A4entie%205%2C%2002400%20Kirkkonummi",
+    "lat": 60.12,
+    "lon": 24.44,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "AGA-nestekaasuautomaatti – K-Citymarket Lohja",
+    "city": "Lohja",
+    "cities": [
+      "Lohja"
+    ],
+    "region": "Uusimaa",
+    "address": "Ojamonharjuntie 61, 08200 Lohja",
+    "phone": "010 242 2000",
+    "openingHours": "24 h",
+    "url": "https://myyntipisteet.linde-gas.fi/lohja/ojamonharjuntie-61/aga-nestekaasuautomaatti-k-citymarket-lohja",
+    "website": "https://myyntipisteet.linde-gas.fi/lohja/ojamonharjuntie-61/aga-nestekaasuautomaatti-k-citymarket-lohja",
+    "description": "Nestekaasupullon vaihto automaatissa. 5 ja 10 kg:n komposiittipullot, painoventtiili. Tarkista saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ojamonharjuntie%2061%2C%2008200%20Lohja",
+    "lat": 60.25,
+    "lon": 24.07,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "AGA-nestekaasuautomaatti – K-Citymarket Nummela",
+    "city": "Vihti",
+    "cities": [
+      "Vihti"
+    ],
+    "region": "Uusimaa",
+    "address": "Tuusankaari 1, 03100 Nummela",
+    "phone": "010 242 2000",
+    "openingHours": "24 h",
+    "url": "https://myyntipisteet.linde-gas.fi/nummela/tuusankaari-1/aga-nestekaasuautomaatti-k-citymarket-nummela",
+    "website": "https://myyntipisteet.linde-gas.fi/nummela/tuusankaari-1/aga-nestekaasuautomaatti-k-citymarket-nummela",
+    "description": "Nestekaasupullon vaihto automaatissa. 5 ja 10 kg:n komposiittipullot, painoventtiili. Tarkista saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tuusankaari%201%2C%2003100%20Nummela",
+    "lat": 60.33,
+    "lon": 24.32,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Hinauspalvelu Skog – HiPaS",
+    "city": "Lohja",
+    "cities": [
+      "Siuntio",
+      "Lohja",
+      "Kirkkonummi",
+      "Vihti"
+    ],
+    "region": "Uusimaa",
+    "address": "",
+    "phone": "040 818 8113",
+    "openingHours": "24 h",
+    "url": "https://hipas.fi/palvelualueet/",
+    "website": "https://hipas.fi/palvelualueet/",
+    "description": "Myös matkailuautojen hinaus, käynnistysapu ja rengasrikot. Kerro ajoneuvon paino ja mitat.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Siuntio",
+      "Kirkkonummi",
+      "Vihti"
+    ],
+    "areaLabel": "Länsi-Uusimaa",
+    "areaPoints": [
+      [
+        60.14,
+        24.23
+      ],
+      [
+        60.25,
+        24.07
+      ],
+      [
+        60.12,
+        24.44
+      ],
+      [
+        60.33,
+        24.32
+      ]
+    ]
+  },
+  {
+    "name": "Hinaus Sjöberg",
+    "city": "Lohja",
+    "cities": [
+      "Siuntio",
+      "Lohja",
+      "Kirkkonummi",
+      "Inkoo",
+      "Vihti"
+    ],
+    "region": "Uusimaa",
+    "address": "",
+    "phone": "020 787 000",
+    "openingHours": "24 h",
+    "url": "https://hinaussjoberg.fi/toimipisteet/",
+    "website": "https://hinaussjoberg.fi/toimipisteet/",
+    "description": "Hinauspalvelu koko läntisellä Uudellamaalla. Kerro ajoneuvon paino ja mitat.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Siuntio",
+      "Kirkkonummi",
+      "Inkoo",
+      "Vihti"
+    ],
+    "areaLabel": "Länsi-Uusimaa",
+    "areaPoints": [
+      [
+        60.14,
+        24.23
+      ],
+      [
+        60.25,
+        24.07
+      ],
+      [
+        60.12,
+        24.44
+      ],
+      [
+        60.05,
+        24
+      ],
+      [
+        60.33,
+        24.32
+      ]
+    ]
+  },
+  {
+    "name": "Lohjan Hinauspalvelu",
+    "city": "Lohja",
+    "cities": [
+      "Siuntio",
+      "Lohja",
+      "Kirkkonummi",
+      "Inkoo",
+      "Vihti"
+    ],
+    "region": "Uusimaa",
+    "address": "",
+    "phone": "019 312 233",
+    "openingHours": "24 h",
+    "url": "https://www.lohjanhinauspalvelu.com/hinauspalvelu/siuntio/",
+    "website": "https://www.lohjanhinauspalvelu.com/hinauspalvelu/siuntio/",
+    "description": "Hinaus ja tiepalvelu, myös Siuntiossa ja Nummelassa. Kerro ajoneuvon paino ja mitat.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Siuntio",
+      "Kirkkonummi",
+      "Inkoo",
+      "Vihti"
+    ],
+    "areaLabel": "Länsi-Uusimaa",
+    "areaPoints": [
+      [
+        60.14,
+        24.23
+      ],
+      [
+        60.25,
+        24.07
+      ],
+      [
+        60.12,
+        24.44
+      ],
+      [
+        60.05,
+        24
+      ],
+      [
+        60.33,
+        24.32
+      ]
+    ]
   }
 ];
 
