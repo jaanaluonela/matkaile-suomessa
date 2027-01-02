@@ -34,6 +34,144 @@
   let returnLink;
   let townLinks;
   let activeRegion = '';
+  let previewRegion = '';
+  const national = finland.querySelector('.ms451-map');
+  const hint = panel.querySelector('.map-zoom-hint');
+  const note = document.createElement('div');
+  note.className = 'ms-region-preview';
+  note.hidden = true;
+  note.innerHTML = '<span role="status" aria-live="polite"></span><button type="button">Avaa kuntakartta →</button>';
+  hint.after(note);
+  const previewButton = note.querySelector('button');
+  const ns = 'http://www.w3.org/2000/svg';
+  const createSvg = tag => document.createElementNS(ns, tag);
+  const overlay = createSvg('g');
+  overlay.setAttribute('class','ms-national-towns');
+  overlay.setAttribute('aria-hidden','true');
+  national.append(overlay);
+  const previewStyle = document.createElement('style');
+  previewStyle.textContent = `
+    .ms-region-preview[hidden]{display:none}
+    .ms-region-preview{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 0;padding:10px 12px;border:1px solid #aec9ba;border-radius:12px;background:#fff;color:#174c3e}
+    .ms-region-preview span{flex:1;min-width:120px;font-size:14px;font-weight:650}
+    .ms-region-preview button{min-height:44px;padding:8px 12px;border:0;border-radius:9px;background:#174c3e;color:white;font:inherit;font-weight:700;cursor:pointer}
+    .ms-national-towns path{fill:none;stroke:#315b50;stroke-width:.8px;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
+    .ms-national-towns text{font-family:Arial,sans-serif;font-weight:700;fill:#12382f;stroke:#fff;stroke-linejoin:round;paint-order:stroke fill;cursor:pointer;pointer-events:visiblePainted}
+    .ms-national-towns line{stroke:#49685d;stroke-width:.8px;vector-effect:non-scaling-stroke;pointer-events:none}
+    #map-slot .ms451-name-link.is-preview{visibility:hidden}
+    #map-slot .ms451-map.has-preview .ms451-label{font-size:var(--preview-region-font,10px)!important;stroke-width:var(--preview-region-stroke,1px)!important;opacity:.7}
+    #map-slot .ms-map-link.is-preview .region{filter:brightness(.96);stroke:#174c3e;stroke-width:1.6;vector-effect:non-scaling-stroke}
+  `;
+  document.head.append(previewStyle);
+  const instruction = overview.querySelector('h2 + p');
+  if(instruction)instruction.textContent='Valitse maakunta kartalta. Ensimmäinen painallus näyttää kunnat, toinen avaa kuntakartan.';
+  const description=national.querySelector('desc');
+  if(description)description.textContent='Ensimmäinen painallus näyttää maakunnan kunnat samalla kartalla. Toinen painallus avaa maakunnan kuntakartan. Tilastokeskuksen vuoden 2026 rajat, yleistetty kartta.';
+  let previewLabels = [];
+  let labelFrame = 0;
+  let previewBounds = null;
+
+  function clearPreview(){
+    cancelAnimationFrame(labelFrame);
+    previewRegion = '';
+    national.classList.remove('has-preview');
+    previewBounds = null;
+    previewLabels = [];
+    overlay.replaceChildren();
+    note.hidden = true;
+    national.querySelectorAll('.is-preview').forEach(el=>el.classList.remove('is-preview'));
+    national.querySelectorAll('[data-region]').forEach(el=>el.removeAttribute('aria-current'));
+  }
+  function drawPreviewLabels(){
+    if(!previewRegion || !previewBounds || overview.hidden || !national.clientWidth)return;
+    const labelLayer=overlay.querySelector('.ms-preview-labels');
+    if(!labelLayer)return;
+    labelLayer.replaceChildren();
+    const vb=national.viewBox.baseVal;
+    const unit=vb.width/national.getBoundingClientRect().width;
+    const font=11*unit;
+    national.style.setProperty('--preview-region-font',12*unit+'px');
+    national.style.setProperty('--preview-region-stroke',2*unit+'px');
+    const occupied=[];
+    const fits=(b)=>b.x>=vb.x&&b.y>=vb.y&&b.x+b.width<=vb.x+vb.width&&b.y+b.height<=vb.y+vb.height&&!occupied.some(a=>b.x<a.x+a.width&&b.x+b.width>a.x&&b.y<a.y+a.height&&b.y+b.height>a.y);
+    // Keep labels within the viewport and move crowded names using short leader lines.
+    const offsets=[[0,0],[0,-14],[0,14],[-25,0],[25,0],[-25,-14],[25,-14],[-25,14],[25,14],[0,-29],[0,29],[-48,0],[48,0],[-48,-25],[48,-25],[-48,25],[48,25],[0,-44],[0,44],[-65,0],[65,0],[-65,-40],[65,-40],[-65,40],[65,40]];
+    for(const {town,x,y} of previewLabels){
+      // Don't drag offscreen labels onto the visible portion of the map.
+      if(x<vb.x||x>vb.x+vb.width||y<vb.y||y>vb.y+vb.height)continue;
+      const label=createSvg('text');
+      label.setAttribute('text-anchor','middle');
+      label.setAttribute('dominant-baseline','central');
+      label.setAttribute('font-size',font);
+      label.setAttribute('stroke-width',2.2*unit);
+      label.setAttribute('data-region',previewRegion);
+      label.textContent=town;
+      labelLayer.append(label);
+      let placed=false;
+      for(const [dx,dy] of offsets){
+        label.setAttribute('x',x+dx*unit);
+        label.setAttribute('y',y+dy*unit);
+        const b=label.getBBox();
+        const padded={x:b.x-2*unit,y:b.y-2*unit,width:b.width+4*unit,height:b.height+4*unit};
+        if(!fits(padded))continue;
+        occupied.push(padded);
+        if(dx||dy){
+          const line=createSvg('line');
+          line.setAttribute('x1',x);line.setAttribute('y1',y);
+          line.setAttribute('x2',x+dx*unit);line.setAttribute('y2',y+dy*unit);
+          labelLayer.prepend(line);
+        }
+        placed=true;break;
+      }
+      if(!placed)label.remove();
+    }
+  }
+  function scheduleLabels(){
+    cancelAnimationFrame(labelFrame);
+    labelFrame=requestAnimationFrame(drawPreviewLabels);
+  }
+  function selectPreview(name){
+    clearPreview();
+    const links=[...national.querySelectorAll('[data-region]')].filter(el=>el.dataset.region===name);
+    const shape=links.find(el=>el.classList.contains('ms-map-link'))?.querySelector('.region');
+    if(!shape)return;
+    previewRegion=name;
+    national.classList.add('has-preview');
+    links.forEach(el=>{el.classList.add('is-preview');if(el.classList.contains('ms-map-link'))el.setAttribute('aria-current','true');});
+    const [width,height,towns]=maps[name];
+    const b=shape.getBBox();
+    // Regional geometry uses a 12-unit margin and the same EPSG:3067 projection.
+    const sx=b.width/(width-24),sy=b.height/(height-24);
+    const tx=b.x-12*sx,ty=b.y-12*sy;
+    const boundaries=createSvg('g');
+    boundaries.setAttribute('transform',`translate(${tx} ${ty}) scale(${sx} ${sy})`);
+    for(const [town,,x,y,d] of towns){
+      const path=createSvg('path');
+      path.setAttribute('d',d);
+      boundaries.append(path);
+      previewLabels.push({town,x:tx+x*sx,y:ty+y*sy});
+    }
+    const labelLayer=createSvg('g');labelLayer.setAttribute('class','ms-preview-labels');
+    overlay.append(boundaries,labelLayer);
+    previewBounds=b;
+    note.querySelector('span').textContent=name+' · '+towns.length+' kuntaa';
+    note.hidden=false;
+    // Zoom within the existing nationwide map, without navigating to a separate view.
+    national.dispatchEvent(new CustomEvent('ms-map-fit-region',{detail:{x:b.x,y:b.y,w:b.width,h:b.height}}));
+    scheduleLabels();
+  }
+  national.addEventListener('ms-map-view-changed',scheduleLabels);
+  document.getElementById('map-zoom-reset').addEventListener('click',clearPreview);
+  if('ResizeObserver' in window)new ResizeObserver(scheduleLabels).observe(national);
+  function openPreview(){
+    if(!previewRegion)return;
+    const name=previewRegion;
+    returnLink=[...national.querySelectorAll('.ms-map-link')].find(el=>el.dataset.region===name);
+    showMode('kartta',name);
+    setAddress('kartta',name,true);
+    focusMap(heading,region);
+  }
+  previewButton.addEventListener('click',openPreview);
 
   function setRegionView(open) {
     overview.hidden = open;
@@ -41,9 +179,10 @@
     layout.classList.toggle('ph-region-active', open);
   }
   function regionHref(name) {
-    return name==='Päijät-Häme'?'paijat-hame-uusi.html':name.toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/å/g,'a').replace(/ /g,'-')+'.html';
+    return name==='Pohjois-Karjala'?'pohjois-karjala-2027.html':name==='Etelä-Karjala'?'etela-karjala-2027.html':name==='Päijät-Häme'?'paijat-hame-uusi.html':name.toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/å/g,'a').replace(/ /g,'-')+'.html';
   }
   function showMode(mode, name = '') {
+    clearPreview();
     const isMap=mode==='kartta';
     mapPanel.hidden=!isMap;
     results.hidden=isMap;
@@ -67,6 +206,7 @@
     const q=new URLSearchParams(location.search);
     const name=q.get('karttamaakunta')||'';
     showMode(q.get('nakyma')==='kartta'||maps[name]?'kartta':'lista',name);
+    if(!name)document.getElementById('map-zoom-reset').click();
   }
 
   function focusMap(element, section) {
@@ -155,13 +295,15 @@
     const link=event.target.closest('[data-region]');
     if(!link||!maps[link.dataset.region]||modified(event))return;
     event.preventDefault();
-    returnLink=link;
-    showMode('kartta',link.dataset.region);
-    setAddress('kartta',link.dataset.region,true);
-    focusMap(heading,region);
+    if(previewRegion===link.dataset.region){
+      openPreview();
+    }else{
+      selectPreview(link.dataset.region);
+    }
   });
   region.querySelector('.ph-back').addEventListener('click',()=>{
     showMode('kartta');
+    document.getElementById('map-zoom-reset').click();
     setAddress('kartta','',false);
     focusMap(returnLink||mapButton,panel);
   });
@@ -173,7 +315,7 @@
     const url=townLinks.get(control.dataset.town);
     if(url){event.preventDefault();location.href=url;}
   });
-  mapButton.addEventListener('click',()=>{showMode('kartta');setAddress('kartta');});
+  mapButton.addEventListener('click',()=>{showMode('kartta');document.getElementById('map-zoom-reset').click();setAddress('kartta');});
   listButton.addEventListener('click',()=>{showMode('lista');setAddress('lista');});
   window.addEventListener('popstate',restore);
   restore();
