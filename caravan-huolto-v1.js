@@ -140,7 +140,7 @@ window.msCaravanServices=[
     "city": "Lahti",
     "region": "Päijät-Häme",
     "address": "Viilaajankatu 2, 15520 Lahti",
-    "description": "Asunto-osan huolto: kaasujärjestelmä, jääkaappi, lämmitys, sähkö ja vesi.",
+    "description": "Caravanhuolto Lahdessa. Matkailuauton asunto-osan ja asuntovaunun vuosihuollot, kaasujärjestelmän koeponnistus sekä jääkaapin ja lämmityksen tarkastus.",
     "phone": "010 505 2573",
     "website": "https://hyotyajoneuvokeskus.com/caravan/caravanhuollot/",
     "townpage": "lahti.html",
@@ -163,14 +163,14 @@ window.msCaravanServices=[
       "living"
     ],
     "openingHours": "Ma–pe 8–16",
-    "area": "Vääksy"
+    "area": "Vääksy karavaanihuolto caravan huolto asunto-osan huolto asuntovaunuhuolto vaunuhuolto"
   },
   {
     "name": "MatKaPe",
     "city": "Lahti",
     "region": "Päijät-Häme",
     "address": "Erstantie 22, 15540 Lahti",
-    "description": "Asunto-osan huollot, asennukset ja kaasulaitteiden koekäyttö. Kysy huoltoa asiakkaan luona.",
+    "description": "Caravanhuolto Lahdessa. Matkailuauton asunto-osan ja asuntovaunun vuosihuollot, asennukset ja kaasulaitteiden tarkastukset. Huoltoa myös asiakkaan luona. Kysy käyntiä Vääksyyn.",
     "phone": "050 575 5902",
     "website": "https://www.matkape.fi/huolto",
     "townpage": "lahti.html",
@@ -193,7 +193,7 @@ window.msCaravanServices=[
       "living"
     ],
     "openingHours": "Puhelinpalvelu ma–pe 8–17. Sovi käynti erikseen.",
-    "area": "Vääksy"
+    "area": "Vääksy karavaanihuolto caravan huolto asunto-osan huolto asuntovaunuhuolto vaunuhuolto"
   },
   {
     "name": "Vianor Pudasjärvi",
@@ -572,7 +572,7 @@ window.msCaravanServices=[
     "city": "Lahti",
     "region": "Päijät-Häme",
     "address": "Tupalankatu 7 (halli 5), 15680 Lahti",
-    "description": "Matkailuajoneuvojen huollot, korjaukset ja varustelu; Alde, Truma, Dometic ja Thetford. Tarkista työkohtainen osaaminen ja varaa aika.",
+    "description": "Matkailuajoneuvojen huollot, korjaukset ja varustelu Lahdessa. Alde, Truma, Dometic ja Thetford. Kysy huoltotyön saatavuutta puhelimitse. Ei tekstiviestejä.",
     "phone": "050 462 2776",
     "website": "https://www.phcaravan.fi/",
     "checked": "2027-01-02",
@@ -4985,6 +4985,31 @@ window.msCaravanServices=[
       "living"
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kiitokatu%203%2C%2015210%20Lahti",
+    "lat": 60.98,
+    "lon": 25.66,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "HiFix – matkailuauton varusteet",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Vasarakatu 4, 15700 Lahti",
+    "phone": "050 490 2882",
+    "openingHours": "Ma–pe 8–16",
+    "url": "https://www.hifix.fi/yhteystiedot/",
+    "website": "https://www.hifix.fi/yhteystiedot/",
+    "description": "Caravan-varusteita, kuten kattotuulettimia ja ilmastointilaitteita. Kysy saatavuutta ja asennusta suoraan Caravan-yhteyshenkilöltä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Lahti"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vasarakatu%204%2C%2015700%20Lahti",
     "lat": 60.98,
     "lon": 25.66,
     "coordinateApprox": true,
