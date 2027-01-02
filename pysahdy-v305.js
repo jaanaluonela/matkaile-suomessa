@@ -154,7 +154,8 @@
    if(p.description){const d=document.createElement('p');d.textContent=p.description;card.append(d);}
    if(category==='caravan'){
      const hours=document.createElement('p');hours.className='ms-caravan-hours';
-     const knownHours=p.closedThrough&&new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Helsinki'})<=p.closedThrough?'Suljettu '+p.closedThrough.split('-').reverse().join('.')+' asti':p.openingHours||p.hours||(p.emergency24h||/^(24 h hinaus|24 h tiepalvelu|24\/7 apua|Kaasupullon vaihto 24\/7)/i.test(p.description||'')?'24 h':null);
+     const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Helsinki'});
+     const knownHours=p.closedThrough&&today<=p.closedThrough?'Suljettu '+p.closedThrough.split('-').reverse().join('.')+' asti':p.hoursByDate?.[today]||p.openingHours||p.hours||(p.emergency24h||/^(24 h hinaus|24 h tiepalvelu|24\/7 apua|Kaasupullon vaihto 24\/7)/i.test(p.description||'')?'24 h':null);
      hours.textContent='Aukiolo: '+(knownHours||(p.phone?'Varmista soittamalla':'Tarkista yrityksen sivuilta'));card.append(hours);
      if(!p.phone){const missing=document.createElement('p');missing.textContent='Puhelinnumero ei tiedossa';card.append(missing);}
      if(p.serviceScopeUnclear){const scope=document.createElement('p');scope.textContent='Varmista huollon laajuus yritykseltä.';card.append(scope);}
@@ -191,7 +192,15 @@
    document.title=(caravanOnly?'Karavaanarin palvelut':'Pysähdy matkalla')+' – Matkalla Suomessa';
    const h=document.querySelector('main h1');if(h){h.textContent=category==='caravan'?'Karavaanarin palvelut':'Pysähdy matkalla';if(h.nextElementSibling?.tagName==='P')h.nextElementSibling.textContent=category==='caravan'?'Löydä apua, huoltopalvelut ja matkailutarvikkeet matkasi varrelta.':'Löydä käyntikohteet ja taukopaikat.';}
    const q=norm(input.value.trim());
-   const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(!caravanOnly||!serviceGroup||serviceGroup==='all'||groupsOf(p).includes(serviceGroup))&&(p.nationwide||((!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))))&&(!q||norm([p.name,...cities,p.region,p.area,p.description,p.address].join(' ')).includes(q));});
+   const workshopTerms='caravanhuolto karavaanihuolto caravan huolto karavaani huolto asunto-osan huolto asuntoosan huolto asuntovaunuhuolto vaunuhuolto';
+   const matchText=(p,cities)=>{
+     const haystack=norm([p.name,...cities,p.region,p.area,p.description,p.address,p.searchTerms,p.caravanWorkshop?workshopTerms:''].join(' '));
+     if(haystack.includes(q))return true;
+     if(!p.caravanWorkshop)return false;
+     const place=q.replace(/\b(caravanhuolto|karavaanihuolto|caravan huolto|karavaani huolto|asunto-osan huolto|asuntovaunuhuolto|vaunuhuolto)\b/,'').trim();
+     return place!==q&&haystack.includes(place);
+   };
+   const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(!caravanOnly||!serviceGroup||serviceGroup==='all'||groupsOf(p).includes(serviceGroup))&&(p.nationwide||((!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))))&&(!q||matchText(p,cities));});
    if(origin){
      for(let i=matches.length-1;i>=0;i--){
        if(!Number.isFinite(nearby.distance(origin,matches[i]))&&category!=='caravan')matches.splice(i,1);
@@ -199,7 +208,7 @@
      const dist=p=>caravanOnly&&p.areaPoints?.length?Math.min(...p.areaPoints.map(([lat,lon])=>nearby.distance(origin,{lat,lon}))):nearby.distance(origin,p);
      matches.sort((a,b)=>dist(a)-dist(b));
    }
-   if(category==='caravan'&&!origin)matches.sort((a,b)=>Number(!!a.nationwide)-Number(!!b.nationwide)||Number(a.areaLabel==='Koko Lappi')-Number(b.areaLabel==='Koko Lappi'));
+   if(category==='caravan'&&!origin)matches.sort((a,b)=>Number(b.city===municipality?.value)-Number(a.city===municipality?.value)||Number(!!a.nationwide)-Number(!!b.nationwide)||Number(a.areaLabel==='Koko Lappi')-Number(b.areaLabel==='Koko Lappi'));
    if(category==='nationalpark'&&!origin)matches.sort((a,b)=>a.name.localeCompare(b.name,'fi'));
    const waiting=caravanOnly&&!serviceGroup&&!origin&&!q&&!town.value&&!municipality?.value;
    if(resultNav)resultNav.hidden=!caravanOnly||waiting;

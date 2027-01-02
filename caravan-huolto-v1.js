@@ -147,7 +147,11 @@ window.msCaravanServices=[
     "also": [
       "Asikkala",
       "Hollola",
-      "Heinola"
+      "Heinola",
+      "Hartola",
+      "Sysmä",
+      "Padasjoki",
+      "Kärkölä"
     ],
     "checked": "2027-01-02",
     "type": "caravan",
@@ -161,13 +165,19 @@ window.msCaravanServices=[
       "Lahti",
       "Asikkala",
       "Hollola",
-      "Heinola"
+      "Heinola",
+      "Hartola",
+      "Sysmä",
+      "Padasjoki",
+      "Kärkölä"
     ],
     "serviceGroups": [
       "living"
     ],
     "openingHours": "Ma–pe 8–16",
-    "area": "Vääksy karavaanihuolto caravan huolto asunto-osan huolto asuntovaunuhuolto vaunuhuolto"
+    "area": "Vääksy",
+    "caravanWorkshop": true,
+    "searchTerms": "Järvelä"
   },
   {
     "name": "MatKaPe",
@@ -181,7 +191,12 @@ window.msCaravanServices=[
     "also": [
       "Asikkala",
       "Hollola",
-      "Heinola"
+      "Heinola",
+      "Hartola",
+      "Sysmä",
+      "Padasjoki",
+      "Kärkölä",
+      "Iitti"
     ],
     "checked": "2027-01-02",
     "type": "caravan",
@@ -195,13 +210,20 @@ window.msCaravanServices=[
       "Lahti",
       "Asikkala",
       "Hollola",
-      "Heinola"
+      "Heinola",
+      "Hartola",
+      "Sysmä",
+      "Padasjoki",
+      "Kärkölä",
+      "Iitti"
     ],
     "serviceGroups": [
       "living"
     ],
     "openingHours": "Puhelinpalvelu ma–pe 8–17. Sovi käynti erikseen.",
-    "area": "Vääksy karavaanihuolto caravan huolto asunto-osan huolto asuntovaunuhuolto vaunuhuolto"
+    "area": "Vääksy",
+    "caravanWorkshop": true,
+    "searchTerms": "Järvelä Kausala Nastola Villähde"
   },
   {
     "name": "Vianor Pudasjärvi",
@@ -609,7 +631,9 @@ window.msCaravanServices=[
     ],
     "openingHours": "Varaa huoltoaika puhelimitse",
     "closedThrough": "2027-01-03",
-    "area": "Vääksy"
+    "area": "Vääksy",
+    "caravanWorkshop": true,
+    "searchTerms": "Järvelä"
   },
   {
     "name": "AutoVirtanen",
@@ -1810,12 +1834,12 @@ window.msCaravanServices=[
     "city": "Kouvola",
     "region": "Kymenlaakso",
     "address": "Verstaskatu 3, 45130 Kouvola",
-    "description": "Matkailuajoneuvojen merkkihuollot (Dethleffs, LMC, Sunlight, Kabe) ja tarvikkeet. Kysy asunto-osan laiteviasta erikseen.",
+    "description": "Caravanhuolto Kouvolassa. Matkailuautojen ja vaunujen vuosihuollot, kaasu- ja sähkötyöt, kosteusmittaukset sekä varaosat. Merkkihuolto mm. Alde, Truma, Dometic ja Thetford.",
     "phone": "05 311 9077",
-    "website": "https://www.netticaravan.fi/kauppiaat/kouvolan-vaunu-paajanen-oy",
+    "website": "https://www.kouvolanvaunu.com/huolto",
     "checked": "2027-01-02",
     "type": "caravan",
-    "url": "https://www.netticaravan.fi/kauppiaat/kouvolan-vaunu-paajanen-oy",
+    "url": "https://www.kouvolanvaunu.com/huolto",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kouvolan%20Vaunu%20Paajanen%20Verstaskatu%203%2C%2045130%20Kouvola",
     "cities": [
       "Kouvola",
@@ -1823,14 +1847,16 @@ window.msCaravanServices=[
       "Hamina",
       "Miehikkälä",
       "Virolahti",
-      "Pyhtää"
+      "Pyhtää",
+      "Iitti"
     ],
     "also": [
       "Kotka",
       "Hamina",
       "Miehikkälä",
       "Virolahti",
-      "Pyhtää"
+      "Pyhtää",
+      "Iitti"
     ],
     "lon": 26.6445039,
     "lat": 60.8623198,
@@ -1838,7 +1864,11 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "Liike ma–pe 9–17, la sopimuksen mukaan. Varaa huoltoaika erikseen.",
+    "closedThrough": "2027-01-06",
+    "caravanWorkshop": true,
+    "searchTerms": "Kausala"
   },
   {
     "name": "Euromaster Kouvola",
@@ -5037,9 +5067,9 @@ window.msCaravanServices=[
     "type": "caravan",
     "checked": "2027-01-02",
     "cities": [
-      "Orimattila"
+      "Orimattila",
+      "Kärkölä"
     ],
-    "area": "karavaanihuolto caravan huolto asunto-osan huolto asuntovaunuhuolto vaunuhuolto",
     "serviceGroups": [
       "living",
       "auto"
@@ -5049,7 +5079,47 @@ window.msCaravanServices=[
     "lon": 25.73,
     "coordinateApprox": true,
     "localityOnly": true,
-    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti",
+    "also": [
+      "Kärkölä"
+    ],
+    "caravanWorkshop": true,
+    "searchTerms": "Järvelä"
+  },
+  {
+    "name": "Vapaa-ajan tarviketalo – Villähde",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "area": "Nastola",
+    "searchTerms": "Kausala",
+    "address": "Kankaantie 24, 15540 Villähde",
+    "phone": "03 758 0538",
+    "openingHours": "Arkisin 9–17",
+    "closedThrough": "2027-01-03",
+    "hoursByDate": {
+      "2027-01-04": "10–15"
+    },
+    "url": "https://vapaa-aika.com/",
+    "website": "https://vapaa-aika.com/",
+    "description": "Karavaanitarvikkeita ja varaosia Lahden Villähteellä. Valikoimassa on myös Thetford Aqua Kem -WC-kemikaaleja. Varmista saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Lahti",
+      "Iitti"
+    ],
+    "also": [
+      "Iitti"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kankaantie%2024%2C%2015540%20Vill%C3%A4hde",
+    "lat": 60.96,
+    "lon": 25.83,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Villähteen suuntaa antava sijainti"
   }
 ];
 
