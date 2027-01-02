@@ -5,7 +5,7 @@ window.msCaravanServices=[
     "city": "Asikkala",
     "region": "Päijät-Häme",
     "address": "Kartanotie 2, 17200 Vääksy",
-    "description": "Nestekaasumyynti ja pullonvaihto. Tarkista pullotyyppi ja saatavuus.",
+    "description": "Nestekaasumyynti. Tarkista pullotyyppi ja saatavuus. Puhelut ohjataan asiakaspalveluun ma–to 10–18 ja pe 12–17 (maksullinen numero).",
     "phone": "0300 472 273",
     "website": "https://www.tokmanni.fi/store/tokmanni-vaaksy",
     "townpage": "asikkala.html",
@@ -22,7 +22,9 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "Ma–pe 8–20, la 8–19, su 10–18",
+    "area": "Vääksy"
   },
   {
     "name": "Vianor Vääksy",
@@ -46,7 +48,9 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Ma–to 8–17, pe 8–16",
+    "area": "Vääksy"
   },
   {
     "name": "Hinauspalvelu Miettinen",
@@ -68,7 +72,9 @@ window.msCaravanServices=[
     "emergency24h": true,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "24 h",
+    "area": "Vääksy"
   },
   {
     "name": "JSK Huolto",
@@ -96,7 +102,8 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "area": "Vääksy"
   },
   {
     "name": "Motonet-korjaamo Lahti",
@@ -124,7 +131,9 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Ma–pe 7.30–16.30",
+    "area": "Vääksy"
   },
   {
     "name": "H Caravan – Lahti",
@@ -152,7 +161,9 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "Ma–pe 8–16",
+    "area": "Vääksy"
   },
   {
     "name": "MatKaPe",
@@ -180,7 +191,9 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "Puhelinpalvelu ma–pe 8–17. Sovi käynti erikseen.",
+    "area": "Vääksy"
   },
   {
     "name": "Vianor Pudasjärvi",
@@ -559,7 +572,7 @@ window.msCaravanServices=[
     "city": "Lahti",
     "region": "Päijät-Häme",
     "address": "Tupalankatu 7 (halli 5), 15680 Lahti",
-    "description": "Matkailuajoneuvojen huollot, korjaukset ja varustelu; Alde, Truma, Dometic ja Thetford. Tarkista työkohtainen osaaminen ja varaa aika. Yrityksen ilmoittama lomajakso päättyy 3.1.2027.",
+    "description": "Matkailuajoneuvojen huollot, korjaukset ja varustelu; Alde, Truma, Dometic ja Thetford. Tarkista työkohtainen osaaminen ja varaa aika.",
     "phone": "050 462 2776",
     "website": "https://www.phcaravan.fi/",
     "checked": "2027-01-02",
@@ -585,7 +598,10 @@ window.msCaravanServices=[
     "coordinateApprox": true,
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "Varaa huoltoaika puhelimitse",
+    "closedThrough": "2027-01-03",
+    "area": "Vääksy"
   },
   {
     "name": "AutoVirtanen",
@@ -616,7 +632,9 @@ window.msCaravanServices=[
     "coordinateApprox": true,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Korjaamo ma–pe 7–16, ajanvaraus päivittäin 7–20",
+    "area": "Vääksy"
   },
   {
     "name": "Autohuolto Express Service",
@@ -647,7 +665,9 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Ma–pe 8–16.30",
+    "area": "Vääksy"
   },
   {
     "name": "Lahden Hinauspalvelu – rengaspäivystys ja hinaus",
@@ -688,7 +708,9 @@ window.msCaravanServices=[
     "emergency24h": true,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "24 h",
+    "area": "Vääksy"
   },
   {
     "name": "Euromaster Heinola",
@@ -746,7 +768,8 @@ window.msCaravanServices=[
     "coordinateApprox": true,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Ma–pe 8–16.30"
   },
   {
     "name": "Käkelän Auto ja Rengas",
@@ -795,7 +818,8 @@ window.msCaravanServices=[
     "serviceArea": true,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Sovi aika etukäteen"
   },
   {
     "name": "Hinauspalvelut T. Antamaniemi",
@@ -959,7 +983,7 @@ window.msCaravanServices=[
     "city": "Lahti",
     "region": "Päijät-Häme",
     "address": "Ajokatu 53, 15500 Lahti",
-    "description": "Kaasupullon vaihto 24/7: 5 ja 10 kg painoventtiiliset komposiittipullot. Tarkista varastotilanne ja sopivuus.",
+    "description": "Kaasupullon vaihto 24/7: 5 ja 10 kg painoventtiiliset komposiittipullot. Tarkista varastotilanne ja sopivuus. Puhelinnumero on Linden asiakaspalveluun.",
     "phone": "010 242 2000",
     "website": "https://myyntipisteet.linde-gas.fi/lahti/ajokatu-53/aga-nestekaasuautomaatti-k-citymarket-lahti-laune",
     "checked": "2027-01-02",
@@ -975,7 +999,8 @@ window.msCaravanServices=[
     "coordinateApprox": true,
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "24 h"
   },
   {
     "name": "Jari Engberg – rengasliike",
@@ -1159,7 +1184,8 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Ma–pe 8–16"
   },
   {
     "name": "Euromaster Lahti",
@@ -1182,7 +1208,8 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Ma–pe 8–17"
   },
   {
     "name": "Lapin Kumi Lahti – Rengastoppi",
@@ -1205,7 +1232,8 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Henkilö- ja pakettiautot ma–pe 8–17, raskas kalusto ma–pe 7–16.30"
   },
   {
     "name": "Erolan Kumi",
@@ -1228,7 +1256,8 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Ma–pe 8–16.30"
   },
   {
     "name": "Kumi- ja Lasihuolto",
@@ -1274,7 +1303,8 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Ma–pe 8–17"
   },
   {
     "name": "CMA Huoltokorjaamo – rengaspalvelu",
@@ -1297,7 +1327,8 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "Korjaamo ma–pe 8–16, ajanvaraus 8–17"
   },
   {
     "name": "Myllys Yhtiöt",
@@ -4832,6 +4863,133 @@ window.msCaravanServices=[
         24.32
       ]
     ]
+  },
+  {
+    "name": "Vääksyn Autohuolto – Autofit",
+    "city": "Asikkala",
+    "region": "Päijät-Häme",
+    "address": "Pasolanharjuntie 7, 17200 Vääksy",
+    "phone": "03 766 0006",
+    "openingHours": "Ma–to 8–16.30, pe 8–16",
+    "url": "https://autofit.fi/autokorjaamot/vaaksy/vaaksyn-autohuolto-oy/",
+    "website": "https://autofit.fi/autokorjaamot/vaaksy/vaaksyn-autohuolto-oy/",
+    "description": "Auton huollot ja korjaukset. Varmista ennen käyntiä, mahtuuko matkailuautosi korjaamoon ja onnistuuko tarvittava työ.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Asikkala"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pasolanharjuntie%207%2C%2017200%20V%C3%A4%C3%A4ksy",
+    "lat": 61.1610151,
+    "lon": 25.5823402,
+    "coordinateApprox": true,
+    "localityOnly": false,
+    "coordinate_source": "Sama osoite kuin Vianor Vääksy",
+    "area": "Vääksy"
+  },
+  {
+    "name": "Päijät-Hämeen Autohuolto – Vääksy",
+    "city": "Asikkala",
+    "region": "Päijät-Häme",
+    "address": "Lahdentie 33, 17200 Vääksy",
+    "phone": "044 770 0441",
+    "openingHours": "Korjaamo ma–pe 8–16",
+    "url": "https://paijathameenautohuolto.fi/",
+    "website": "https://paijathameenautohuolto.fi/",
+    "description": "Rengasmyynti ja asennus, vikadiagnoosit sekä auton huolto. Kerro matkailuauton mitat ja paino ja varmista palvelun sopivuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Asikkala"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lahdentie%2033%2C%2017200%20V%C3%A4%C3%A4ksy",
+    "lat": 61.17,
+    "lon": 25.55,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti",
+    "area": "Vääksy"
+  },
+  {
+    "name": "Kärkkäinen Autohuolto ja varaosat",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Pasaasi 2, 15700 Lahti",
+    "phone": "010 430 3800",
+    "openingHours": "Ma–pe 8–17",
+    "url": "https://www.karkkainen.com/verkkokauppa/info/myymalat/lahti",
+    "website": "https://www.karkkainen.com/verkkokauppa/info/myymalat/lahti",
+    "description": "Auton varaosat ja huolto Renkomäessä. Varmista osan saatavuus ja matkailuauton kokorajat ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Lahti"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pasaasi%202%2C%2015700%20Lahti",
+    "lat": 60.98,
+    "lon": 25.66,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Kärkkäinen Lahti – karavaanitarvikkeet",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Pasaasi 2, 15700 Lahti",
+    "phone": "010 430 3632",
+    "openingHours": "Ma–pe 7–21, la 8–21, su 10–21",
+    "url": "https://www.karkkainen.com/verkkokauppa/info/myymalat/lahti",
+    "website": "https://www.karkkainen.com/verkkokauppa/info/myymalat/lahti",
+    "description": "Ketjun valikoimassa on Thetford WC-kemikaaleja ja karavaanitarvikkeita. Varmista Lahden myymälän saatavuus infosta.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Lahti"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pasaasi%202%2C%2015700%20Lahti",
+    "lat": 60.98,
+    "lon": 25.66,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Puuilo Lahti Holma – WC-kemikaalit",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Kiitokatu 3, 15210 Lahti",
+    "phone": "040 673 0913",
+    "openingHours": "Ma–pe 8–20, la 9–18, su 10–18",
+    "url": "https://www.puuilo.fi/lahti-holma",
+    "website": "https://www.puuilo.fi/lahti-holma",
+    "description": "Ketjun valikoimassa on Thetford Aqua Kem -käymälänesteitä ja annospusseja kasetti-WC:hen. Tarkista Holman myymälän saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Lahti"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kiitokatu%203%2C%2015210%20Lahti",
+    "lat": 60.98,
+    "lon": 25.66,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
   }
 ];
 
