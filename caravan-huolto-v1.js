@@ -433,6 +433,520 @@ window.msCaravanServices=[
     "website": "https://www.redgo.fi/palvelut/tiepalvelu",
     "url": "https://www.redgo.fi/palvelut/tiepalvelu",
     "checked": "2027-01-02"
+  },
+  {
+    "name": "Päijät-Hämeen Caravan",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Tupalankatu 7 (halli 5), 15680 Lahti",
+    "description": "Matkailuajoneuvojen huollot, korjaukset ja varustelu; Alde, Truma, Dometic ja Thetford. Tarkista työkohtainen osaaminen ja varaa aika. Yrityksen ilmoittama lomajakso päättyy 3.1.2027.",
+    "phone": "050 462 2776",
+    "website": "https://www.phcaravan.fi/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.phcaravan.fi/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=P%C3%A4ij%C3%A4t-H%C3%A4meen%20Caravan%20Tupalankatu%207%20(halli%205)%2C%2015680%20Lahti",
+    "cities": [
+      "Lahti",
+      "Asikkala",
+      "Hollola",
+      "Kärkölä",
+      "Orimattila"
+    ],
+    "also": [
+      "Asikkala",
+      "Hollola",
+      "Kärkölä",
+      "Orimattila"
+    ],
+    "lon": 25.6370855,
+    "lat": 60.9371149,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "AutoVirtanen",
+    "city": "Heinola",
+    "region": "Päijät-Häme",
+    "address": "Myllyojantie 169, 18600 Heinola",
+    "description": "Myös suurempien matkailuautojen moottori- ja alustakorjaus, vikadiagnoosit ja rengastyöt.",
+    "phone": "044 711 7711",
+    "website": "https://autovirtanen.fi/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://autovirtanen.fi/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=AutoVirtanen%20Myllyojantie%20169%2C%2018600%20Heinola",
+    "cities": [
+      "Heinola",
+      "Hartola",
+      "Sysmä",
+      "Asikkala"
+    ],
+    "also": [
+      "Hartola",
+      "Sysmä",
+      "Asikkala"
+    ],
+    "lon": 25.9632709,
+    "lat": 61.1320794,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Autohuolto Express Service",
+    "city": "Hollola",
+    "region": "Päijät-Häme",
+    "address": "Jyrkänmäentie 4, 15880 Hollola",
+    "description": "Fiat-alustaisten matkailuautojen moottorit, jarrut, vaihteistot ja AL-KO-akselit. Nosturin kapasiteetti 6 200 kg; varmista mitat.",
+    "phone": "0500 955 614",
+    "website": "https://www.express-service.fi/matkailuauto-huolto/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.express-service.fi/matkailuauto-huolto/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Autohuolto%20Express%20Service%20Jyrk%C3%A4nm%C3%A4entie%204%2C%2015880%20Hollola",
+    "cities": [
+      "Hollola",
+      "Kärkölä",
+      "Lahti",
+      "Asikkala"
+    ],
+    "also": [
+      "Kärkölä",
+      "Lahti",
+      "Asikkala"
+    ],
+    "lon": 25.4127985,
+    "lat": 60.9917698,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Lahden Hinauspalvelu – rengaspäivystys ja hinaus",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "",
+    "description": "24 h rengasrikko- ja hinausapu koko Päijät-Hämeessä myös raskaalle kalustolle. Kerro matkailuauton paino, mitat ja rengaskoko; varmista sopiva varaosa.",
+    "phone": "03 730 3700",
+    "website": "https://autohinauspalvelu.fi/rengaspaivystys/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://autohinauspalvelu.fi/rengaspaivystys/",
+    "mapUrl": null,
+    "cities": [
+      "Lahti",
+      "Asikkala",
+      "Hartola",
+      "Heinola",
+      "Hollola",
+      "Iitti",
+      "Kärkölä",
+      "Orimattila",
+      "Padasjoki",
+      "Sysmä"
+    ],
+    "also": [
+      "Asikkala",
+      "Hartola",
+      "Heinola",
+      "Hollola",
+      "Iitti",
+      "Kärkölä",
+      "Orimattila",
+      "Padasjoki",
+      "Sysmä"
+    ],
+    "serviceArea": true
+  },
+  {
+    "name": "Euromaster Heinola",
+    "city": "Heinola",
+    "region": "Päijät-Häme",
+    "address": "Vuohkalliontie 3, 18200 Heinola",
+    "description": "Matkailuautojen ja raskaan kaluston rengaspalvelu: renkaan korjaus ja vaihto, tasapainotus sekä rengasmyynti.",
+    "phone": "03 715 6200",
+    "website": "https://yritykset.euromaster.fi/centre/heinola/ydpzhjr-euromaster-heinola",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://yritykset.euromaster.fi/centre/heinola/ydpzhjr-euromaster-heinola",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Euromaster%20Heinola%20Vuohkalliontie%203%2C%2018200%20Heinola",
+    "cities": [
+      "Heinola",
+      "Hartola",
+      "Sysmä"
+    ],
+    "also": [
+      "Hartola",
+      "Sysmä"
+    ],
+    "lon": 26.0491741,
+    "lat": 61.2305333,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Vesalan Rengas – raskas kalusto",
+    "city": "Hollola",
+    "region": "Päijät-Häme",
+    "address": "Rengassupantie 1, 15880 Hollola",
+    "description": "Raskaan kaluston renkaiden korjaus ja vaihto. Yritysasiakkaille 24 h päivystys; yksityisasiakas varmistaa palvelun erikseen.",
+    "phone": "044 975 5723",
+    "website": "https://rengascenter.fi/rengasliikkeet/rengascenter-hollola-raskas-kalusto/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://rengascenter.fi/rengasliikkeet/rengascenter-hollola-raskas-kalusto/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vesalan%20Rengas%20%E2%80%93%20raskas%20kalusto%20Rengassupantie%201%2C%2015880%20Hollola",
+    "cities": [
+      "Hollola",
+      "Kärkölä",
+      "Lahti"
+    ],
+    "also": [
+      "Kärkölä",
+      "Lahti"
+    ],
+    "lon": 25.4218591,
+    "lat": 60.9859446,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Käkelän Auto ja Rengas",
+    "city": "Orimattila",
+    "region": "Päijät-Häme",
+    "address": "Artjärventie 201, 16300 Orimattila",
+    "description": "Matkailuautojen pyörien vaihto; renkaan paikkaus, vannetyöt ja tasapainotus. Varmista koko ja paino.",
+    "phone": "03 777 8177",
+    "website": "https://www.kakelanrengas.fi/tyohinnasto/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.kakelanrengas.fi/tyohinnasto/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=K%C3%A4kel%C3%A4n%20Auto%20ja%20Rengas%20Artj%C3%A4rventie%20201%2C%2016300%20Orimattila",
+    "cities": [
+      "Orimattila",
+      "Kärkölä",
+      "Iitti"
+    ],
+    "also": [
+      "Kärkölä",
+      "Iitti"
+    ],
+    "lon": 25.7418899,
+    "lat": 60.8020899,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Rengasralli – liikkuva rengaspalvelu",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "",
+    "description": "Tulee ajoneuvon luokse; asuntoauton renkaanvaihto, rengasrikon korjaus ja tasapainotus. Kysy toiminta-alue ja saatavuus.",
+    "phone": "044 243 2133",
+    "website": "https://rengasralli.fi/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://rengasralli.fi/",
+    "mapUrl": null,
+    "cities": [
+      "Lahti"
+    ],
+    "serviceArea": true
+  },
+  {
+    "name": "Hinauspalvelut T. Antamaniemi",
+    "city": "Sysmä",
+    "region": "Päijät-Häme",
+    "address": "Muutalammentie 1, 19370 Nuoramoinen",
+    "description": "24 h ajoneuvojen hinauspalvelu. Kerro auton koko ja paino.",
+    "phone": "0400 353 493",
+    "website": "https://www.sysmaopas.fi/autohuolto-varaosat-renkaat",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.sysmaopas.fi/autohuolto-varaosat-renkaat",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hinauspalvelut%20T.%20Antamaniemi%20Muutalammentie%201%2C%2019370%20Nuoramoinen",
+    "cities": [
+      "Sysmä"
+    ],
+    "lon": 25.8433287,
+    "lat": 61.411301,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Autokorjaamo T ja P Lahti – rengaspalvelu",
+    "city": "Hartola",
+    "region": "Päijät-Häme",
+    "address": "Visankuja 2, 19600 Hartola",
+    "description": "Renkaan paikkaus, vaihto ja tasapainotus; varmista matkailuauton rengaskoko ja paino ennen käyntiä.",
+    "phone": "044 532 7014",
+    "website": "https://www.autokorjaamohartola.fi/rengastyot",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.autokorjaamohartola.fi/rengastyot",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Autokorjaamo%20T%20ja%20P%20Lahti%20%E2%80%93%20rengaspalvelu%20Visankuja%202%2C%2019600%20Hartola",
+    "cities": [
+      "Hartola"
+    ]
+  },
+  {
+    "name": "Nestekaasu – Rauni Salmela",
+    "city": "Hartola",
+    "region": "Päijät-Häme",
+    "address": "Yhdystie 10, 19600 Hartola",
+    "description": "Linden nestekaasun myyntipiste. Varmista sopivan kaasupullon tyyppi, koko ja saatavuus.",
+    "phone": "0400 510 513",
+    "website": "https://myyntipisteet.linde-gas.fi/hartola/yhdystie-10/linden-palvelupiste-rauni-salmela-oy",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://myyntipisteet.linde-gas.fi/hartola/yhdystie-10/linden-palvelupiste-rauni-salmela-oy",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Rauni%20Salmela%20Yhdystie%2010%2C%2019600%20Hartola",
+    "cities": [
+      "Hartola"
+    ],
+    "lon": 26.0167022,
+    "lat": 61.5789518,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – SEO Sysmä",
+    "city": "Sysmä",
+    "region": "Päijät-Häme",
+    "address": "Keskustie 17, 19700 Sysmä",
+    "description": "Nestekaasun myynti. Tarkista sopivan pullon saatavuus.",
+    "phone": "03 717 1008",
+    "website": "https://seosysma.fi/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://seosysma.fi/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20SEO%20Sysm%C3%A4%20Keskustie%2017%2C%2019700%20Sysm%C3%A4",
+    "cities": [
+      "Sysmä"
+    ],
+    "lon": 25.6908267,
+    "lat": 61.5042384,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Rämän Kuljetus – raskaan kaluston rengaspalvelu",
+    "city": "Iitti",
+    "region": "Päijät-Häme",
+    "address": "Sampolantie 27, 47400 Kausala",
+    "description": "Raskaan kaluston rengas- ja korjaamopalveluja; varmista matkailuauton rengaskoko, ajoneuvotyyppi ja palvelun saatavuus.",
+    "phone": "040 846 8889",
+    "website": "https://ramankuljetus.fi/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://ramankuljetus.fi/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=R%C3%A4m%C3%A4n%20Kuljetus%20%E2%80%93%20raskaan%20kaluston%20rengaspalvelu%20Sampolantie%2027%2C%2047400%20Kausala",
+    "cities": [
+      "Iitti"
+    ],
+    "lon": 26.3172749,
+    "lat": 60.8868543,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Nestekaasu – ABC Padasjoki",
+    "city": "Padasjoki",
+    "region": "Päijät-Häme",
+    "address": "Tauluntie 124, 17500 Padasjoki",
+    "description": "Kaasupullojen vaihto. Tarkista sopiva pullotyyppi ja saatavuus.",
+    "phone": "03 551 3440",
+    "website": "https://www.abcasemat.fi/asemat/abc-padasjoki-552111569/aukioloajat",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.abcasemat.fi/asemat/abc-padasjoki-552111569/aukioloajat",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20ABC%20Padasjoki%20Tauluntie%20124%2C%2017500%20Padasjoki",
+    "cities": [
+      "Padasjoki"
+    ],
+    "lon": 25.2493513,
+    "lat": 61.3439544,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – ABC Kausala",
+    "city": "Iitti",
+    "region": "Päijät-Häme",
+    "address": "Hallitie 1, 47400 Kausala",
+    "description": "Kaasupullojen vaihto. Tarkista sopiva pullotyyppi ja saatavuus.",
+    "phone": "010 762 4940",
+    "website": "https://www.abcasemat.fi/asemat/abc-kausala-503218182/aukioloajat",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.abcasemat.fi/asemat/abc-kausala-503218182/aukioloajat",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20ABC%20Kausala%20Hallitie%201%2C%2047400%20Kausala",
+    "cities": [
+      "Iitti"
+    ],
+    "lon": 26.3357453,
+    "lat": 60.894283,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "AGA-nestekaasuautomaatti – Laune",
+    "city": "Lahti",
+    "region": "Päijät-Häme",
+    "address": "Ajokatu 53, 15500 Lahti",
+    "description": "Kaasupullon vaihto 24/7: 5 ja 10 kg painoventtiiliset komposiittipullot. Tarkista varastotilanne ja sopivuus.",
+    "phone": "010 242 2000",
+    "website": "https://myyntipisteet.linde-gas.fi/lahti/ajokatu-53/aga-nestekaasuautomaatti-k-citymarket-lahti-laune",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://myyntipisteet.linde-gas.fi/lahti/ajokatu-53/aga-nestekaasuautomaatti-k-citymarket-lahti-laune",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=AGA-nestekaasuautomaatti%20%E2%80%93%20Laune%20Ajokatu%2053%2C%2015500%20Lahti",
+    "cities": [
+      "Lahti"
+    ],
+    "lon": 25.6575336,
+    "lat": 60.965673,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Jari Engberg – rengasliike",
+    "city": "Padasjoki",
+    "region": "Päijät-Häme",
+    "address": "Ilmoilantie 1, 17500 Padasjoki",
+    "description": "Renkaiden myynti ja asennukset. Rengasrikon yhteydessä kysy saatavuus ja matkailuauton rengaskoon soveltuvuus.",
+    "phone": "040 751 6826",
+    "website": "https://jariengberg.com/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://jariengberg.com/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jari%20Engberg%20%E2%80%93%20rengasliike%20Ilmoilantie%201%2C%2017500%20Padasjoki",
+    "cities": [
+      "Padasjoki"
+    ],
+    "lon": 25.2534778,
+    "lat": 61.349512,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": true
+  },
+  {
+    "name": "Nestekaasu – Jari-Pekka Hartola",
+    "city": "Hartola",
+    "region": "Päijät-Häme",
+    "address": "Yhdystie 2, 19600 Hartola",
+    "description": "Nestekaasun myynti liikenneasemalla. Tarkista sopivan pullon saatavuus.",
+    "phone": "0201 557 701",
+    "website": "https://jari-pekka.fi/hartola/",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://jari-pekka.fi/hartola/",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Jari-Pekka%20Hartola%20Yhdystie%202%2C%2019600%20Hartola",
+    "cities": [
+      "Hartola"
+    ],
+    "lon": 26.0085906,
+    "lat": 61.5789934,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "AGA-nestekaasuautomaatti – Heinola",
+    "city": "Heinola",
+    "region": "Päijät-Häme",
+    "address": "Hevossaarentie 1, 18100 Heinola",
+    "description": "Kaasupullon vaihto 24/7: 5 ja 10 kg komposiittipullot. Tarkista pullotyyppi ja saatavuus.",
+    "phone": "010 242 2000",
+    "website": "https://myyntipisteet.linde-gas.fi/heinola/hevossaarentie-1/aga-nestekaasuautomaatti-k-citymarket-heinola",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://myyntipisteet.linde-gas.fi/heinola/hevossaarentie-1/aga-nestekaasuautomaatti-k-citymarket-heinola",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=AGA-nestekaasuautomaatti%20%E2%80%93%20Heinola%20Hevossaarentie%201%2C%2018100%20Heinola",
+    "cities": [
+      "Heinola"
+    ],
+    "lon": 25.9957807,
+    "lat": 61.1923207,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – Tokmanni Hollola",
+    "city": "Hollola",
+    "region": "Päijät-Häme",
+    "address": "Keskikankaantie 4, 15860 Hollola",
+    "description": "Nestekaasumyynti. Tarkista sopivan pullon saatavuus; puhelin on keskitetty asiakaspalvelu.",
+    "phone": "0300 472 072",
+    "website": "https://www.tokmanni.fi/store/hollola",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.tokmanni.fi/store/hollola",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Tokmanni%20Hollola%20Keskikankaantie%204%2C%2015860%20Hollola",
+    "cities": [
+      "Hollola"
+    ],
+    "lon": 25.5353695,
+    "lat": 60.9897075,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – Tokmanni Iitti",
+    "city": "Iitti",
+    "region": "Päijät-Häme",
+    "address": "Kymenrannantie 4, 47400 Kausala",
+    "description": "Nestekaasumyynti. Tarkista sopivan pullon saatavuus; puhelin on keskitetty asiakaspalvelu.",
+    "phone": "0200 472 04",
+    "website": "https://www.tokmanni.fi/store/tokmanni-iitti",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.tokmanni.fi/store/tokmanni-iitti",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Tokmanni%20Iitti%20Kymenrannantie%204%2C%2047400%20Kausala",
+    "cities": [
+      "Iitti"
+    ],
+    "lon": 26.3368368,
+    "lat": 60.8960884,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – Tokmanni Orimattila",
+    "city": "Orimattila",
+    "region": "Päijät-Häme",
+    "address": "Lahdentie 109, 16300 Orimattila",
+    "description": "Nestekaasumyynti. Tarkista sopivan pullon saatavuus; puhelin on keskitetty asiakaspalvelu.",
+    "phone": "0300 472 142",
+    "website": "https://www.tokmanni.fi/store/orimattila",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.tokmanni.fi/store/orimattila",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Tokmanni%20Orimattila%20Lahdentie%20109%2C%2016300%20Orimattila",
+    "cities": [
+      "Orimattila"
+    ],
+    "lon": 25.7307842,
+    "lat": 60.8122489,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
+  },
+  {
+    "name": "Nestekaasu – Tokmanni Sysmä",
+    "city": "Sysmä",
+    "region": "Päijät-Häme",
+    "address": "Ohrasaarentie 2, 19700 Sysmä",
+    "description": "Nestekaasumyynti. Tarkista sopivan pullon saatavuus; puhelin on keskitetty asiakaspalvelu.",
+    "phone": "0300 472 170",
+    "website": "https://www.tokmanni.fi/store/sysma",
+    "checked": "2027-01-02",
+    "type": "caravan",
+    "url": "https://www.tokmanni.fi/store/sysma",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nestekaasu%20%E2%80%93%20Tokmanni%20Sysm%C3%A4%20Ohrasaarentie%202%2C%2019700%20Sysm%C3%A4",
+    "cities": [
+      "Sysmä"
+    ],
+    "lon": 25.6791205,
+    "lat": 61.5013217,
+    "coordinate_source": "OpenStreetMap / Photon",
+    "coordinateApprox": false
   }
 ];
 
