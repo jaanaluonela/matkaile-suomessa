@@ -258,29 +258,36 @@ window.msCaravanServices=[
     "name": "Hinauspalvelu Juha Juutinen",
     "city": "Ranua",
     "region": "Lappi",
-    "address": "Mahlatie 5, 97700 Ranua",
-    "description": "24 h hinaus ja tiepalvelu Pudasjärven ja Syötteen alueella, myös renkaanpaikkaus. Kerro matkailuauton mitat ja paino.",
+    "address": "",
+    "description": "Hinaus ja tiepalvelu Ranualla, Posiolla, Rovaniemellä sekä Pudasjärven ja Syötteen alueella. Kerro ajoneuvon mitat ja paino.",
     "phone": "0400 721 612",
     "website": "https://www.hinauspalvelujuhajuutinen.fi/",
     "townpage": "ranua.html",
     "also": [
-      "Pudasjärvi"
+      "Pudasjärvi",
+      "Posio",
+      "Rovaniemi"
     ],
     "checked": "2027-01-02",
     "type": "caravan",
-    "url": "https://www.hinauspalvelujuhajuutinen.fi/",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hinauspalvelu%20Juha%20Juutinen%20Mahlatie%205%2C%2097700%20Ranua",
+    "url": "https://www.hinauspalvelujuhajuutinen.fi/hinauspalvelu",
+    "mapUrl": null,
     "lat": 65.9404839,
     "lon": 26.5191025,
     "coordinate_source": "OpenStreetMap / Photon",
     "coordinateApprox": true,
     "cities": [
       "Ranua",
-      "Pudasjärvi"
+      "Pudasjärvi",
+      "Posio",
+      "Rovaniemi"
     ],
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "openingHours": "24 h"
   },
   {
     "name": "Jäälin Pikahuolto",
@@ -2005,6 +2012,1139 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "serviceGroups": [
       "living"
+    ]
+  },
+  {
+    "name": "Nestekaasu – Ylä-Lapin LVI Oy",
+    "city": "Inari",
+    "region": "Lappi",
+    "address": "Ivalontie 4, 99800 Ivalo",
+    "phone": "016 662800",
+    "openingHours": "ma–pe 08:00–16:00",
+    "url": "https://myyntipisteet.linde-gas.fi/ivalo/ivalontie-4/linden-palvelupiste-yl%C3%A4-lapin-lvi-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/ivalo/ivalontie-4/linden-palvelupiste-yl%C3%A4-lapin-lvi-oy",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Inari"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ivalontie%204%2C%2099800%20Ivalo",
+    "lat": 68.66,
+    "lon": 27.54,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Etra Oy",
+    "city": "Kemi",
+    "region": "Lappi",
+    "address": "Resiinakatu 5, 94600 Kemi",
+    "phone": "020 7653245",
+    "openingHours": "ma–pe 07:30–16:30",
+    "url": "https://myyntipisteet.linde-gas.fi/kemi/resiinakatu-5/linden-palvelupiste-etra-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/kemi/resiinakatu-5/linden-palvelupiste-etra-oy",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kemi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Resiinakatu%205%2C%2094600%20Kemi",
+    "lat": 65.74,
+    "lon": 24.56,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Rinnekonehuolto ja varaosa Ky",
+    "city": "Kemijärvi",
+    "region": "Lappi",
+    "address": "Pohjolankatu 3, 98120 Kemijärvi",
+    "phone": "050 4211445",
+    "openingHours": "ma–pe 08:00–17:00",
+    "url": "https://myyntipisteet.linde-gas.fi/kemij%C3%A4rvi/pohjolankatu-3/linden-palvelupiste-rinnekonehuolto-ja-varaosa-ky",
+    "website": "https://myyntipisteet.linde-gas.fi/kemij%C3%A4rvi/pohjolankatu-3/linden-palvelupiste-rinnekonehuolto-ja-varaosa-ky",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kemijärvi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pohjolankatu%203%2C%2098120%20Kemij%C3%A4rvi",
+    "lat": 66.71,
+    "lon": 27.43,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Kolarin Liiketalo Oy, Rautixet Kittilä",
+    "city": "Kittilä",
+    "region": "Lappi",
+    "address": "Valtatie 37, 99100 Kittilä",
+    "phone": "040 3537872",
+    "openingHours": "ma–pe 09:00–17:00, la 10:00–15:00",
+    "url": "https://myyntipisteet.linde-gas.fi/kittil%C3%A4/valtatie-37/linden-palvelupiste-kolarin-liiketalo-oy-rautixet-kittil%C3%A4",
+    "website": "https://myyntipisteet.linde-gas.fi/kittil%C3%A4/valtatie-37/linden-palvelupiste-kolarin-liiketalo-oy-rautixet-kittil%C3%A4",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kittilä"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Valtatie%2037%2C%2099100%20Kittil%C3%A4",
+    "lat": 67.65,
+    "lon": 24.91,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Muonion Autotarvike Ky",
+    "city": "Muonio",
+    "region": "Lappi",
+    "address": "Lahenrannantie 3, 99300 Muonio",
+    "phone": "016 532551",
+    "openingHours": "ma–pe 08:30–17:00, la 10:00–14:00",
+    "url": "https://myyntipisteet.linde-gas.fi/muonio/lahenrannantie-3/linden-palvelupiste-muonion-autotarvike-ky",
+    "website": "https://myyntipisteet.linde-gas.fi/muonio/lahenrannantie-3/linden-palvelupiste-muonion-autotarvike-ky",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Muonio"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lahenrannantie%203%2C%2099300%20Muonio",
+    "lat": 67.96,
+    "lon": 23.68,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Ranuan Tarvikekeskus Oy",
+    "city": "Ranua",
+    "region": "Lappi",
+    "address": "Teeritie 2-4, 97700 Ranua",
+    "phone": "020 7437000",
+    "openingHours": "ma–pe 08:00–17:00, la 09:00–13:00",
+    "url": "https://myyntipisteet.linde-gas.fi/ranua/teeritie-2-4/linden-palvelupiste-ranuan-tarvikekeskus-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/ranua/teeritie-2-4/linden-palvelupiste-ranuan-tarvikekeskus-oy",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ranua"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teeritie%202-4%2C%2097700%20Ranua",
+    "lat": 65.93,
+    "lon": 26.51,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Lapin Talotekniikka Oy",
+    "city": "Sodankylä",
+    "region": "Lappi",
+    "address": "Opintie 4, 99600 Sodankylä",
+    "phone": "016 613051",
+    "openingHours": "ma–pe 08:30–17:00",
+    "url": "https://myyntipisteet.linde-gas.fi/sodankyl%C3%A4/opintie-4/linden-palvelupiste-lapin-talotekniikka-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/sodankyl%C3%A4/opintie-4/linden-palvelupiste-lapin-talotekniikka-oy",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Sodankylä"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Opintie%204%2C%2099600%20Sodankyl%C3%A4",
+    "lat": 67.42,
+    "lon": 26.59,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Autopalvelu Ojanperä Oy",
+    "city": "Tornio",
+    "region": "Lappi",
+    "address": "Torpinkatu 17, 95420 Tornio",
+    "phone": "040 0130106",
+    "openingHours": "ma–pe 08:00–17:00, la 10:00–14:00",
+    "url": "https://myyntipisteet.linde-gas.fi/tornio/torpinkatu-17/linden-palvelupiste-autopalvelu-ojanper%C3%A4-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/tornio/torpinkatu-17/linden-palvelupiste-autopalvelu-ojanper%C3%A4-oy",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Tornio"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Torpinkatu%2017%2C%2095420%20Tornio",
+    "lat": 65.85,
+    "lon": 24.15,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Kari Alaviippola Oy",
+    "city": "Ylitornio",
+    "region": "Lappi",
+    "address": "Peränportti, 95600 Ylitornio",
+    "phone": "016 571701",
+    "openingHours": "ma–pe 08:00–17:00, la 09:00–13:00",
+    "url": "https://myyntipisteet.linde-gas.fi/ylitornio/per%C3%A4nportti/linden-palvelupiste-kari-alaviippola-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/ylitornio/per%C3%A4nportti/linden-palvelupiste-kari-alaviippola-oy",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ylitornio"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Per%C3%A4nportti%2C%2095600%20Ylitornio",
+    "lat": 66.32,
+    "lon": 23.68,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – St1 Enontekiö",
+    "city": "Enontekiö",
+    "region": "Lappi",
+    "address": "Hetantie 2, 99400 Enontekiö",
+    "phone": "016 521 020",
+    "openingHours": "ma–la 8–18, su 9–18",
+    "url": "https://st1.fi/asemat/enontekio",
+    "website": "https://st1.fi/asemat/enontekio",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Enontekiö"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hetantie%202%2C%2099400%20Enonteki%C3%B6",
+    "lat": 68.39,
+    "lon": 23.64,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – St1 Karigasniemi",
+    "city": "Utsjoki",
+    "region": "Lappi",
+    "address": "Ylätenontie 30, 99950 Karigasniemi",
+    "phone": "016 676 110",
+    "openingHours": "ma–la 8–20, su 10–18",
+    "url": "https://st1.fi/asemat/karigasniemi",
+    "website": "https://st1.fi/asemat/karigasniemi",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Utsjoki"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Yl%C3%A4tenontie%2030%2C%2099950%20Karigasniemi",
+    "lat": 69.4,
+    "lon": 25.86,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – St1 Pello",
+    "city": "Pello",
+    "region": "Lappi",
+    "address": "Pellontie 31, 95700 Pello",
+    "phone": "016 512 771",
+    "openingHours": "ma–pe 7–20, la–su 9–20",
+    "url": "https://st1.fi/asemat/pello",
+    "website": "https://st1.fi/asemat/pello",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Pello"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pellontie%2031%2C%2095700%20Pello",
+    "lat": 66.77,
+    "lon": 23.96,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – St1 Ranua",
+    "city": "Ranua",
+    "region": "Lappi",
+    "address": "Keskustie 37, 97700 Ranua",
+    "phone": "040 126 2378",
+    "openingHours": "ma–pe 6–21, la 7–21, su 9–21",
+    "url": "https://st1.fi/asemat/ranua",
+    "website": "https://st1.fi/asemat/ranua",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ranua"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Keskustie%2037%2C%2097700%20Ranua",
+    "lat": 65.93,
+    "lon": 26.51,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – S-market Kolari",
+    "city": "Kolari",
+    "region": "Lappi",
+    "address": "Jokijalantie 2, 95900 Kolari",
+    "phone": "044 788 4784",
+    "openingHours": "ma–la 7–21, su 9–21",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-kolari/644409864",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-kolari/644409864",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kolari"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jokijalantie%202%2C%2095900%20Kolari",
+    "lat": 67.33,
+    "lon": 23.78,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – K-Market Tervola",
+    "city": "Tervola",
+    "region": "Lappi",
+    "address": "Keskustie 84, 95300 Tervola",
+    "phone": "0400 388 880",
+    "openingHours": "",
+    "url": "https://tervola.fi/matkailu-ja-elamykset/matkailupalvelut/",
+    "website": "https://tervola.fi/matkailu-ja-elamykset/matkailupalvelut/",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Tervola"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Keskustie%2084%2C%2095300%20Tervola",
+    "lat": 66.08,
+    "lon": 24.81,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Liikenneasema Mäkipeura",
+    "city": "Tervola",
+    "region": "Lappi",
+    "address": "Nelostie 3079b, 95350 Peura",
+    "phone": "016 439 277",
+    "openingHours": "",
+    "url": "https://tervola.fi/matkailu-ja-elamykset/matkailupalvelut/",
+    "website": "https://tervola.fi/matkailu-ja-elamykset/matkailupalvelut/",
+    "description": "Nestekaasumyynti. Varmista pullon koko, venttiilityyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Tervola"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nelostie%203079b%2C%2095350%20Peura"
+  },
+  {
+    "name": "Nestekaasu – AGA-automaatti K-Citymarket Rovaniemi",
+    "city": "Rovaniemi",
+    "region": "Lappi",
+    "address": "Pulkamontie 1, 96900 Saarenkylä",
+    "phone": "010 242 2000",
+    "openingHours": "24 h",
+    "url": "https://myyntipisteet.linde-gas.fi/saarenkyl%C3%A4/pulkamontie-1/aga-nestekaasuautomaatti-k-citymarket-rovaniemi",
+    "website": "https://myyntipisteet.linde-gas.fi/saarenkyl%C3%A4/pulkamontie-1/aga-nestekaasuautomaatti-k-citymarket-rovaniemi",
+    "description": "5 ja 10 kg:n komposiittipullojen vaihto, painoventtiili. Tarkista varastotilanne.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Rovaniemi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pulkamontie%201%2C%2096900%20Saarenkyl%C3%A4",
+    "lat": 66.5,
+    "lon": 25.73,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Lapin Kumi Rovaniemi",
+    "city": "Rovaniemi",
+    "region": "Lappi",
+    "address": "Alakorkalontie 18, Rovaniemi",
+    "phone": "040 122 5500",
+    "openingHours": "ma–pe 7.30–17",
+    "url": "https://lapinkumi.fi/rovaniemi-yhteystiedot/",
+    "website": "https://lapinkumi.fi/rovaniemi-yhteystiedot/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Rovaniemi"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alakorkalontie%2018%2C%20Rovaniemi",
+    "lat": 66.5,
+    "lon": 25.73,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Lapin Kumi Kemi",
+    "city": "Kemi",
+    "region": "Lappi",
+    "address": "Resiinakatu 1, Kemi",
+    "phone": "040 122 5555",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://lapinkumi.fi/kemi-yhteystiedot/",
+    "website": "https://lapinkumi.fi/kemi-yhteystiedot/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kemi"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Resiinakatu%201%2C%20Kemi",
+    "lat": 65.74,
+    "lon": 24.56,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Lapin Kumi Kittilä",
+    "city": "Kittilä",
+    "region": "Lappi",
+    "address": "Teollisuustie 1A, Kittilä",
+    "phone": "040 122 5411",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://lapinkumi.fi/kittila-yhteystiedot/",
+    "website": "https://lapinkumi.fi/kittila-yhteystiedot/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kittilä"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teollisuustie%201A%2C%20Kittil%C3%A4",
+    "lat": 67.65,
+    "lon": 24.91,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Lapin Kumi Sodankylä",
+    "city": "Sodankylä",
+    "region": "Lappi",
+    "address": "Ratsutie 2, Sodankylä",
+    "phone": "040 122 5522",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://lapinkumi.fi/sodankyla-yhteystiedot/",
+    "website": "https://lapinkumi.fi/sodankyla-yhteystiedot/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Sodankylä"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ratsutie%202%2C%20Sodankyl%C3%A4",
+    "lat": 67.42,
+    "lon": 26.59,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Lapin Kumi Tornio",
+    "city": "Tornio",
+    "region": "Lappi",
+    "address": "Varikonkatu 4, Tornio",
+    "phone": "040 122 5533",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://lapinkumi.fi/tornio-yhteystiedot/",
+    "website": "https://lapinkumi.fi/tornio-yhteystiedot/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Tornio"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Varikonkatu%204%2C%20Tornio",
+    "lat": 65.85,
+    "lon": 24.15,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Vianor Kemijärvi",
+    "city": "Kemijärvi",
+    "region": "Lappi",
+    "address": "Toimelankatu 4–6, Kemijärvi",
+    "phone": "016 887 755",
+    "openingHours": "ma–pe 8–16",
+    "url": "https://vianor.fi/palvelupisteet/vianor-kemijarvi-partner/",
+    "website": "https://vianor.fi/palvelupisteet/vianor-kemijarvi-partner/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kemijärvi"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Toimelankatu%204%E2%80%936%2C%20Kemij%C3%A4rvi",
+    "lat": 66.71,
+    "lon": 27.43,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Vianor Ivalo",
+    "city": "Inari",
+    "region": "Lappi",
+    "address": "Ivalontie 16, Ivalo",
+    "phone": "040 485 5181",
+    "openingHours": "ma–pe 8–17, la 8–17",
+    "url": "https://vianor.fi/palvelupisteet/vianor-ivalo-partner-ivalontie/",
+    "website": "https://vianor.fi/palvelupisteet/vianor-ivalo-partner-ivalontie/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Inari"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ivalontie%2016%2C%20Ivalo",
+    "lat": 68.66,
+    "lon": 27.54,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Vianor Muonio",
+    "city": "Muonio",
+    "region": "Lappi",
+    "address": "Torniontie 6, Muonio",
+    "phone": "044 705 6501",
+    "openingHours": "ma–pe 8–16.30",
+    "url": "https://vianor.fi/palvelupisteet/vianor-muonio-partner/",
+    "website": "https://vianor.fi/palvelupisteet/vianor-muonio-partner/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Muonio"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Torniontie%206%2C%20Muonio",
+    "lat": 67.96,
+    "lon": 23.68,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Juhani Kulojärvi – rengasliike",
+    "city": "Posio",
+    "region": "Lappi",
+    "address": "Väinmöntie 32, Antejärvi",
+    "phone": "044 025 8120",
+    "openingHours": "ma–pe 7–17",
+    "url": "https://kulojarvi.net/",
+    "website": "https://kulojarvi.net/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista rengaskoko ja matkailuauton soveltuvuus. Raskaan kaluston rengasrikkopäivystys 24 h.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Posio"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=V%C3%A4inm%C3%B6ntie%2032%2C%20Antej%C3%A4rvi"
+  },
+  {
+    "name": "Lapin Caravanhuolto",
+    "city": "Rovaniemi",
+    "region": "Lappi",
+    "address": "Teollisuustie 42, halli 2, Rovaniemi",
+    "phone": "050 919 1398",
+    "openingHours": "ma–pe 8–16, viikonloppuisin sopimuksesta",
+    "url": "https://www.lapincaravanhuolto.fi/yhteystiedot",
+    "website": "https://www.lapincaravanhuolto.fi/yhteystiedot",
+    "description": "Asunto-osan huolto, kosteusmittaukset, kaasulaitteet, alusta ja jarrut. Varaosat, tarvikkeet ja WC-kemikaalit. Varmista saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Rovaniemi"
+    ],
+    "serviceGroups": [
+      "auto",
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teollisuustie%2042%2C%20halli%202%2C%20Rovaniemi",
+    "lat": 66.5,
+    "lon": 25.73,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Caravankeskus Reatalo",
+    "city": "Rovaniemi",
+    "region": "Lappi",
+    "address": "Teollisuustie 23, Rovaniemi",
+    "phone": "045 128 1089",
+    "openingHours": "ma–pe myymälä 9–17, korjaamo 8–16",
+    "url": "https://www.reatalo.net/yhteystiedot/",
+    "website": "https://www.reatalo.net/yhteystiedot/",
+    "description": "Huolto, varaosat ja karavaanitarvikkeet.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Rovaniemi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "closedThrough": "2027-01-10",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teollisuustie%2023%2C%20Rovaniemi",
+    "lat": 66.5,
+    "lon": 25.73,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Merilapin Caravan-Huolto",
+    "city": "Keminmaa",
+    "region": "Lappi",
+    "address": "Teollisuuskylänraitti 27, Keminmaa",
+    "phone": "0400 397 875",
+    "openingHours": "arkisin 9–16",
+    "url": "https://www.merilapincaravanhuolto.fi/yhteystiedot",
+    "website": "https://www.merilapincaravanhuolto.fi/yhteystiedot",
+    "description": "Matkailuautojen ja vaunujen vuosihuollot, tiiveystarkastukset ja vauriokorjaukset.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Keminmaa"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Teollisuuskyl%C3%A4nraitti%2027%2C%20Keminmaa",
+    "lat": 65.8,
+    "lon": 24.54,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Korjaamo Kahvila",
+    "city": "Savukoski",
+    "region": "Lappi",
+    "address": "Sauherrantie 12, Savukoski",
+    "phone": "044 552 8666",
+    "openingHours": "arkisin 8–16",
+    "url": "https://www.korjaamokahvila.com/ota-yhteyttae",
+    "website": "https://www.korjaamokahvila.com/ota-yhteyttae",
+    "description": "Autokorjaamo. Varmista työn saatavuus sekä matkailuauton koko ja paino puhelimitse.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Savukoski"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sauherrantie%2012%2C%20Savukoski",
+    "lat": 67.29,
+    "lon": 28.16,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Fixus – Kotikylän Palvelut",
+    "city": "Salla",
+    "region": "Lappi",
+    "address": "Savukoskentie 13, Salla",
+    "phone": "045 267 3148",
+    "openingHours": "ma–pe 8–16.30",
+    "url": "https://alueluettelo.fi/lappi/Salla/Autokorjaamoja%2Bja%2Bhuoltoa/Kotikyl%C3%A4nPalvelut",
+    "website": "https://alueluettelo.fi/lappi/Salla/Autokorjaamoja%2Bja%2Bhuoltoa/Kotikyl%C3%A4nPalvelut",
+    "description": "Autohuolto ja rengastyöt. Varmista matkailuauton soveltuvuus etukäteen.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Salla"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Savukoskentie%2013%2C%20Salla",
+    "lat": 66.83,
+    "lon": 28.67,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Tunturi-Lapin Hinaus",
+    "city": "Kolari",
+    "region": "Lappi",
+    "address": "",
+    "phone": "040 580 6999",
+    "openingHours": "24 h",
+    "url": "https://tunturilapinhinaus.fi/",
+    "website": "https://tunturilapinhinaus.fi/",
+    "description": "Hinaus alle 12 tonnin ajoneuvoille ja käynnistysapu. Myös Levi, Ylläs ja Kilpisjärvi. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kolari",
+      "Kittilä",
+      "Muonio",
+      "Enontekiö"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Kittilä",
+      "Muonio",
+      "Enontekiö"
+    ],
+    "areaLabel": "Kolari, Kittilä, Muonio, Enontekiö",
+    "areaPoints": [
+      [
+        67.33,
+        23.78
+      ],
+      [
+        67.65,
+        24.91
+      ],
+      [
+        67.96,
+        23.68
+      ],
+      [
+        68.39,
+        23.64
+      ],
+      [
+        69.05,
+        20.79
+      ],
+      [
+        67.81,
+        24.81
+      ],
+      [
+        67.6,
+        24.16
+      ]
+    ]
+  },
+  {
+    "name": "Kuljetus VH Heikkilä",
+    "city": "Pelkosenniemi",
+    "region": "Lappi",
+    "address": "",
+    "phone": "040 1313 100",
+    "openingHours": "24 h",
+    "url": "https://kuljetusheikkila.com/hinauspalvelu",
+    "website": "https://kuljetusheikkila.com/hinauspalvelu",
+    "description": "Hinaus, renkaanvaihto ja pienkorjaukset tien päällä. Myös Luosto ja Pyhä. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Pelkosenniemi",
+      "Sodankylä",
+      "Savukoski",
+      "Salla",
+      "Kemijärvi"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Sodankylä",
+      "Savukoski",
+      "Salla",
+      "Kemijärvi"
+    ],
+    "areaLabel": "Pelkosenniemi, Sodankylä, Savukoski, Salla, Kemijärvi",
+    "areaPoints": [
+      [
+        67.11,
+        27.51
+      ],
+      [
+        67.42,
+        26.59
+      ],
+      [
+        67.29,
+        28.16
+      ],
+      [
+        66.83,
+        28.67
+      ],
+      [
+        66.71,
+        27.43
+      ]
+    ]
+  },
+  {
+    "name": "Hinauspalvelu Johansson",
+    "city": "Keminmaa",
+    "region": "Lappi",
+    "address": "",
+    "phone": "0400 692 066",
+    "openingHours": "24 h",
+    "url": "https://www.hinauspalvelujohansson.fi/yhteystiedot",
+    "website": "https://www.hinauspalvelujohansson.fi/yhteystiedot",
+    "description": "Hinaus ja tiepalvelu Meri-Lapissa ja Tornionlaaksossa. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Keminmaa",
+      "Kemi",
+      "Tornio",
+      "Pello",
+      "Simo",
+      "Tervola",
+      "Ylitornio"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Kemi",
+      "Tornio",
+      "Pello",
+      "Simo",
+      "Tervola",
+      "Ylitornio"
+    ],
+    "areaLabel": "Keminmaa, Kemi, Tornio, Pello, Simo, Tervola, Ylitornio",
+    "areaPoints": [
+      [
+        65.8,
+        24.54
+      ],
+      [
+        65.74,
+        24.56
+      ],
+      [
+        65.85,
+        24.15
+      ],
+      [
+        66.77,
+        23.96
+      ],
+      [
+        65.66,
+        25.06
+      ],
+      [
+        66.08,
+        24.81
+      ],
+      [
+        66.32,
+        23.68
+      ]
+    ]
+  },
+  {
+    "name": "T&A Hinaus ja Kuljetus",
+    "city": "Kemijärvi",
+    "region": "Lappi",
+    "address": "",
+    "phone": "0400 407 390",
+    "openingHours": "24 h",
+    "url": "https://www.hinausjakuljetus.fi/hinauspalvelu/",
+    "website": "https://www.hinausjakuljetus.fi/hinauspalvelu/",
+    "description": "Hinaus, ojasta veto ja tiepalvelu Itä-Lapissa. Myös Luosto, Pyhä ja Suomu. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kemijärvi",
+      "Salla",
+      "Sodankylä",
+      "Pelkosenniemi",
+      "Savukoski"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Salla",
+      "Sodankylä",
+      "Pelkosenniemi",
+      "Savukoski"
+    ],
+    "areaLabel": "Kemijärvi, Salla, Sodankylä, Pelkosenniemi, Savukoski",
+    "areaPoints": [
+      [
+        66.71,
+        27.43
+      ],
+      [
+        66.83,
+        28.67
+      ],
+      [
+        67.42,
+        26.59
+      ],
+      [
+        67.11,
+        27.51
+      ],
+      [
+        67.29,
+        28.16
+      ]
+    ]
+  },
+  {
+    "name": "Lapin Hinauspalvelu",
+    "city": "Rovaniemi",
+    "region": "Lappi",
+    "address": "",
+    "phone": "016 313 300",
+    "openingHours": "24 h",
+    "url": "https://www.lapinhinauspalvelu.fi/ota-yhteytta/",
+    "website": "https://www.lapinhinauspalvelu.fi/ota-yhteytta/",
+    "description": "Koko Lapin hinaus ja tiepalvelu, myös raskas kalusto. Tukikohtia muun muassa Ivalossa, Muoniossa ja Sodankylässä. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Rovaniemi",
+      "Enontekiö",
+      "Inari",
+      "Kemi",
+      "Kemijärvi",
+      "Keminmaa",
+      "Kittilä",
+      "Kolari",
+      "Muonio",
+      "Pelkosenniemi",
+      "Pello",
+      "Posio",
+      "Ranua",
+      "Salla",
+      "Savukoski",
+      "Simo",
+      "Sodankylä",
+      "Tervola",
+      "Tornio",
+      "Utsjoki",
+      "Ylitornio"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Enontekiö",
+      "Inari",
+      "Kemi",
+      "Kemijärvi",
+      "Keminmaa",
+      "Kittilä",
+      "Kolari",
+      "Muonio",
+      "Pelkosenniemi",
+      "Pello",
+      "Posio",
+      "Ranua",
+      "Salla",
+      "Savukoski",
+      "Simo",
+      "Sodankylä",
+      "Tervola",
+      "Tornio",
+      "Utsjoki",
+      "Ylitornio"
+    ],
+    "areaLabel": "Koko Lappi",
+    "areaPoints": [
+      [
+        66.5,
+        25.73
+      ],
+      [
+        67.42,
+        26.59
+      ],
+      [
+        68.66,
+        27.54
+      ],
+      [
+        67.96,
+        23.68
+      ],
+      [
+        66.71,
+        27.43
+      ],
+      [
+        69.91,
+        27.03
+      ]
+    ]
+  },
+  {
+    "name": "Hinaus Teppola",
+    "city": "Kemi",
+    "region": "Lappi",
+    "address": "",
+    "phone": "045 157 3700",
+    "openingHours": "24 h",
+    "url": "https://www.hinausteppola.fi/hinauspalvelu/",
+    "website": "https://www.hinausteppola.fi/hinauspalvelu/",
+    "description": "Hinaus Kemin, Keminmaan ja Tornion alueella. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kemi",
+      "Keminmaa",
+      "Tornio"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Keminmaa",
+      "Tornio"
+    ],
+    "areaLabel": "Kemi, Keminmaa, Tornio",
+    "areaPoints": [
+      [
+        65.74,
+        24.56
+      ],
+      [
+        65.8,
+        24.54
+      ],
+      [
+        65.85,
+        24.15
+      ]
     ]
   }
 ];

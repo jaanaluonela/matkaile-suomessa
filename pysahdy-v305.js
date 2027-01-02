@@ -143,18 +143,18 @@
    const card=document.createElement('article');card.className='ms302-result';
    const tag=document.createElement('span');tag.className='ms302-tag';tag.textContent=(p.kind==='caravan'?p.city:(p.cities?.join(' · ')||p.city))+' · '+label(p);
    const title=document.createElement(category==='caravan'?'h3':'strong');title.textContent=p.name;
-   if(category==='caravan'){card.classList.add('ms-caravan-card');title.className='ms-caravan-card-title';tag.textContent=p.city+(groupsOf(p).length===1?' · '+groupLabels[groupsOf(p)[0]]:'');}
+   if(category==='caravan'){card.classList.add('ms-caravan-card');title.className='ms-caravan-card-title';tag.textContent=(p.areaLabel?'Toimialue · '+p.areaLabel:p.city)+(groupsOf(p).length===1?' · '+groupLabels[groupsOf(p)[0]]:'');}
    card.append(tag,title);
    if(origin){
      const distance=document.createElement('p');
-     const km=nearby.distance(origin,p);distance.textContent=p.kind==='caravan'&&p.serviceArea?(p.nationwide?'Palvelee koko Suomessa, 24 h':(p.emergency24h?'Palvelee alueella, 24 h':'Liikkuva palvelu, kysy saatavuutta')):Number.isFinite(km)?(p.coordinateApprox?'Noin ':'')+km.toFixed(1).replace('.',',')+' km linnuntietä':'Tarkkaa etäisyyttä ei ole saatavilla';
+     const km=nearby.distance(origin,p);distance.textContent=p.kind==='caravan'&&p.serviceArea?(p.nationwide?'Palvelee koko Suomessa, 24 h':(p.emergency24h?'Palvelee alueella, 24 h':'Liikkuva palvelu, kysy saatavuutta')):Number.isFinite(km)?p.localityOnly?'Paikkakunnalle noin '+Math.round(km)+' km linnuntietä':(p.coordinateApprox?'Noin ':'')+km.toFixed(1).replace('.',',')+' km linnuntietä':'Tarkkaa etäisyyttä ei ole saatavilla';
      card.append(distance);
    }
    if(p.kind==='caravan'&&p.address){const line=document.createElement('p');line.textContent=p.address;card.append(line);}
    if(p.description){const d=document.createElement('p');d.textContent=p.description;card.append(d);}
    if(category==='caravan'){
      const hours=document.createElement('p');hours.className='ms-caravan-hours';
-     const knownHours=p.openingHours||p.hours||(p.emergency24h||/^(24 h hinaus|24 h tiepalvelu|24\/7 apua|Kaasupullon vaihto 24\/7)/i.test(p.description||'')?'24 h':null);
+     const knownHours=p.closedThrough&&new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Helsinki'})<=p.closedThrough?'Suljettu '+p.closedThrough.split('-').reverse().join('.')+' asti':p.openingHours||p.hours||(p.emergency24h||/^(24 h hinaus|24 h tiepalvelu|24\/7 apua|Kaasupullon vaihto 24\/7)/i.test(p.description||'')?'24 h':null);
      hours.textContent='Aukiolo: '+(knownHours||(p.phone?'Varmista soittamalla':'Tarkista yrityksen sivuilta'));card.append(hours);
      if(!p.phone){const missing=document.createElement('p');missing.textContent='Puhelinnumero ei tiedossa';card.append(missing);}
      if(p.serviceScopeUnclear){const scope=document.createElement('p');scope.textContent='Varmista huollon laajuus yritykseltä.';card.append(scope);}
@@ -196,9 +196,10 @@
      for(let i=matches.length-1;i>=0;i--){
        if(!Number.isFinite(nearby.distance(origin,matches[i]))&&category!=='caravan')matches.splice(i,1);
      }
-     matches.sort((a,b)=>nearby.distance(origin,a)-nearby.distance(origin,b));
+     const dist=p=>caravanOnly&&p.areaPoints?.length?Math.min(...p.areaPoints.map(([lat,lon])=>nearby.distance(origin,{lat,lon}))):nearby.distance(origin,p);
+     matches.sort((a,b)=>dist(a)-dist(b));
    }
-   if(category==='caravan'&&!origin)matches.sort((a,b)=>Number(!!b.nationwide)-Number(!!a.nationwide));
+   if(category==='caravan'&&!origin)matches.sort((a,b)=>Number(!!a.nationwide)-Number(!!b.nationwide)||Number(a.areaLabel==='Koko Lappi')-Number(b.areaLabel==='Koko Lappi'));
    if(category==='nationalpark'&&!origin)matches.sort((a,b)=>a.name.localeCompare(b.name,'fi'));
    const waiting=caravanOnly&&!serviceGroup&&!origin&&!q&&!town.value&&!municipality?.value;
    if(resultNav)resultNav.hidden=!caravanOnly||waiting;
