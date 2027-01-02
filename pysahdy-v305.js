@@ -26,7 +26,79 @@
  let origin=null;
  const nearButton=document.getElementById('ms-stop-near');
  const nearby=window.msSijaintihaku;
- if(nearButton&&nearby)nearby.bind(nearButton,coords=>{origin=coords;visible=12;if(coords&&category==='caravan'){town.value='';if(municipality)municipality.value='';populateMunicipalities();saveUrl();}render();if(coords&&category==='caravan')scrollToResults();});
+ if(nearButton&&nearby)nearby.bind(nearButton,coords=>{resetRoadRoutes();origin=coords;visible=12;if(coords&&category==='caravan'){town.value='';if(municipality)municipality.value='';populateMunicipalities();saveUrl();}render();if(coords&&category==='caravan')scrollToResults();});
+
+
+ // Ajomatka: OSRM laskee nopeimman ajoreitin pituuden tieverkosta.
+ // Linnuntie-etäisyyttä käytetään vain reittikyselyiden työjonossa, ei näytetä käyttäjälle.
+ let roadSession=0,roadBusy=false,roadFailed=false,roadAbort=null,lastRoadRequest=0;
+ const roadCache=new Map();
+ const roadKey=p=>p.lat==null||p.lon==null||p.lat===''||p.lon===''||p.localityOnly||p.serviceArea||!Number.isFinite(Number(p.lat))||!Number.isFinite(Number(p.lon))?null:Number(p.lon).toFixed(6)+','+Number(p.lat).toFixed(6);
+ const routeStatus=txt=>{if(nearButton?.nextElementSibling)nearButton.nextElementSibling.textContent=txt;};
+ const roadValue=p=>roadKey(p)?roadCache.get(roadKey(p)):undefined;
+ function resetRoadRoutes(){
+   roadSession++;roadAbort?.abort();roadAbort=null;roadBusy=false;roadFailed=false;roadCache.clear();
+ }
+ function roadSort(a,b){
+   const av=roadValue(a),bv=roadValue(b),ak=Number.isFinite(av),bk=Number.isFinite(bv);
+   if(ak&&bk)return av-bv;
+   if(ak!==bk)return ak?-1:1;
+   // Liikkuville palveluille ei ole kiinteää määränpäätä eikä niille lasketa ajomatkaa.
+   const ax=roadKey(a)&&av===undefined,bx=roadKey(b)&&bv===undefined;
+   if(!!ax!==!!bx)return ax?-1:1;
+   if(ax&&bx)return nearby.distance(origin,a)-nearby.distance(origin,b);
+   return 0;
+ }
+ function queueRoadRoutes(matches,limit){
+   if(!origin)return;
+   if(roadFailed){routeStatus('Ajomatkoja ei saatu reittipalvelusta. Avaa Reittiohje tai kokeile sijaintihakua uudelleen.');return;}
+   if(roadBusy){routeStatus('Lasketaan ajomatkoja tieverkkoa pitkin…');return;}
+   const candidates=new Map();
+   for(const p of matches){const key=roadKey(p);if(key&&!roadCache.has(key)&&!candidates.has(key))candidates.set(key,p);}
+   const pending=[...candidates.values()].sort((a,b)=>nearby.distance(origin,a)-nearby.distance(origin,b));
+   const known=matches.map(roadValue).filter(Number.isFinite).sort((a,b)=>a-b);
+   // Kun näkyville kohteille riittää reittejä, tutki vain kohteet joiden suora
+   // etäisyys voisi vielä olla lyhyempi (pieni marginaali GPS/tieverkon sovitukselle).
+   const cutoff=known.length>=limit?known[limit-1]+2:Infinity;
+   const batch=pending.filter(p=>nearby.distance(origin,p)<=cutoff).slice(0,40);
+   if(!batch.length){
+     routeStatus(known.length?'Ajomatkat tieverkkoa pitkin. Lähimmät lasketut kohteet ensin.': 'Tarkkaa ajomatkaa ei ole saatavilla. Avaa kohteen reittiohje.');
+     return;
+   }
+   roadBusy=true;routeStatus('Lasketaan ajomatkoja tieverkkoa pitkin…');
+   const session=roadSession,source=Number(origin.longitude).toFixed(6)+','+Number(origin.latitude).toFixed(6);
+   const keys=batch.map(roadKey);
+   const controller=new AbortController();roadAbort=controller;
+   (async()=>{
+     let timer;
+     try {
+       const pause=Math.max(0,1150-(Date.now()-lastRoadRequest));
+       if(pause)await new Promise(r=>setTimeout(r,pause));
+       if(session!==roadSession)return;
+       const coords=[source,...keys],destinations=keys.map((_,i)=>i+1).join(';');
+       const url='https://router.project-osrm.org/table/v1/driving/'+coords.join(';')+'?sources=0&destinations='+destinations+'&annotations=distance';
+       timer=setTimeout(()=>controller.abort(),12000);lastRoadRequest=Date.now();
+       const response=await fetch(url,{signal:controller.signal,cache:'no-store',referrerPolicy:'no-referrer'});
+       if(!response.ok)throw Error('Reittipalvelu ei vastannut');
+       const json=await response.json(),row=json.distances?.[0];
+       if(json.code!=='Ok'||!Array.isArray(row)||row.length!==keys.length)throw Error('Reittiä ei saatu');
+       if(session!==roadSession)return;
+       keys.forEach((key,i)=>roadCache.set(key,Number.isFinite(row[i])&&row[i]>=0?row[i]/1000:null));
+     }catch(e){if(session===roadSession)roadFailed=true;}
+     finally{
+       if(timer)clearTimeout(timer);
+       if(session===roadSession){roadBusy=false;roadAbort=null;render();}
+     }
+   })();
+ }
+ function distanceText(p){
+   if(p.kind==='caravan'&&p.serviceArea)return p.nationwide?'Palvelee koko Suomessa, 24 h':p.emergency24h?'Palvelee alueella, 24 h':'Liikkuva palvelu, kysy saatavuutta';
+   if(!roadKey(p))return 'Tarkkaa ajomatkaa ei ole saatavilla';
+   const km=roadValue(p);
+   if(Number.isFinite(km))return 'Ajomatka '+(p.coordinateApprox?'noin ':'')+new Intl.NumberFormat('fi-FI',{maximumFractionDigits:1,minimumFractionDigits:1}).format(km)+' km';
+   if(km===null||roadFailed)return 'Ajomatkaa ei saatu – avaa reittiohje';
+   return 'Ajomatkaa lasketaan…';
+ }
 
  const natureName=/kansallispuist|luontopol|retkeil|tuntur|vesiputou|koski|rotko|nakoal|nakotor|jarv|ranta|saari|harju|luola|pitkos|mets|luonto|vaellus|puisto/;
  const natureDesc=/kansallispuist|luontopol|luontokoh|luonnonsuojelualu|retkeilyreit|vaellusreit|nakoalapaik|nakoalatorn|vesiputou|pitkospuu/;
@@ -147,7 +219,7 @@
    card.append(tag,title);
    if(origin){
      const distance=document.createElement('p');
-     const km=nearby.distance(origin,p);distance.textContent=p.kind==='caravan'&&p.serviceArea?(p.nationwide?'Palvelee koko Suomessa, 24 h':(p.emergency24h?'Palvelee alueella, 24 h':'Liikkuva palvelu, kysy saatavuutta')):Number.isFinite(km)?p.localityOnly?'Paikkakunnalle noin '+Math.round(km)+' km linnuntietä':(p.coordinateApprox?'Noin ':'')+km.toFixed(1).replace('.',',')+' km linnuntietä':'Tarkkaa etäisyyttä ei ole saatavilla';
+     distance.className='ms-result-distance';distance.textContent=distanceText(p);
      card.append(distance);
    }
    if(p.kind==='caravan'&&p.address){const line=document.createElement('p');line.textContent=p.address;card.append(line);}
@@ -187,6 +259,7 @@
    if(other)other.hidden=!caravanOnly;
    const note=document.querySelector('.ms302-note');
    if(note)note.textContent=caravanOnly?'Tarkista aukioloajat ja matkailuautosi soveltuvuus huollolta.':'Tarkista aukioloajat ja palvelut kohteesta. Kansallispuistojen retkeily- ja saapumisohjeet: Metsähallituksen Luontoon-palvelu.';
+   if(note&&origin&&caravanOnly)note.textContent+=' Ajomatka on henkilöauton reittiarvio; tarkista matkailuauton korkeus- ja painorajoitukset.';
    const crumb=document.querySelector('.ms302-crumb');
    if(crumb&&crumb.lastChild?.nodeType===3)crumb.lastChild.textContent=caravanOnly?' › Karavaanarin palvelut':' › Pysähdy matkalla';
    document.title=(caravanOnly?'Karavaanarin palvelut':'Pysähdy matkalla')+' – Matkalla Suomessa';
@@ -205,8 +278,7 @@
      for(let i=matches.length-1;i>=0;i--){
        if(!Number.isFinite(nearby.distance(origin,matches[i]))&&category!=='caravan')matches.splice(i,1);
      }
-     const dist=p=>caravanOnly&&p.areaPoints?.length?Math.min(...p.areaPoints.map(([lat,lon])=>nearby.distance(origin,{lat,lon}))):nearby.distance(origin,p);
-     matches.sort((a,b)=>dist(a)-dist(b));
+     matches.sort(roadSort);
    }
    if(category==='caravan'&&!origin)matches.sort((a,b)=>Number(b.city===municipality?.value)-Number(a.city===municipality?.value)||Number(!!a.nationwide)-Number(!!b.nationwide)||Number(a.areaLabel==='Koko Lappi')-Number(b.areaLabel==='Koko Lappi'));
    if(category==='nationalpark'&&!origin)matches.sort((a,b)=>a.name.localeCompare(b.name,'fi'));
@@ -228,6 +300,7 @@
      empty.textContent=category==='caravan'?'Tämän alueen palvelulistaa täydennetään. Kokeile koko Suomen hakua tai Lähellä minua -painiketta.':items.length?(origin?'Ei kohteita näillä rajauksilla, joista olisi sijaintitieto. Poista sijaintirajaus tai kokeile toista hakua.':'Ei osumia. Vaihda paikkakuntaa, hakusanaa tai kohdeluokkaa.'):'Kohdetietoja ei voitu ladata. Kokeile päivittää sivu.';results.append(empty);}
    more.hidden=matches.length<=limit;
    if(!more.hidden)more.textContent='Näytä lisää ('+Math.min(12,matches.length-limit)+' seuraavaa)';
+   if(origin)queueRoadRoutes(matches,limit);
  }
  function scrollToResults(){
    const target=category==='caravan'&&resultNav&&!resultNav.hidden?resultNav:count;
