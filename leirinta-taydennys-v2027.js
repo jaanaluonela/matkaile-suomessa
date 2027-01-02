@@ -5,6 +5,34 @@
 'use strict';
 const rows=[
   {
+    "id": "taydennys27-uukuniemen-lomakeskus",
+    "name": "Uukuniemen Lomakeskus",
+    "city": "Parikkala",
+    "region": "Etelä-Karjala",
+    "address": "Uukuniementie 1197, 59730 Uukuniemi",
+    "website": "https://uukuniemenlomakeskus.com/",
+    "source": "https://uukuniemenlomakeskus.com/",
+    "operatorWebsite": "https://uukuniemenlomakeskus.com/",
+    "type": "camping",
+    "description": "Pyhäjärven rannalla caravan- ja leirintäpaikkoja sekä mökkejä. Hiekkaranta ja vuokrattava rantasauna. Vastaanotto kesäkaudella; varmista paikka ja palvelut etukäteen.",
+    "verifiedServices": [
+      "sauna",
+      "beach"
+    ],
+    "services": {
+      "caravan": true,
+      "sauna": true,
+      "beach": true
+    },
+    "openingStatus": "seasonal",
+    "verifiedOpeningStatus": "seasonal",
+    "season": "Vastaanotto kesäkaudella; varmista matkailuajoneuvopaikan saatavuus.",
+    "checked": "2027-01-02",
+    "url": "leirintakohde-v274.html?kohde=taydennys27-uukuniemen-lomakeskus",
+    "map": "https://www.google.com/maps/search/?api=1&query=Uukuniemen%20Lomakeskus%2C%20Uukuniementie%201197%2C%2059730%20Uukuniemi%2C%20Parikkala%2C%20Suomi",
+    "navigate": "https://www.google.com/maps/dir/?api=1&destination=Uukuniemen%20Lomakeskus%2C%20Uukuniementie%201197%2C%2059730%20Uukuniemi%2C%20Parikkala%2C%20Suomi"
+  },
+  {
     "id": "taydennys27-sandosunds-camping",
     "name": "Sandösunds Camping",
     "city": "Vårdö",
@@ -1387,8 +1415,9 @@ const rows=[
     "source": "https://papinniemibooking.com/majoitus/caravanpaikat",
     "operatorWebsite": "https://papinniemibooking.com",
     "type": "camping",
-    "description": "Leirintäalue tai caravanalue. Tarkista aukiolo, saatavuus ja palvelut ennen saapumista.",
+    "description": "Pyhäjärven rannalla sijaitseva leirintäalue, sähköistettyjä caravan-paikkoja ja telttapaikkoja. Tarkista kausi ja saatavuus ennen saapumista.",
     "verifiedServices": [
+      "electric",
       "cafe",
       "chemical",
       "playground",
@@ -1397,6 +1426,7 @@ const rows=[
     ],
     "services": {
       "caravan": true,
+      "electric": true,
       "food": true,
       "chemical": true,
       "playground": true,
@@ -1406,7 +1436,7 @@ const rows=[
     "openingStatus": "unknown",
     "verifiedOpeningStatus": "unknown",
     "season": "Tarkista aukiolo kohteelta.",
-    "checked": "2026-12-30",
+    "checked": "2027-01-02",
     "url": "leirintakohde-v274.html?kohde=taydennys27-papinniemi-camping",
     "map": "https://www.google.com/maps/search/?api=1&query=Papinniemi%20Camping%2C%20Papinniementie%20178%2C%2059730%20Uukuniemi%2C%20Parikkala%2C%20Suomi",
     "navigate": "https://www.google.com/maps/dir/?api=1&destination=Papinniemi%20Camping%2C%20Papinniementie%20178%2C%2059730%20Uukuniemi%2C%20Parikkala%2C%20Suomi"
