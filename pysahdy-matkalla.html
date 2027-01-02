@@ -54,6 +54,11 @@ body.ms-caravan-only .stop-search{margin-bottom:18px!important}
 #ms-caravan-groups{display:grid;gap:8px;margin:0 0 15px}
 #ms-caravan-groups[hidden]{display:none!important}
 html#ms-guide-layout body.ms-caravan-only main #ms-caravan-groups .ms-caravan-group{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;width:100%!important;text-align:left!important;padding:12px 14px!important;background:#fff!important;color:#365662!important;border:1px solid #d0dde0!important;border-radius:12px!important;box-shadow:none!important}
+html#ms-guide-layout body.ms-caravan-only main #ms-caravan-groups .ms-caravan-group{justify-content:flex-start!important;gap:12px!important;padding:10px 12px!important}
+#ms-caravan-groups .ms-caravan-art{display:block;width:82px;height:82px;flex:0 0 82px;object-fit:contain;border-radius:10px}
+#ms-caravan-groups .ms-caravan-group-copy{flex:1;min-width:0}
+@media(min-width:700px){#ms-caravan-groups .ms-caravan-art{width:94px;height:94px;flex-basis:94px}}
+@media(max-width:355px){#ms-caravan-groups .ms-caravan-art{width:66px;height:66px;flex-basis:66px}html#ms-guide-layout body.ms-caravan-only main #ms-caravan-groups .ms-caravan-group{gap:8px!important;padding:9px!important}}
 #ms-caravan-groups .ms-caravan-group strong{display:block;font-size:17px;font-weight:750;line-height:1.25}
 #ms-caravan-groups .ms-caravan-group small{display:block;margin-top:4px;font-size:13px;font-weight:450;line-height:1.4;color:#52666e}
 #ms-caravan-groups .ms-caravan-chevron{flex:none;font-size:24px;line-height:1}
@@ -75,8 +80,8 @@ html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card .ms302-actions a
 <main id="main" class="ms302-stops">
 <header class="stop-intro"><h1>Pysähdy matkalla</h1><p>Löydä käyntikohteet ja taukopaikat.</p></header>
 <section id="ms-caravan-groups" aria-label="Valitse palveluryhmä" hidden>
-<button type="button" class="ms-caravan-group" data-caravan-group="auto" aria-pressed="false"><span><strong>Autohuolto ja tiepalvelut</strong><small>Autokorjaamot, moottorihuollot, renkaat, hinaus ja varaosat.</small></span><span class="ms-caravan-chevron" aria-hidden="true">›</span></button>
-<button type="button" class="ms-caravan-group" data-caravan-group="living" aria-pressed="false"><span><strong>Karavaanihuolto ja tarvikkeet</strong><small>Asunto-osan huollot, WC-kemikaalit, kaasupullot, jääkaapit, lämmittimet ja muut matkailutarvikkeet.</small></span><span class="ms-caravan-chevron" aria-hidden="true">›</span></button>
+<button type="button" class="ms-caravan-group" data-caravan-group="auto" aria-pressed="false"><img class="ms-caravan-art" src="images/karavaanari-huolto-kuvake.webp" alt="" width="90" height="90"><span class="ms-caravan-group-copy"><strong>Autohuolto ja tiepalvelut</strong><small>Autokorjaamot, moottorihuollot, renkaat, hinaus ja varaosat.</small></span><span class="ms-caravan-chevron" aria-hidden="true">›</span></button>
+<button type="button" class="ms-caravan-group" data-caravan-group="living" aria-pressed="false"><img class="ms-caravan-art" src="images/karavaanari-tarvikkeet-kuvake.webp" alt="" width="90" height="90"><span class="ms-caravan-group-copy"><strong>Karavaanihuolto ja tarvikkeet</strong><small>Asunto-osan huollot, WC-kemikaalit, kaasupullot, jääkaapit, lämmittimet ja muut matkailutarvikkeet.</small></span><span class="ms-caravan-chevron" aria-hidden="true">›</span></button>
 <button type="button" class="ms-caravan-all" data-caravan-group="all" aria-pressed="false">Näytä kaikki palvelut</button>
 </section>
 <section class="stop-search" aria-label="Hae pysähdyspaikkaa">
