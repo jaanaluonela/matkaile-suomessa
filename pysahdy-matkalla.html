@@ -43,19 +43,42 @@
 <script defer src="kuntatarkistus-kohteet-v1.js?v=20270101yllaslevi4"></script>
 <script defer src="kansallispuistot-v1.js?v=20261231"></script>
 <script defer src="pysahdy-kuntakohteet-v1.js?v=20270102ky1"></script>
-<script defer src="caravan-huolto-v1.js?v=20270102ekky"></script>
-<script defer src="pysahdy-v305.js?v=20270102ph3"></script>
+<script defer src="caravan-huolto-v1.js?v=20270102groups"></script>
+<script defer src="pysahdy-v305.js?v=20270102groups"></script>
 <script defer src="yhteinen-alavalikko-v1.js?v=2"></script>
 <style>.stop-route-link{display:block;color:#175744;text-decoration:none;font-weight:700;font-size:.95rem;margin-top:12px;padding:12px;border:1px solid #c9ded1;border-radius:12px;background:#fff}.stop-route-link:focus-visible{outline:2px solid #175744;outline-offset:2px}</style><style id="ms-service-theme">body{background:#f1f7f3!important;font-family:system-ui,-apple-system,sans-serif!important}main h1,main h2{color:#155246!important}main .ms-service-icon{width:32px!important;height:32px!important;flex:none;color:inherit;display:block}main :is(.category-grid button,[data-ms347-kind]){border-radius:16px!important;border:1px solid #d2e0d7!important;background:white!important;color:#155246!important;min-height:64px}main :is(.category-grid button,[data-ms347-kind])[aria-pressed=true],main .category-grid button.active{background:#155246!important;color:white!important;border-color:#155246!important}main .np-primary{background:#e2eee8!important;color:#155246!important;border-radius:16px!important}main .np-primary[aria-pressed=true]{background:#155246!important;color:white!important}main .np-art{display:flex;align-items:center;justify-content:center}main :is(.stop-search,.ms275-services-panel,.filters){border-radius:18px!important;border-color:#d2e0d7!important}main :is(button,input,select){font-family:inherit!important}main :is(button,a,input,select):focus-visible{outline:3px solid #438875;outline-offset:2px}main h1>.ms-service-icon{display:inline-block;vertical-align:middle;margin-right:8px}main [data-ms347-kind] .ms-service-icon{width:38px!important;height:38px!important;margin:auto}main .category-grid button .ms-service-icon{margin:0} </style><link rel="stylesheet" href="matkaopas-yhteinen-v2.css?v=20270101d"><script defer src="matkaopas-yhteinen-v2.js?v=20270101d"></script><link rel="stylesheet" href="matkaopas-hakunakyma-v1.css?v=1"><script defer src="matkaopas-hakunakyma-v1.js?v=1"></script><style id="ms-caravan-direct">
 body.ms-caravan-only .stop-categories,html#ms-guide-layout body.ms-caravan-only .stop-route-link{display:none!important}
 body.ms-caravan-only .stop-search{margin-bottom:18px!important}
 #ms302-other-stops{display:block;color:var(--green);font-weight:700;margin:18px 0;text-decoration:underline}
 #ms302-other-stops[hidden]{display:none!important}
+#ms-caravan-groups{display:grid;gap:8px;margin:0 0 15px}
+#ms-caravan-groups[hidden]{display:none!important}
+html#ms-guide-layout body.ms-caravan-only main #ms-caravan-groups .ms-caravan-group{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;width:100%!important;text-align:left!important;padding:12px 14px!important;background:#fff!important;color:#365662!important;border:1px solid #d0dde0!important;border-radius:12px!important;box-shadow:none!important}
+#ms-caravan-groups .ms-caravan-group strong{display:block;font-size:17px;font-weight:750;line-height:1.25}
+#ms-caravan-groups .ms-caravan-group small{display:block;margin-top:4px;font-size:13px;font-weight:450;line-height:1.4;color:#52666e}
+#ms-caravan-groups .ms-caravan-chevron{flex:none;font-size:24px;line-height:1}
+html#ms-guide-layout body.ms-caravan-only main #ms-caravan-groups .ms-caravan-group[aria-pressed=true]{background:#dce9ed!important;border-color:#365662!important;box-shadow:inset 0 0 0 1px #365662!important}
+html#ms-guide-layout body.ms-caravan-only main #ms-caravan-groups .ms-caravan-all{justify-self:center;background:none!important;border:0!important;color:#365662!important;text-decoration:underline!important;min-height:36px!important;font-weight:700!important;box-shadow:none!important}
+html#ms-guide-layout body.ms-caravan-only main #ms-caravan-groups .ms-caravan-all[aria-pressed=true]{text-decoration:none!important;background:#dce9ed!important;border-radius:8px!important;padding-inline:12px!important}
+html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card{display:flex!important;gap:6px!important;padding:14px!important;background:#fff!important;border:1px solid #d0dde0!important;border-radius:12px!important;box-shadow:none!important}
+html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card-title{font-size:18px!important;line-height:1.3!important;margin:0!important;color:#365662!important;font-weight:750!important}
+html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card .ms302-tag{font-size:13px!important;font-weight:500!important;color:#52666e!important}
+html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card p{font-size:14px!important;line-height:1.45!important;margin:0!important}
+html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card .ms-caravan-hours{font-weight:650!important}
+html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card .ms302-actions{display:flex!important;flex-wrap:wrap!important;gap:7px!important;margin-top:4px!important}
+html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card .ms302-actions a{min-height:42px!important;display:inline-flex!important;align-items:center!important;padding:7px 10px!important;border-radius:8px!important;font-size:14px!important}
+html#ms-guide-layout body.ms-caravan-only main .ms-caravan-card .ms302-actions a[href^="tel:"]{background:#365662!important;color:#fff!important;border-color:#365662!important}
+
 </style></head>
 <body class="ms302-stops-page">
 <header class="stop-top"><div class="stop-top-inner"><a class="stop-brand" href="index.html"><svg viewBox="0 0 60 44" aria-hidden="true"><path d="M3 32 18 6l14 26" fill="#43836a"/><path d="M22 32 39 2l18 30" fill="#104c44"/><path d="M3 37c17-8 34 8 54 0" fill="none" stroke="#2697a1" stroke-width="5"/></svg>Matkalla Suomessa</a><nav aria-label="Päävalikko"><a href="index.html">Koti</a><a href="maakunnat.html">Paikkakunnat</a><a href="pysahdy-matkalla.html" aria-current="page">Pysähdy matkalla</a><a href="leirintaalueet.html">Yöpyminen</a></nav></div></header>
 <main id="main" class="ms302-stops">
 <header class="stop-intro"><h1>Pysähdy matkalla</h1><p>Löydä käyntikohteet ja taukopaikat.</p></header>
+<section id="ms-caravan-groups" aria-label="Valitse palveluryhmä" hidden>
+<button type="button" class="ms-caravan-group" data-caravan-group="auto" aria-pressed="false"><span><strong>Autohuolto ja tiepalvelut</strong><small>Autokorjaamot, moottorihuollot, renkaat, hinaus ja varaosat.</small></span><span class="ms-caravan-chevron" aria-hidden="true">›</span></button>
+<button type="button" class="ms-caravan-group" data-caravan-group="living" aria-pressed="false"><span><strong>Karavaanihuolto ja tarvikkeet</strong><small>Asunto-osan huollot, WC-kemikaalit, kaasupullot, jääkaapit, lämmittimet ja muut matkailutarvikkeet.</small></span><span class="ms-caravan-chevron" aria-hidden="true">›</span></button>
+<button type="button" class="ms-caravan-all" data-caravan-group="all" aria-pressed="false">Näytä kaikki palvelut</button>
+</section>
 <section class="stop-search" aria-label="Hae pysähdyspaikkaa">
 <div class="search-row"><input id="ms302-query" type="search" aria-label="Hae paikkakuntaa tai kohdetta" placeholder="Hae paikkaa tai kohdetta" autocomplete="off"><button type="button" id="ms302-search-submit">Hae</button></div>
 <div class="near-wrap"><button type="button" id="ms-stop-near" aria-pressed="false">Lähellä minua</button><p role="status"></p></div>

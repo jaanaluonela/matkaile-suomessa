@@ -13,6 +13,11 @@
  const allowed=new Set(['all','sight','special','nature','stop','ruukki','food','child','outlet','camping','park','viewpoint','nationalpark','caravan']);
  const params=new URLSearchParams(location.search);
  let category=allowed.has(params.get('tyyppi'))?params.get('tyyppi'):'all';
+ const groupButtons=[...document.querySelectorAll('[data-caravan-group]')];
+ const groupPanel=document.getElementById('ms-caravan-groups');
+ const groupLabels={auto:'Autohuolto ja tiepalvelut',living:'Karavaanihuolto ja tarvikkeet'};
+ let serviceGroup=['auto','living','all'].includes(params.get('palvelu'))?params.get('palvelu'):'';
+ const groupsOf=p=>Array.isArray(p.serviceGroups)&&p.serviceGroups.length?p.serviceGroups:['auto','living'];
  let visible=12;
  let origin=null;
  const nearButton=document.getElementById('ms-stop-near');
@@ -133,7 +138,8 @@
  function card(p){
    const card=document.createElement('article');card.className='ms302-result';
    const tag=document.createElement('span');tag.className='ms302-tag';tag.textContent=(p.kind==='caravan'?p.city:(p.cities?.join(' · ')||p.city))+' · '+label(p);
-   const title=document.createElement('strong');title.textContent=p.name;
+   const title=document.createElement(category==='caravan'?'h3':'strong');title.textContent=p.name;
+   if(category==='caravan'){card.classList.add('ms-caravan-card');title.className='ms-caravan-card-title';tag.textContent=p.city+(groupsOf(p).length===1?' · '+groupLabels[groupsOf(p)[0]]:'');}
    card.append(tag,title);
    if(origin){
      const distance=document.createElement('p');
@@ -142,17 +148,25 @@
    }
    if(p.kind==='caravan'&&p.address){const line=document.createElement('p');line.textContent=p.address;card.append(line);}
    if(p.description){const d=document.createElement('p');d.textContent=p.description;card.append(d);}
+   if(category==='caravan'){
+     const hours=document.createElement('p');hours.className='ms-caravan-hours';
+     const knownHours=p.openingHours||p.hours||(p.emergency24h||/^(24 h hinaus|24 h tiepalvelu|24\/7 apua|Kaasupullon vaihto 24\/7)/i.test(p.description||'')?'24 h':null);
+     hours.textContent='Aukiolo: '+(knownHours||(p.phone?'Varmista soittamalla':'Tarkista yrityksen sivuilta'));card.append(hours);
+     if(!p.phone){const missing=document.createElement('p');missing.textContent='Puhelinnumero ei tiedossa';card.append(missing);}
+     if(p.serviceScopeUnclear){const scope=document.createElement('p');scope.textContent='Varmista huollon laajuus yritykseltä.';card.append(scope);}
+   }
    const actions=document.createElement('div');actions.className='ms302-actions';
    if(p.kind==='caravan'&&p.phone)action(actions,'Soita '+p.phone,'tel:'+p.phone.replace(/[^+\d]/g,''));
    action(actions,p.nationalPark?'Reitit ja saapuminen':p.kind==='caravan'?'Kohdetiedot':'Tutustu',p.url);
    if(p.website&&p.website!==p.url)action(actions,'Omat sivut',p.website);
-   if(!p.nationalPark&&!p.serviceArea)action(actions,'Kartalle',p.mapUrl||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.city));
+   if(!p.nationalPark&&!p.serviceArea)action(actions,category==='caravan'?'Reittiohje':'Kartalle',category==='caravan'?'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(p.address||p.name+' '+p.city):p.mapUrl||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.city));
    card.append(actions);return card;
  }
  function saveUrl(){const url=new URL(location.href);
    for(const [k,v] of [['tyyppi',category==='all'?'':category],['maakunta',town.value],['kunta',municipality?.value||''],['haku',input.value.trim()]]){
      if(v)url.searchParams.set(k,v);else url.searchParams.delete(k);
    }
+   if(category==='caravan'&&serviceGroup)url.searchParams.set('palvelu',serviceGroup);else url.searchParams.delete('palvelu');
    url.searchParams.delete('q');history.replaceState(null,'',url);
  }
  function render(){
@@ -160,6 +174,8 @@
    document.body.classList.toggle('ms-caravan-only',caravanOnly);
    const categories=document.querySelector('.stop-categories');
    if(categories)categories.hidden=caravanOnly;
+   if(groupPanel)groupPanel.hidden=!caravanOnly;
+   groupButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.caravanGroup===serviceGroup)));
    const route=document.querySelector('.stop-route-link');
    if(route)route.hidden=caravanOnly;
    const other=document.getElementById('ms302-other-stops');
@@ -169,17 +185,18 @@
    const crumb=document.querySelector('.ms302-crumb');
    if(crumb&&crumb.lastChild?.nodeType===3)crumb.lastChild.textContent=caravanOnly?' › Karavaanarin palvelut':' › Pysähdy matkalla';
    document.title=(caravanOnly?'Karavaanarin palvelut':'Pysähdy matkalla')+' – Matkalla Suomessa';
-   const h=document.querySelector('main h1');if(h){h.textContent=category==='caravan'?'Karavaanarin palvelut':'Pysähdy matkalla';if(h.nextElementSibling?.tagName==='P')h.nextElementSibling.textContent=category==='caravan'?'Löydä renkaat, hinaus, moottori- ja asunto-osan huolto sekä kaasu. Lista täydentyy.':'Löydä käyntikohteet ja taukopaikat.';}
+   const h=document.querySelector('main h1');if(h){h.textContent=category==='caravan'?'Karavaanarin palvelut':'Pysähdy matkalla';if(h.nextElementSibling?.tagName==='P')h.nextElementSibling.textContent=category==='caravan'?'Löydä apua, huoltopalvelut ja matkailutarvikkeet matkasi varrelta.':'Löydä käyntikohteet ja taukopaikat.';}
    const q=norm(input.value.trim());
-   const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(p.nationwide||((!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))))&&(!q||norm([p.name,...cities,p.region,p.area,p.description,p.address].join(' ')).includes(q));});
+   const matches=items.filter(p=>{const cities=p.cities||[p.city];return matchesType(p)&&(!caravanOnly||!serviceGroup||serviceGroup==='all'||groupsOf(p).includes(serviceGroup))&&(p.nationwide||((!municipality?.value||cities.some(c=>norm(c)===norm(municipality.value)))&&(!town.value||(p.cities?cities.some(c=>municipalityToRegion.get(norm(c))===town.value):regionOf(p)===town.value))))&&(!q||norm([p.name,...cities,p.region,p.area,p.description,p.address].join(' ')).includes(q));});
    if(origin){
      for(let i=matches.length-1;i>=0;i--){
        if(!Number.isFinite(nearby.distance(origin,matches[i]))&&category!=='caravan')matches.splice(i,1);
      }
      matches.sort((a,b)=>nearby.distance(origin,a)-nearby.distance(origin,b));
    }
-   if(category==='caravan')matches.sort((a,b)=>Number(!!b.nationwide)-Number(!!a.nationwide));
+   if(category==='caravan'&&!origin)matches.sort((a,b)=>Number(!!b.nationwide)-Number(!!a.nationwide));
    if(category==='nationalpark'&&!origin)matches.sort((a,b)=>a.name.localeCompare(b.name,'fi'));
+   const waiting=caravanOnly&&!serviceGroup&&!origin&&!q&&!town.value&&!municipality?.value;
    const uniqueCount=matches.length;
    count.textContent=(origin?'Lähellä minua':municipality?.value||town.value||'Koko Suomi')+' · '+uniqueCount+(category==='nationalpark'?' kansallispuistoa':uniqueCount===1?' kohde':' kohdetta');
    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ms302Category===category)));
@@ -187,6 +204,7 @@
    if(nearButton){
      nearButton.textContent=origin?'Poista sijaintirajaus':'Lähellä minua';
    }
+   if(waiting){count.textContent='Valitse palveluryhmä tai sijainti';results.replaceChildren();more.hidden=true;return;}
    const limit=category==='nationalpark'?Math.max(41,visible):visible;
    results.replaceChildren(...matches.slice(0,limit).map(card));
    if(!matches.length){const empty=document.createElement('p');empty.className='ms302-empty';
@@ -195,6 +213,7 @@
    if(!more.hidden)more.textContent='Näytä lisää ('+Math.min(12,matches.length-limit)+' seuraavaa)';
  }
  function update(){visible=12;saveUrl();render();}
+ groupButtons.forEach(b=>b.addEventListener('click',()=>{serviceGroup=serviceGroup===b.dataset.caravanGroup?'':b.dataset.caravanGroup;update();}));
  buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.ms302Category;update();count.scrollIntoView({behavior:'smooth',block:'start'});}));
  categorySelect?.addEventListener('change',()=>{category=categorySelect.value;update();});
  function populateMunicipalities(){if(!municipality)return;const selected=municipality.value;municipality.replaceChildren(new Option(town.value?'Kaikki kunnat':'Valitse kunta',''));for(const name of (regions[town.value]||[]).slice().sort((a,b)=>a.localeCompare(b,'fi')))municipality.add(new Option(name,name));municipality.disabled=!town.value;if([...municipality.options].some(o=>o.value===selected))municipality.value=selected;}
@@ -202,7 +221,7 @@
  municipality?.addEventListener('change',update);
  input.addEventListener('input',update);town.addEventListener('change',()=>{if(municipality)municipality.value='';populateMunicipalities();update();});
  more.addEventListener('click',()=>{visible+=12;render();});
- reset.addEventListener('click',()=>{if(origin)nearButton.click();if(category!=='caravan')category='all';town.value='';if(municipality)municipality.value='';populateMunicipalities();input.value='';update();input.focus();});
+ reset.addEventListener('click',()=>{if(origin)nearButton.click();if(category!=='caravan')category='all';serviceGroup='';town.value='';if(municipality)municipality.value='';populateMunicipalities();input.value='';update();input.focus();});
  render();
 })();
 

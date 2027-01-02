@@ -19,6 +19,9 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "cities": [
       "Asikkala"
+    ],
+    "serviceGroups": [
+      "living"
     ]
   },
   {
@@ -40,6 +43,9 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "cities": [
       "Asikkala"
+    ],
+    "serviceGroups": [
+      "auto"
     ]
   },
   {
@@ -59,7 +65,10 @@ window.msCaravanServices=[
       "Asikkala"
     ],
     "serviceArea": true,
-    "emergency24h": true
+    "emergency24h": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "JSK Huolto",
@@ -84,6 +93,9 @@ window.msCaravanServices=[
     "cities": [
       "Heinola",
       "Asikkala"
+    ],
+    "serviceGroups": [
+      "auto"
     ]
   },
   {
@@ -109,6 +121,9 @@ window.msCaravanServices=[
     "cities": [
       "Lahti",
       "Asikkala"
+    ],
+    "serviceGroups": [
+      "auto"
     ]
   },
   {
@@ -134,6 +149,9 @@ window.msCaravanServices=[
     "cities": [
       "Lahti",
       "Asikkala"
+    ],
+    "serviceGroups": [
+      "living"
     ]
   },
   {
@@ -159,6 +177,9 @@ window.msCaravanServices=[
     "cities": [
       "Lahti",
       "Asikkala"
+    ],
+    "serviceGroups": [
+      "living"
     ]
   },
   {
@@ -180,6 +201,9 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "cities": [
       "Pudasjärvi"
+    ],
+    "serviceGroups": [
+      "auto"
     ]
   },
   {
@@ -201,6 +225,9 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "cities": [
       "Pudasjärvi"
+    ],
+    "serviceGroups": [
+      "living"
     ]
   },
   {
@@ -222,6 +249,9 @@ window.msCaravanServices=[
     "coordinateApprox": false,
     "cities": [
       "Pudasjärvi"
+    ],
+    "serviceGroups": [
+      "living"
     ]
   },
   {
@@ -247,6 +277,9 @@ window.msCaravanServices=[
     "cities": [
       "Ranua",
       "Pudasjärvi"
+    ],
+    "serviceGroups": [
+      "auto"
     ]
   },
   {
@@ -272,6 +305,9 @@ window.msCaravanServices=[
     "cities": [
       "Oulu",
       "Pudasjärvi"
+    ],
+    "serviceGroups": [
+      "auto"
     ]
   },
   {
@@ -297,6 +333,9 @@ window.msCaravanServices=[
     "cities": [
       "Oulu",
       "Pudasjärvi"
+    ],
+    "serviceGroups": [
+      "living"
     ]
   },
   {
@@ -324,6 +363,10 @@ window.msCaravanServices=[
       "Kempele",
       "Pudasjärvi",
       "Oulu"
+    ],
+    "serviceGroups": [
+      "auto",
+      "living"
     ]
   },
   {
@@ -355,6 +398,9 @@ window.msCaravanServices=[
       "Luumäki",
       "Savitaipale",
       "Taipalsaari"
+    ],
+    "serviceGroups": [
+      "living"
     ]
   },
   {
@@ -386,6 +432,9 @@ window.msCaravanServices=[
       "Luumäki",
       "Savitaipale",
       "Taipalsaari"
+    ],
+    "serviceGroups": [
+      "auto"
     ]
   },
   {
@@ -417,7 +466,12 @@ window.msCaravanServices=[
       "Luumäki",
       "Savitaipale",
       "Taipalsaari"
-    ]
+    ],
+    "serviceGroups": [
+      "auto",
+      "living"
+    ],
+    "serviceScopeUnclear": true
   },
   {
     "name": "Hinauspalvelu 247",
@@ -448,7 +502,10 @@ window.msCaravanServices=[
       "Taipalsaari",
       "Ruokolahti"
     ],
-    "emergency24h": true
+    "emergency24h": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Kaasupullon vaihto – Gigantti Lappeenranta",
@@ -464,7 +521,10 @@ window.msCaravanServices=[
     "url": "https://www.gigantti.fi/magazine/grillit/nestekaasut-gigantista",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gigantti%20Lappeenranta%20Myll%C3%A4rinkatu%2012",
     "checked": "2027-01-02",
-    "townpage": "lappeenranta.html"
+    "townpage": "lappeenranta.html",
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "REDGO – hinaus ja tiepalvelu",
@@ -476,7 +536,10 @@ window.msCaravanServices=[
     "phone": "09 374 77 113",
     "website": "https://www.redgo.fi/palvelut/tiepalvelu",
     "url": "https://www.redgo.fi/palvelut/tiepalvelu",
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Päijät-Hämeen Caravan",
@@ -506,7 +569,10 @@ window.msCaravanServices=[
     "lon": 25.6370855,
     "lat": 60.9371149,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "AutoVirtanen",
@@ -534,7 +600,10 @@ window.msCaravanServices=[
     "lon": 25.9632709,
     "lat": 61.1320794,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Autohuolto Express Service",
@@ -562,7 +631,10 @@ window.msCaravanServices=[
     "lon": 25.4127985,
     "lat": 60.9917698,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Lahden Hinauspalvelu – rengaspäivystys ja hinaus",
@@ -600,7 +672,10 @@ window.msCaravanServices=[
       "Sysmä"
     ],
     "serviceArea": true,
-    "emergency24h": true
+    "emergency24h": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Euromaster Heinola",
@@ -626,7 +701,10 @@ window.msCaravanServices=[
     "lon": 26.0491741,
     "lat": 61.2305333,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Vesalan Rengas – raskas kalusto",
@@ -652,7 +730,10 @@ window.msCaravanServices=[
     "lon": 25.4218591,
     "lat": 60.9859446,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Käkelän Auto ja Rengas",
@@ -678,7 +759,10 @@ window.msCaravanServices=[
     "lon": 25.7418899,
     "lat": 60.8020899,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Rengasralli – liikkuva rengaspalvelu",
@@ -695,7 +779,10 @@ window.msCaravanServices=[
     "cities": [
       "Lahti"
     ],
-    "serviceArea": true
+    "serviceArea": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Hinauspalvelut T. Antamaniemi",
@@ -715,7 +802,10 @@ window.msCaravanServices=[
     "lon": 25.8433287,
     "lat": 61.411301,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Autokorjaamo T ja P Lahti – rengaspalvelu",
@@ -731,6 +821,9 @@ window.msCaravanServices=[
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Autokorjaamo%20T%20ja%20P%20Lahti%20%E2%80%93%20rengaspalvelu%20Visankuja%202%2C%2019600%20Hartola",
     "cities": [
       "Hartola"
+    ],
+    "serviceGroups": [
+      "auto"
     ]
   },
   {
@@ -751,7 +844,10 @@ window.msCaravanServices=[
     "lon": 26.0167022,
     "lat": 61.5789518,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – SEO Sysmä",
@@ -771,7 +867,10 @@ window.msCaravanServices=[
     "lon": 25.6908267,
     "lat": 61.5042384,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Rämän Kuljetus – raskaan kaluston rengaspalvelu",
@@ -791,7 +890,10 @@ window.msCaravanServices=[
     "lon": 26.3172749,
     "lat": 60.8868543,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Nestekaasu – ABC Padasjoki",
@@ -811,7 +913,10 @@ window.msCaravanServices=[
     "lon": 25.2493513,
     "lat": 61.3439544,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – ABC Kausala",
@@ -831,7 +936,10 @@ window.msCaravanServices=[
     "lon": 26.3357453,
     "lat": 60.894283,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "AGA-nestekaasuautomaatti – Laune",
@@ -851,7 +959,10 @@ window.msCaravanServices=[
     "lon": 25.6575336,
     "lat": 60.965673,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Jari Engberg – rengasliike",
@@ -871,7 +982,10 @@ window.msCaravanServices=[
     "lon": 25.2534778,
     "lat": 61.349512,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Nestekaasu – Jari-Pekka Hartola",
@@ -891,7 +1005,10 @@ window.msCaravanServices=[
     "lon": 26.0085906,
     "lat": 61.5789934,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "AGA-nestekaasuautomaatti – Heinola",
@@ -911,7 +1028,10 @@ window.msCaravanServices=[
     "lon": 25.9957807,
     "lat": 61.1923207,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – Tokmanni Hollola",
@@ -931,7 +1051,10 @@ window.msCaravanServices=[
     "lon": 25.5353695,
     "lat": 60.9897075,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – Tokmanni Iitti",
@@ -951,7 +1074,10 @@ window.msCaravanServices=[
     "lon": 26.3368368,
     "lat": 60.8960884,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – Tokmanni Orimattila",
@@ -971,7 +1097,10 @@ window.msCaravanServices=[
     "lon": 25.7307842,
     "lat": 60.8122489,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – Tokmanni Sysmä",
@@ -991,7 +1120,10 @@ window.msCaravanServices=[
     "lon": 25.6791205,
     "lat": 61.5013217,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Vaden Autohuolto",
@@ -1011,7 +1143,10 @@ window.msCaravanServices=[
     "lon": 25.6558374,
     "lat": 60.9631845,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Euromaster Lahti",
@@ -1031,7 +1166,10 @@ window.msCaravanServices=[
     "lon": 25.6447905,
     "lat": 60.9539211,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Lapin Kumi Lahti – Rengastoppi",
@@ -1051,7 +1189,10 @@ window.msCaravanServices=[
     "lon": 25.6347197,
     "lat": 60.9392078,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Erolan Kumi",
@@ -1071,7 +1212,10 @@ window.msCaravanServices=[
     "lon": 25.6252792,
     "lat": 60.9780778,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Kumi- ja Lasihuolto",
@@ -1091,7 +1235,10 @@ window.msCaravanServices=[
     "lon": 25.7428394,
     "lat": 60.80255,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Vianor Lahti Laune",
@@ -1111,7 +1258,10 @@ window.msCaravanServices=[
     "lon": 25.6521477,
     "lat": 60.9515806,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "CMA Huoltokorjaamo – rengaspalvelu",
@@ -1131,7 +1281,10 @@ window.msCaravanServices=[
     "lon": 25.7729383,
     "lat": 60.9926183,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Myllys Yhtiöt",
@@ -1159,7 +1312,10 @@ window.msCaravanServices=[
     "lon": 28.8489879,
     "lat": 61.2322976,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Hinausautot Purhonen – Jeesaus",
@@ -1189,7 +1345,10 @@ window.msCaravanServices=[
       "Puumala"
     ],
     "serviceArea": true,
-    "emergency24h": true
+    "emergency24h": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "TMS-Huolto",
@@ -1219,7 +1378,10 @@ window.msCaravanServices=[
     "lon": 28.2572526,
     "lat": 61.0667151,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Vianor Lappeenranta",
@@ -1249,7 +1411,10 @@ window.msCaravanServices=[
     "lon": 28.1971619,
     "lat": 61.0432245,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "RengasCenter Lappeenranta",
@@ -1269,7 +1434,10 @@ window.msCaravanServices=[
     "lon": 28.2620575,
     "lat": 61.0606492,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Euromaster Imatra Vuoksenniska",
@@ -1297,7 +1465,10 @@ window.msCaravanServices=[
     "lon": 28.8375632,
     "lat": 61.223204,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Luumäen Rengaspalvelu / First Stop",
@@ -1317,7 +1488,10 @@ window.msCaravanServices=[
     "lon": 27.5757059,
     "lat": 60.9248281,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Koneurakointi Mutikainen",
@@ -1337,7 +1511,10 @@ window.msCaravanServices=[
     "lon": 29.3573979,
     "lat": 61.4240195,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Nestekaasu – Sale Kuukanniemi",
@@ -1357,7 +1534,10 @@ window.msCaravanServices=[
     "lon": 27.9563556,
     "lat": 61.0790141,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – S-market Taavetti",
@@ -1377,7 +1557,10 @@ window.msCaravanServices=[
     "lon": 27.5674187,
     "lat": 60.921977,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – Tokmanni Parikkala",
@@ -1397,7 +1580,10 @@ window.msCaravanServices=[
     "lon": 29.5040893,
     "lat": 61.5543192,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – K-Market Röksä",
@@ -1417,7 +1603,10 @@ window.msCaravanServices=[
     "lon": 29.6477314,
     "lat": 61.6674731,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – Maasälpä",
@@ -1437,7 +1626,10 @@ window.msCaravanServices=[
     "lon": 29.3726476,
     "lat": 61.4332946,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Hinaus Andersson",
@@ -1469,7 +1661,10 @@ window.msCaravanServices=[
       "Luumäki"
     ],
     "serviceArea": true,
-    "emergency24h": true
+    "emergency24h": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Hinauspalvelu Ihalainen",
@@ -1495,7 +1690,10 @@ window.msCaravanServices=[
       "Pyhtää"
     ],
     "serviceArea": true,
-    "emergency24h": true
+    "emergency24h": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Kotkan Caaraklinikka",
@@ -1521,7 +1719,10 @@ window.msCaravanServices=[
     "lon": 26.9686802,
     "lat": 60.5435727,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": true
+    "coordinateApprox": true,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Haminan Autokorjaamo",
@@ -1547,7 +1748,10 @@ window.msCaravanServices=[
     "lon": 27.1590253,
     "lat": 60.5754284,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Kouvolan Vaunu Paajanen",
@@ -1579,7 +1783,10 @@ window.msCaravanServices=[
     "lon": 26.6445039,
     "lat": 60.8623198,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Euromaster Kouvola",
@@ -1599,7 +1806,10 @@ window.msCaravanServices=[
     "lon": 26.6765347,
     "lat": 60.8674339,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Euromaster Kotka Hakamäki",
@@ -1625,7 +1835,10 @@ window.msCaravanServices=[
     "lon": 26.8508222,
     "lat": 60.4980147,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "auto"
+    ]
   },
   {
     "name": "Nestekaasuautomaatti – Torkkari",
@@ -1645,7 +1858,10 @@ window.msCaravanServices=[
     "lon": 26.7406234,
     "lat": 60.8742506,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – St1 Myllykoski",
@@ -1665,7 +1881,10 @@ window.msCaravanServices=[
     "lon": 26.7844787,
     "lat": 60.764981,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – ABC Valkeala",
@@ -1685,7 +1904,10 @@ window.msCaravanServices=[
     "lon": 26.799389,
     "lat": 60.9299248,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – Prisma Kotka",
@@ -1705,7 +1927,10 @@ window.msCaravanServices=[
     "lon": 26.869144,
     "lat": 60.501232,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – Tokmanni Hamina",
@@ -1731,7 +1956,10 @@ window.msCaravanServices=[
     "lon": 27.1908404,
     "lat": 60.5745185,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Nestekaasu – ABC Kippari",
@@ -1751,7 +1979,10 @@ window.msCaravanServices=[
     "lon": 27.1902192,
     "lat": 60.5661626,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   },
   {
     "name": "Kymen Sammutinhuolto – nestekaasu",
@@ -1771,7 +2002,10 @@ window.msCaravanServices=[
     "lon": 27.1820742,
     "lat": 60.5804938,
     "coordinate_source": "OpenStreetMap / Photon",
-    "coordinateApprox": false
+    "coordinateApprox": false,
+    "serviceGroups": [
+      "living"
+    ]
   }
 ];
 
