@@ -163,13 +163,13 @@
   national.addEventListener('ms-map-view-changed',scheduleLabels);
   document.getElementById('map-zoom-reset').addEventListener('click',clearPreview);
   if('ResizeObserver' in window)new ResizeObserver(scheduleLabels).observe(national);
-  function openPreview(){
+  function openPreview(event){
     if(!previewRegion)return;
     const name=previewRegion;
     returnLink=[...national.querySelectorAll('.ms-map-link')].find(el=>el.dataset.region===name);
     showMode('kartta',name);
     setAddress('kartta',name,true);
-    focusMap(heading,region);
+    focusMap(heading,region,event?.type==='click'&&event.detail===0&&!matchMedia('(pointer: coarse)').matches);
   }
   previewButton.addEventListener('click',openPreview);
 
@@ -209,8 +209,9 @@
     if(!name)document.getElementById('map-zoom-reset').click();
   }
 
-  function focusMap(element, section) {
-    element?.focus({ preventScroll: true });
+  function focusMap(element, section, keyboard = false) {
+    // Do not programmatically focus the heading after a touch; iOS can scroll/zoom to it.
+    if(keyboard)element?.focus({ preventScroll: true });
     if (section === region) {
       const safeTop = parseFloat(getComputedStyle(region).scrollMarginTop) || 0;
       window.scrollTo({ top: window.scrollY + region.getBoundingClientRect().top - safeTop, behavior: 'instant' });
@@ -291,21 +292,23 @@
     return event.ctrlKey || event.metaKey || event.shiftKey || event.altKey;
   }
 
+  function chooseRegion(name,event){
+    if(!maps[name])return;
+    if(previewRegion===name)openPreview(event);
+    else selectPreview(name);
+  }
+  finland.addEventListener('ms-map-tap',event=>chooseRegion(event.detail.name,event));
   finland.addEventListener('click', event => {
     const link=event.target.closest('[data-region]');
     if(!link||!maps[link.dataset.region]||modified(event))return;
     event.preventDefault();
-    if(previewRegion===link.dataset.region){
-      openPreview();
-    }else{
-      selectPreview(link.dataset.region);
-    }
+    chooseRegion(link.dataset.region,event);
   });
-  region.querySelector('.ph-back').addEventListener('click',()=>{
+  region.querySelector('.ph-back').addEventListener('click',event=>{
     showMode('kartta');
     document.getElementById('map-zoom-reset').click();
     setAddress('kartta','',false);
-    focusMap(returnLink||mapButton,panel);
+    focusMap(returnLink||mapButton,panel,event.detail===0&&!matchMedia('(pointer: coarse)').matches);
   });
   region.addEventListener('click',event=>{
     const control=event.target.closest('[data-town]');

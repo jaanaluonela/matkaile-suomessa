@@ -92,9 +92,13 @@ body.maakunnat383 #ms375-main h1{color:#123e34}
 body.maakunnat383 #ms375-main>.breadcrumb{margin-top:8px}
 @media(max-width:899px){body.maakunnat383 #regions-list{gap:12px!important}body.maakunnat383 #regions-list .ms-region-direct,body.maakunnat383 #regions-list .region-card summary{min-height:70px!important;background:white!important;border-radius:15px!important}}
 </style><script defer src="kuntakartat-2026.js?v=1"></script>
-<script defer src="kuntakartta.js?v=6-map-preview"></script>
+<script defer src="kuntakartta.js?v=7-touch"></script>
 <link rel="stylesheet" href="vuokraopas-v1.css?v=20261231"><script defer src="vuokraopas-v1.js?v=20261231"></script><link rel="stylesheet" href="maakunnat-vaakunat-v1.css?v=2"><style>.ms451-map .ms-map-link{cursor:pointer}.ms451-map .ms-map-link:active .region{filter:brightness(.82)}@media(max-width:899px){.map-panel .map-content{padding-left:0!important;padding-right:0!important}.ms451-map .ms451-label{font-size:15px;stroke-width:2.5px}}</style><style id="ms-map-zoom-v2">
-#map-slot{min-width:0}
+#map-slot{min-width:0;max-width:100%}
+body.maakunnat383,.map-content,.map-zoom-tools,.ph-map{touch-action:manipulation}
+#map-slot button,.ph-map button,.ph-map a,.ms-region-preview button{touch-action:manipulation}
+.ph-map,.ph-map svg{max-width:100%;min-width:0}
+.ph-map .ph-actions{flex-wrap:wrap}
 #map-slot .ms451-map{display:block;width:100%;height:auto;max-height:none;overflow:hidden;margin:6px auto 0;aspect-ratio:510/845;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 #map-slot .ms451-map.is-zoomed{touch-action:none;cursor:grab}
 #map-slot .ms451-map.is-dragging{cursor:grabbing}
@@ -146,26 +150,42 @@ body.maakunnat383 #ms375-main>.breadcrumb{margin-top:8px}
  reset.addEventListener('click',()=>{zoom=1;x=original.x;y=original.y;draw();});
  function touchInfo(t){const a=t[0],b=t[1];return b?{x:(a.clientX+b.clientX)/2,y:(a.clientY+b.clientY)/2,d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}:{x:a.clientX,y:a.clientY,d:0};}
  svg.addEventListener('touchstart',e=>{
-  if(e.touches.length>2)return;
-  gesture={...touchInfo(e.touches),count:e.touches.length,moved:e.touches.length===2};
-  if(e.touches.length===2){e.preventDefault();blockClickUntil=Date.now()+500;}
+  if(e.touches.length>2){gesture=null;blockClickUntil=Date.now()+500;if(e.cancelable)e.preventDefault();return;}
+  gesture={...touchInfo(e.touches),count:e.touches.length,moved:e.touches.length===2,target:e.target.closest('[data-region]')?.dataset.region};
+  if(e.touches.length===2){if(e.cancelable)e.preventDefault();blockClickUntil=Date.now()+500;}
  },{passive:false});
  svg.addEventListener('touchmove',e=>{
   if(!gesture||e.touches.length>2||!e.touches.length)return;
   const p=touchInfo(e.touches),old=gesture;
   if(e.touches.length===2&&old.count===2&&old.d>0){
    e.preventDefault();setZoom(zoom*p.d/old.d,relative(p.x,p.y),relative(old.x,old.y));gesture={...p,count:2,moved:true};
-  }else if(e.touches.length===1&&old.count===1&&zoom>1.001){
-   if(!old.moved&&Math.hypot(p.x-old.x,p.y-old.y)<5)return;
-   e.preventDefault();pan(p.x-old.x,p.y-old.y);gesture={...p,count:1,moved:true};
+  }else if(e.touches.length===1&&old.count===1){
+   if(!old.moved&&Math.hypot(p.x-old.x,p.y-old.y)<7)return;
+   if(zoom>1.001){if(e.cancelable)e.preventDefault();pan(p.x-old.x,p.y-old.y);}
+   gesture={...p,count:1,moved:true};
   }
  },{passive:false});
  function endTouch(e){
-  if(gesture?.moved){blockClickUntil=Date.now()+400;if(e.cancelable)e.preventDefault();}
+  const previous=gesture;
+  if(previous?.moved){
+   blockClickUntil=Date.now()+400;
+   if(e.cancelable&&zoom>1.001)e.preventDefault();
+  }else if(previous?.count===1&&!e.touches.length){
+   // A real tap is handled by the map, never as Safari's native double-tap page zoom.
+   const touch=e.changedTouches[0];
+   const isTap=touch&&Math.hypot(touch.clientX-previous.x,touch.clientY-previous.y)<7;
+   if(isTap){
+    if(e.cancelable)e.preventDefault();
+    blockClickUntil=Date.now()+450;
+    if(previous.target)svg.dispatchEvent(new CustomEvent('ms-map-tap',{bubbles:true,detail:{name:previous.target}}));
+   }
+  }
   gesture=e.touches.length?{...touchInfo(e.touches),count:e.touches.length,moved:true}:null;
  }
  svg.addEventListener('touchend',endTouch,{passive:false});
  svg.addEventListener('touchcancel',()=>{gesture=null;blockClickUntil=Date.now()+400;});
+ // Safari also emits gesture events for native page pinch. Only the map owns its pinch.
+ for(const type of ['gesturestart','gesturechange','gestureend'])svg.addEventListener(type,e=>{if(e.cancelable)e.preventDefault();},{passive:false});
  svg.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'||e.button!==0||zoom<=1.001)return;mouse={x:e.clientX,y:e.clientY,id:e.pointerId,moved:false};});
  svg.addEventListener('pointermove',e=>{
   if(!mouse||e.pointerId!==mouse.id)return;
