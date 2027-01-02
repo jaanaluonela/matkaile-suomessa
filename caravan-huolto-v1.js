@@ -204,7 +204,8 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "ma–pe 8–17"
   },
   {
     "name": "Nestekaasu – Kuljetuspudas",
@@ -228,14 +229,15 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "ma–to 9–15.30, pe 9–14"
   },
   {
     "name": "Nestekaasu – Tokmanni Pudasjärvi",
     "city": "Pudasjärvi",
     "region": "Pohjois-Pohjanmaa",
     "address": "Pietarilantie 48, 93100 Pudasjärvi",
-    "description": "Nestekaasumyynti. Tarkista pullotyyppi ja saatavuus.",
+    "description": "Nestekaasumyynti. Tarkista pullotyyppi ja saatavuus. Puhelin on keskitetty asiakaspalvelu.",
     "phone": "0200 472 01",
     "website": "https://www.tokmanni.fi/store/tokmanni-pudasjarvi",
     "townpage": "pudasjarvi.html",
@@ -252,7 +254,8 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "ma–pe 8–19, la 8–18, su 10–18"
   },
   {
     "name": "Hinauspalvelu Juha Juutinen",
@@ -296,14 +299,14 @@ window.msCaravanServices=[
     "address": "Välirinne 8, 90940 Jääli",
     "description": "Matkailuautojen moottori- ja alustakorjauksia. Varmista auton koko ja paino.",
     "phone": "0400 3000 92",
-    "website": "https://www.jaalinpikahuolto.fi/autokorjaamopalvelu/",
+    "website": "https://www.jaalinpikahuolto.fi/yhteydenotto/",
     "townpage": "oulu.html",
     "also": [
       "Pudasjärvi"
     ],
     "checked": "2027-01-02",
     "type": "caravan",
-    "url": "https://www.jaalinpikahuolto.fi/autokorjaamopalvelu/",
+    "url": "https://www.jaalinpikahuolto.fi/yhteydenotto/",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=J%C3%A4%C3%A4lin%20Pikahuolto%20V%C3%A4lirinne%208%2C%2090940%20J%C3%A4%C3%A4li",
     "lat": 65.0681741,
     "lon": 25.6458285,
@@ -315,14 +318,15 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "auto"
-    ]
+    ],
+    "openingHours": "ma–pe 8–17"
   },
   {
     "name": "Oulun Caravanhuolto",
     "city": "Oulu",
     "region": "Pohjois-Pohjanmaa",
     "address": "Myyntimiehenkuja 12, 90410 Oulu",
-    "description": "Matkailuautojen ja vaunujen asunto-osan korjaukset, jääkaappi, lämmitys, kaasu, sähkö ja vesi. Tarkista aukiolo ja varaa aika.",
+    "description": "Asunto-osan huolto, jääkaapit, lämmitys, kaasu, sähkö ja vesi. Varaosat ja tarvikkeet. Kesäkaudella 1.5.–30.9. ei puhelinneuvontaa.",
     "phone": "0400 906 265",
     "website": "https://www.ouluncaravanhuolto.fi/huolto/",
     "townpage": "oulu.html",
@@ -343,7 +347,8 @@ window.msCaravanServices=[
     ],
     "serviceGroups": [
       "living"
-    ]
+    ],
+    "openingHours": "ma–to 9–16.30, pe 9–14"
   },
   {
     "name": "Arctic Caravan Service",
@@ -374,7 +379,8 @@ window.msCaravanServices=[
     "serviceGroups": [
       "auto",
       "living"
-    ]
+    ],
+    "openingHours": "ma–pe 8–16, muulloin sopimuksesta"
   },
   {
     "name": "Caravan Lappeenranta",
@@ -3144,6 +3150,1154 @@ window.msCaravanServices=[
       [
         65.85,
         24.15
+      ]
+    ]
+  },
+  {
+    "name": "Vianor Haapajärvi",
+    "city": "Haapajärvi",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kauppakatu 45, 85800 Haapajärvi",
+    "phone": "010 4013890",
+    "openingHours": "ma–pe 08:00–17:00",
+    "url": "https://myyntipisteet.linde-gas.fi/haapaj%C3%A4rvi/kauppakatu-45/linden-palvelupiste-vianor-oy",
+    "website": "https://vianor.fi/palvelupisteet/vianor-haapajarvi/",
+    "description": "Rengaspalvelut ja nestekaasumyynti. Varmista matkailuauton koko tai sopivan kaasupullon saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Haapajärvi"
+    ],
+    "serviceGroups": [
+      "auto",
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kauppakatu%2045%2C%2085800%20Haapaj%C3%A4rvi",
+    "lat": 63.75,
+    "lon": 25.32,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Laaksojen Rauta Oy",
+    "city": "Haapavesi",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Laitakalliontie 2, 86600 Haapavesi",
+    "phone": "020 7280080",
+    "openingHours": "ma–pe 08:00–18:00, la 09:00–14:00",
+    "url": "https://myyntipisteet.linde-gas.fi/haapavesi/laitakalliontie-2/linden-palvelupiste-laaksojen-rauta-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/haapavesi/laitakalliontie-2/linden-palvelupiste-laaksojen-rauta-oy",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Haapavesi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Laitakalliontie%202%2C%2086600%20Haapavesi",
+    "lat": 64.14,
+    "lon": 25.37,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Sale Hailuoto",
+    "city": "Hailuoto",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Luovontie 136, 90480 Hailuoto",
+    "phone": "044 7884744",
+    "openingHours": "ma–pe 08:00–21:00, la 08:00–21:00, su 09:00–19:00",
+    "url": "https://www.s-kaupat.fi/myymala/sale-hailuoto/502139330",
+    "website": "https://www.s-kaupat.fi/myymala/sale-hailuoto/502139330",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Hailuoto"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Luovontie%20136%2C%2090480%20Hailuoto",
+    "lat": 65.01,
+    "lon": 24.71,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – S-market Ii",
+    "city": "Ii",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kisatie 2, 91100 Ii",
+    "phone": "044 7886182",
+    "openingHours": "ma–pe 07:00–22:00, la 07:00–22:00, su 09:00–22:00",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-ii/503138661",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-ii/503138661",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ii"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kisatie%202%2C%2091100%20Ii",
+    "lat": 65.32,
+    "lon": 25.37,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Vianor Kalajoki",
+    "city": "Kalajoki",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Vierivainiontie 7, 85100 Kalajoki",
+    "phone": "010 4013860",
+    "openingHours": "ma–pe 08:00–17:00",
+    "url": "https://myyntipisteet.linde-gas.fi/kalajoki/vierivainiontie-7/linden-palvelupiste-vianor-oy-kalajoki",
+    "website": "https://vianor.fi/palvelupisteet/vianor-kalajoki/",
+    "description": "Rengaspalvelut ja nestekaasumyynti. Varmista matkailuauton koko tai sopivan kaasupullon saatavuus. Rengasrikosta voi soittaa myös sulkemisajan jälkeen.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kalajoki"
+    ],
+    "serviceGroups": [
+      "auto",
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vierivainiontie%207%2C%2085100%20Kalajoki",
+    "lat": 64.26,
+    "lon": 23.95,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – S-market Zeniitti",
+    "city": "Kempele",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Huilaajanpolku 2, 90450 Kempele",
+    "phone": "044 7885694",
+    "openingHours": "ma–pe 06:30–22:00, la 08:00–22:00, su 08:00–22:00",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-zeniitti/726728751",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-zeniitti/726728751",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kempele"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Huilaajanpolku%202%2C%2090450%20Kempele",
+    "lat": 64.91,
+    "lon": 25.51,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Wetteri Auto Oy",
+    "city": "Kuusamo",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kitkantie 83, 93600 Kuusamo",
+    "phone": "020 7788521",
+    "openingHours": "ma–pe 07:30–16:00",
+    "url": "https://myyntipisteet.linde-gas.fi/kuusamo/kitkantie-83/linden-palvelupiste-wetteri-auto-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/kuusamo/kitkantie-83/linden-palvelupiste-wetteri-auto-oy",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kuusamo"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kitkantie%2083%2C%2093600%20Kuusamo",
+    "lat": 65.96,
+    "lon": 29.19,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Laaksojen Rauta Oy",
+    "city": "Kärsämäki",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Keskuskatu 8, 86710 Kärsämäki",
+    "phone": "020 7280085",
+    "openingHours": "ma–pe 08:30–17:00, la 08:30–13:00",
+    "url": "https://myyntipisteet.linde-gas.fi/k%C3%A4rs%C3%A4m%C3%A4ki/keskuskatu-8/linden-palvelupiste-laaksojen-rauta-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/k%C3%A4rs%C3%A4m%C3%A4ki/keskuskatu-8/linden-palvelupiste-laaksojen-rauta-oy",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kärsämäki"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Keskuskatu%208%2C%2086710%20K%C3%A4rs%C3%A4m%C3%A4ki",
+    "lat": 63.98,
+    "lon": 25.76,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – ABC Tupos Liminka",
+    "city": "Liminka",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Tuposkorva 1, 91910 Tupos",
+    "phone": "044 7884820",
+    "openingHours": "24 h",
+    "url": "https://www.s-kaupat.fi/myymala/abc-tupos-liminka/584204176",
+    "website": "https://www.s-kaupat.fi/myymala/abc-tupos-liminka/584204176",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Liminka"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tuposkorva%201%2C%2091910%20Tupos",
+    "lat": 64.85,
+    "lon": 25.51,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Sale Lumijoki",
+    "city": "Lumijoki",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Lumijoentie, 91980 Lumijoki",
+    "phone": "044 7884767",
+    "openingHours": "ma–pe 07:00–21:00, la 07:00–21:00, su 09:00–21:00",
+    "url": "https://www.s-kaupat.fi/myymala/sale-lumijoki/502133366",
+    "website": "https://www.s-kaupat.fi/myymala/sale-lumijoki/502133366",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Lumijoki"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lumijoentie%2C%2091980%20Lumijoki",
+    "lat": 64.84,
+    "lon": 25.19,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Peman Oy",
+    "city": "Muhos",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kummuntie 2, 91500 Muhos",
+    "phone": "020 7350150",
+    "openingHours": "ma–pe 09:00–17:00, la 09:00–14:00",
+    "url": "https://myyntipisteet.linde-gas.fi/muhos/kummuntie-2/linden-palvelupiste-peman-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/muhos/kummuntie-2/linden-palvelupiste-peman-oy",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Muhos"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kummuntie%202%2C%2091500%20Muhos",
+    "lat": 64.81,
+    "lon": 25.99,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Nivalan Konevaruste Oy",
+    "city": "Nivala",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Tiiliniityntie 1, 85500 Nivala",
+    "phone": "08 442111",
+    "openingHours": "ma–pe 08:00–17:00, la 09:00–14:00",
+    "url": "https://myyntipisteet.linde-gas.fi/nivala/tiiliniityntie-1/linden-palvelupiste-nivalan-konevaruste-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/nivala/tiiliniityntie-1/linden-palvelupiste-nivalan-konevaruste-oy",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Nivala"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tiiliniityntie%201%2C%2085500%20Nivala",
+    "lat": 63.93,
+    "lon": 24.96,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Konemyynti Pekka Saari Oy",
+    "city": "Oulainen",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Koskelankatu 2, 86300 Oulainen",
+    "phone": "050 3624540",
+    "openingHours": "ma–pe 08:00–18:00, la 08:00–15:00, su 12:00–16:00",
+    "url": "https://myyntipisteet.linde-gas.fi/oulainen/koskelankatu-2/linden-palvelupiste-konemyynti-pekka-saari-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/oulainen/koskelankatu-2/linden-palvelupiste-konemyynti-pekka-saari-oy",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Oulainen"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Koskelankatu%202%2C%2086300%20Oulainen",
+    "lat": 64.27,
+    "lon": 24.81,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – AGA Nestekaasuautomaatti K-Citymarket Oulu Kaakkuri",
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Metsokankaantie 5, 90430 Oulu",
+    "phone": "010 2422000",
+    "openingHours": "24 h",
+    "url": "https://myyntipisteet.linde-gas.fi/oulu/metsokankaantie-5/aga-nestekaasuautomaatti-k-citymarket-oulu-kaakkuri",
+    "website": "https://myyntipisteet.linde-gas.fi/oulu/metsokankaantie-5/aga-nestekaasuautomaatti-k-citymarket-oulu-kaakkuri",
+    "description": "Kaasupullon vaihto automaatissa. 5 ja 10 kg:n komposiittipullot, painoventtiili.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Oulu"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Metsokankaantie%205%2C%2090430%20Oulu",
+    "lat": 65.01,
+    "lon": 25.47,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – S-market Pudasjärvi",
+    "city": "Pudasjärvi",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kauppatie 8, 93100 Pudasjärvi",
+    "phone": "044 7885640",
+    "openingHours": "ma–pe 07:00–21:00, la 07:00–21:00, su 10:00–21:00",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-pudasjarvi/502142003",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-pudasjarvi/502142003",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Pudasjärvi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kauppatie%208%2C%2093100%20Pudasj%C3%A4rvi",
+    "lat": 65.36,
+    "lon": 27,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – S-market Pyhäjoki",
+    "city": "Pyhäjoki",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kokkolantie 53, 86100 Pyhäjoki",
+    "phone": "044 7884955",
+    "openingHours": "ma–pe 07:00–22:00, la 07:00–22:00, su 09:00–22:00",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-pyhajoki/725903167",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-pyhajoki/725903167",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Pyhäjoki"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kokkolantie%2053%2C%2086100%20Pyh%C3%A4joki",
+    "lat": 64.46,
+    "lon": 24.26,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – ABC Pyhäjärvi",
+    "city": "Pyhäjärvi",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Liiketie 2, 86800 Pyhäsalmi",
+    "phone": "050 3495318",
+    "openingHours": "ma–pe 06:00–22:00, la 06:00–22:00, su 08:00–22:00",
+    "url": "https://www.s-kaupat.fi/myymala/abc-pyhajarvi/649125549",
+    "website": "https://www.s-kaupat.fi/myymala/abc-pyhajarvi/649125549",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Pyhäjärvi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Liiketie%202%2C%2086800%20Pyh%C3%A4salmi",
+    "lat": 63.68,
+    "lon": 25.98,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Sale Pyhäntä",
+    "city": "Pyhäntä",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kairantie 5, 92930 Pyhäntä",
+    "phone": "044 7885636",
+    "openingHours": "ma–pe 07:00–21:00, la 07:00–21:00, su 09:00–21:00",
+    "url": "https://www.s-kaupat.fi/myymala/sale-pyhanta/726014022",
+    "website": "https://www.s-kaupat.fi/myymala/sale-pyhanta/726014022",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Pyhäntä"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kairantie%205%2C%2092930%20Pyh%C3%A4nt%C3%A4",
+    "lat": 64.1,
+    "lon": 26.33,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Ouluntien Autohuolto – Vianor Raahe",
+    "city": "Raahe",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kesäläntulli 2, 92130 Raahe",
+    "phone": "044 3223776",
+    "openingHours": "ma–pe 07:00–17:00, la 09:00–14:00",
+    "url": "https://myyntipisteet.linde-gas.fi/raahe/kes%C3%A4l%C3%A4ntulli-2/linden-palvelupiste-ouluntien-autohuolto-oy",
+    "website": "https://vianor.fi/palvelupisteet/vianor-raahe-partner/",
+    "description": "Rengaspalvelut ja nestekaasumyynti. Varmista matkailuauton koko tai sopivan kaasupullon saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Raahe"
+    ],
+    "serviceGroups": [
+      "auto",
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kes%C3%A4l%C3%A4ntulli%202%2C%2092130%20Raahe",
+    "lat": 64.68,
+    "lon": 24.48,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – S-market Reisjärvi",
+    "city": "Reisjärvi",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Reisjärventie 17, 85900 Reisjärvi",
+    "phone": "020 7807731",
+    "openingHours": "ma–pe 07:00–21:00, la 07:00–21:00, su 11:00–19:00",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-reisjarvi/502086267",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-reisjarvi/502086267",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Reisjärvi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Reisj%C3%A4rventie%2017%2C%2085900%20Reisj%C3%A4rvi",
+    "lat": 63.61,
+    "lon": 24.9,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Sale Ruukki",
+    "city": "Siikajoki",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Siikasavontie 9, 92400 Ruukki",
+    "phone": "044 7884970",
+    "openingHours": "ma–pe 07:00–21:00, la 07:00–21:00, su 09:00–21:00",
+    "url": "https://www.s-kaupat.fi/myymala/sale-ruukki/726014023",
+    "website": "https://www.s-kaupat.fi/myymala/sale-ruukki/726014023",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Siikajoki"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Siikasavontie%209%2C%2092400%20Ruukki",
+    "lat": 64.66,
+    "lon": 25.09,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – S-market Pulkkila",
+    "city": "Siikalatva",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Pulkkilantie 2, 92600 Pulkkila",
+    "phone": "044 7886545",
+    "openingHours": "ma–pe 06:00–22:00, la 06:00–22:00, su 08:00–22:00",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-pulkkila/726638045",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-pulkkila/726638045",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Siikalatva"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pulkkilantie%202%2C%2092600%20Pulkkila",
+    "lat": 64.27,
+    "lon": 25.86,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – S-market Joki-Jussi",
+    "city": "Taivalkoski",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kauppatie 11, 93400 Taivalkoski",
+    "phone": "010 7633263",
+    "openingHours": "ma–pe 07:00–21:00, la 07:00–21:00, su 10:00–21:00",
+    "url": "https://www.s-kaupat.fi/myymala/s-market-joki-jussi/512034604",
+    "website": "https://www.s-kaupat.fi/myymala/s-market-joki-jussi/512034604",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Taivalkoski"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kauppatie%2011%2C%2093400%20Taivalkoski",
+    "lat": 65.58,
+    "lon": 28.24,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Sale Utajärvi",
+    "city": "Utajärvi",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Koulutie 7, 91600 Utajärvi",
+    "phone": "044 7886166",
+    "openingHours": "ma–pe 07:00–21:00, la 07:00–21:00, su 10:00–20:00",
+    "url": "https://www.s-kaupat.fi/myymala/sale-utajarvi/512040254",
+    "website": "https://www.s-kaupat.fi/myymala/sale-utajarvi/512040254",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Utajärvi"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Koulutie%207%2C%2091600%20Utaj%C3%A4rvi",
+    "lat": 64.76,
+    "lon": 26.42,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – ABC Vaala",
+    "city": "Vaala",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Vaalantie 285, 91700 Vaala",
+    "phone": "044 7884874",
+    "openingHours": "ma–pe 06:00–22:00, la 08:00–22:00, su 08:00–22:00",
+    "url": "https://www.s-kaupat.fi/myymala/abc-vaala/513624742",
+    "website": "https://www.s-kaupat.fi/myymala/abc-vaala/513624742",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Vaala"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vaalantie%20285%2C%2091700%20Vaala",
+    "lat": 64.56,
+    "lon": 26.84,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Nestekaasu – Ojan Rauta Oy",
+    "city": "Ylivieska",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Ruutihaantie 5, 84100 Ylivieska",
+    "phone": "044 7997370",
+    "openingHours": "ma–pe 09:00–17:00",
+    "url": "https://myyntipisteet.linde-gas.fi/ylivieska/ruutihaantie-5/linden-palvelupiste-ojan-rauta-oy",
+    "website": "https://myyntipisteet.linde-gas.fi/ylivieska/ruutihaantie-5/linden-palvelupiste-ojan-rauta-oy",
+    "description": "Nestekaasumyynti. Varmista pullotyyppi ja saatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ylivieska"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ruutihaantie%205%2C%2084100%20Ylivieska",
+    "lat": 64.07,
+    "lon": 24.54,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Vianor Kuusamo",
+    "city": "Kuusamo",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Huoparintie 8, 93600 Kuusamo",
+    "phone": "020 762 4150",
+    "openingHours": "ma–pe 8–16",
+    "url": "https://vianor.fi/palvelupisteet/vianor-kuusamo-partner/",
+    "website": "https://vianor.fi/palvelupisteet/vianor-kuusamo-partner/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista matkailuauton koko ja renkaiden saatavuus. Ajanvaraus puhelimitse.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kuusamo"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Huoparintie%208%2C%2093600%20Kuusamo",
+    "lat": 65.96,
+    "lon": 29.19,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Lapin Kumi Ylivieska",
+    "city": "Ylivieska",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Savarinväylä 9, 84100 Ylivieska",
+    "phone": "040 122 5433",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://lapinkumi.fi/ylivieska/",
+    "website": "https://lapinkumi.fi/ylivieska/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista matkailuauton koko ja renkaiden saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ylivieska"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Savarinv%C3%A4yl%C3%A4%209%2C%2084100%20Ylivieska",
+    "lat": 64.07,
+    "lon": 24.54,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Lapin Kumi Oulu – Limingantulli",
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Alasintie 6, 90400 Oulu",
+    "phone": "040 122 5322",
+    "openingHours": "ma–pe 8–17",
+    "url": "https://lapinkumi.fi/limingantulli/",
+    "website": "https://lapinkumi.fi/limingantulli/",
+    "description": "Rengasmyynti ja rengastyöt. Varmista matkailuauton koko ja renkaiden saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Oulu"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alasintie%206%2C%2090400%20Oulu",
+    "lat": 65.01,
+    "lon": 25.47,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Askon Auto",
+    "city": "Sievi",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Metsätie 14, 85340 Sievi",
+    "phone": "045 841 3350",
+    "openingHours": "arkisin 8–17",
+    "url": "https://www.askonauto.fi/rengaspalvelut",
+    "website": "https://www.askonauto.fi/rengaspalvelut",
+    "description": "Rengasmyynti ja rengastyöt. Varmista matkailuauton koko ja renkaiden saatavuus.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Sievi"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mets%C3%A4tie%2014%2C%2085340%20Sievi",
+    "lat": 63.91,
+    "lon": 24.52,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Vieskan Caravanhuolto",
+    "city": "Ylivieska",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Jokiniittytie 35, 84540 Ylivieska",
+    "phone": "050 383 4455",
+    "openingHours": "ma–pe 9–17",
+    "url": "https://vieskancaravanhuolto.fi/yhteystiedot/",
+    "website": "https://vieskancaravanhuolto.fi/yhteystiedot/",
+    "description": "Matkailuautojen ja vaunujen huolto, varaosat ja tarvikemyymälä. Huoltoneuvontaa ei anneta puhelimitse 1.4.–30.9.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ylivieska"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jokiniittytie%2035%2C%2084540%20Ylivieska",
+    "lat": 64.07,
+    "lon": 24.54,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "ProCaravan Ylivieska – huolto",
+    "city": "Ylivieska",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Korjaamontie 18, 84100 Ylivieska",
+    "phone": "020 728 9223",
+    "openingHours": "ma–pe 9–17",
+    "url": "https://www.procaravan.fi/sivut/yhteystiedot/ylivieska",
+    "website": "https://www.procaravan.fi/sivut/yhteystiedot/ylivieska",
+    "description": "Matkailuajoneuvojen huolto ja varustelu. Huolto sijaitsee eri osoitteessa kuin ajoneuvomyynti.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ylivieska"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Korjaamontie%2018%2C%2084100%20Ylivieska",
+    "lat": 64.07,
+    "lon": 24.54,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Caravanpalvelu Caraven",
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Konetie 19 D 1, 90620 Oulu",
+    "phone": "045 107 0500",
+    "openingHours": "ma–to 8.30–16, pe 8.30–15",
+    "url": "https://www.caraven.fi/yhteystiedot/",
+    "website": "https://www.caraven.fi/yhteystiedot/",
+    "description": "Karavaanihuolto, tarvikkeet ja varaosat. Soita ennen käyntiä, sillä henkilökunta voi olla asiakaskäynnillä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Oulu"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Konetie%2019%20D%201%2C%2090620%20Oulu",
+    "lat": 65.01,
+    "lon": 25.47,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Puuilo Oulu Rusko",
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Graniittitie 1, 90620 Oulu",
+    "phone": "040 351 6710",
+    "openingHours": "ma–pe 8–20, la 9–18, su 10–18",
+    "url": "https://www.puuilo.fi/oulu-rusko",
+    "website": "https://www.puuilo.fi/autotarvikkeet/caravan-tarvikkeet/kemiallinen-wc-ja-wc-kemikaalit",
+    "description": "Ketjun valikoimassa on WC-kemikaaleja ja karavaanitarvikkeita. Tarkista myymäläsaatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Oulu"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Graniittitie%201%2C%2090620%20Oulu",
+    "lat": 65.01,
+    "lon": 25.47,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Puuilo Raahe",
+    "city": "Raahe",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "Kamutantie 22, 92140 Raahe",
+    "phone": "050 410 0119",
+    "openingHours": "ma–pe 8–20, la 9–18, su 10–18",
+    "url": "https://www.puuilo.fi/raahe",
+    "website": "https://www.puuilo.fi/autotarvikkeet/caravan-tarvikkeet/kemiallinen-wc-ja-wc-kemikaalit",
+    "description": "Ketjun valikoimassa on WC-kemikaaleja ja karavaanitarvikkeita. Tarkista myymäläsaatavuus ennen käyntiä.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Raahe"
+    ],
+    "serviceGroups": [
+      "living"
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kamutantie%2022%2C%2092140%20Raahe",
+    "lat": 64.68,
+    "lon": 24.48,
+    "coordinateApprox": true,
+    "localityOnly": true,
+    "coordinate_source": "Paikkakunnan suuntaa antava sijainti"
+  },
+  {
+    "name": "Oulu Hinaus",
+    "city": "Oulu",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "",
+    "phone": "0400 388 908",
+    "openingHours": "24 h",
+    "url": "https://ouluhinaus.fi/hinaus/",
+    "website": "https://ouluhinaus.fi/hinaus/",
+    "description": "Matkailuautojen hinaus ja tiepalvelu Oulun seudulla, Vaalassa ja Pudasjärvellä. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Oulu",
+      "Kempele",
+      "Liminka",
+      "Ii",
+      "Hailuoto",
+      "Tyrnävä",
+      "Muhos",
+      "Lumijoki",
+      "Pudasjärvi",
+      "Utajärvi",
+      "Vaala",
+      "Siikalatva"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Kempele",
+      "Liminka",
+      "Ii",
+      "Hailuoto",
+      "Tyrnävä",
+      "Muhos",
+      "Lumijoki",
+      "Pudasjärvi",
+      "Utajärvi",
+      "Vaala",
+      "Siikalatva"
+    ],
+    "areaLabel": "Oulun seutu ja lähikunnat",
+    "areaPoints": [
+      [
+        65.01,
+        25.47
+      ],
+      [
+        64.91,
+        25.51
+      ],
+      [
+        64.81,
+        25.42
+      ],
+      [
+        65.32,
+        25.37
+      ],
+      [
+        65.01,
+        24.71
+      ],
+      [
+        64.76,
+        25.65
+      ],
+      [
+        64.81,
+        25.99
+      ],
+      [
+        64.84,
+        25.19
+      ],
+      [
+        65.36,
+        27
+      ],
+      [
+        64.76,
+        26.42
+      ],
+      [
+        64.56,
+        26.84
+      ],
+      [
+        64.27,
+        25.86
+      ]
+    ]
+  },
+  {
+    "name": "Hinauskeskus Pohjanmaa",
+    "city": "Ylivieska",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "",
+    "phone": "0500 280 482",
+    "openingHours": "24 h",
+    "url": "https://www.hinauskeskuspohjanmaa.fi/",
+    "website": "https://www.hinauskeskuspohjanmaa.fi/",
+    "description": "Hinaus ja tiepalvelu Raahen, Kalajoen ja Ylivieskan seuduilla sekä maakunnan eteläosassa. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Ylivieska",
+      "Alavieska",
+      "Haapajärvi",
+      "Haapavesi",
+      "Kalajoki",
+      "Kärsämäki",
+      "Liminka",
+      "Merijärvi",
+      "Nivala",
+      "Oulainen",
+      "Pyhäjoki",
+      "Pyhäjärvi",
+      "Pyhäntä",
+      "Raahe",
+      "Reisjärvi",
+      "Sievi",
+      "Siikajoki",
+      "Siikalatva"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Alavieska",
+      "Haapajärvi",
+      "Haapavesi",
+      "Kalajoki",
+      "Kärsämäki",
+      "Liminka",
+      "Merijärvi",
+      "Nivala",
+      "Oulainen",
+      "Pyhäjoki",
+      "Pyhäjärvi",
+      "Pyhäntä",
+      "Raahe",
+      "Reisjärvi",
+      "Sievi",
+      "Siikajoki",
+      "Siikalatva"
+    ],
+    "areaLabel": "Ylivieska, Raahe ja lähikunnat",
+    "areaPoints": [
+      [
+        64.07,
+        24.54
+      ],
+      [
+        64.17,
+        24.3
+      ],
+      [
+        63.75,
+        25.32
+      ],
+      [
+        64.14,
+        25.37
+      ],
+      [
+        64.26,
+        23.95
+      ],
+      [
+        63.98,
+        25.76
+      ],
+      [
+        64.81,
+        25.42
+      ],
+      [
+        64.3,
+        24.45
+      ],
+      [
+        63.93,
+        24.96
+      ],
+      [
+        64.27,
+        24.81
+      ],
+      [
+        64.46,
+        24.26
+      ],
+      [
+        63.68,
+        25.98
+      ],
+      [
+        64.1,
+        26.33
+      ],
+      [
+        64.68,
+        24.48
+      ],
+      [
+        63.61,
+        24.9
+      ],
+      [
+        63.91,
+        24.52
+      ],
+      [
+        64.66,
+        25.09
+      ],
+      [
+        64.27,
+        25.86
+      ]
+    ]
+  },
+  {
+    "name": "Hinauspalvelu Karjalainen",
+    "city": "Kuusamo",
+    "region": "Pohjois-Pohjanmaa",
+    "address": "",
+    "phone": "0400 353 354",
+    "openingHours": "24 h",
+    "url": "https://www.hinauspalvelukarjalainen.fi/hinauspalvelut/",
+    "website": "https://www.hinauspalvelukarjalainen.fi/hinauspalvelut/",
+    "description": "Hinaus ja tiepalvelu Kuusamossa, Rukalla, Taivalkoskella ja Pudasjärvellä. Kerro ajoneuvon mitat ja paino.",
+    "type": "caravan",
+    "checked": "2027-01-02",
+    "cities": [
+      "Kuusamo",
+      "Taivalkoski",
+      "Pudasjärvi"
+    ],
+    "serviceGroups": [
+      "auto"
+    ],
+    "serviceArea": true,
+    "emergency24h": true,
+    "also": [
+      "Taivalkoski",
+      "Pudasjärvi"
+    ],
+    "areaLabel": "Koillismaa",
+    "areaPoints": [
+      [
+        65.96,
+        29.19
+      ],
+      [
+        65.58,
+        28.24
+      ],
+      [
+        65.36,
+        27
       ]
     ]
   }
