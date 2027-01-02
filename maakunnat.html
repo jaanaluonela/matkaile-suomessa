@@ -92,7 +92,7 @@ body.maakunnat383 #ms375-main h1{color:#123e34}
 body.maakunnat383 #ms375-main>.breadcrumb{margin-top:8px}
 @media(max-width:899px){body.maakunnat383 #regions-list{gap:12px!important}body.maakunnat383 #regions-list .ms-region-direct,body.maakunnat383 #regions-list .region-card summary{min-height:70px!important;background:white!important;border-radius:15px!important}}
 </style><script defer src="kuntakartat-2026.js?v=1"></script>
-<script defer src="kuntakartta.js?v=7-touch"></script>
+<script defer src="kuntakartta.js?v=8-compact"></script>
 <link rel="stylesheet" href="vuokraopas-v1.css?v=20261231"><script defer src="vuokraopas-v1.js?v=20261231"></script><link rel="stylesheet" href="maakunnat-vaakunat-v1.css?v=2"><style>.ms451-map .ms-map-link{cursor:pointer}.ms451-map .ms-map-link:active .region{filter:brightness(.82)}@media(max-width:899px){.map-panel .map-content{padding-left:0!important;padding-right:0!important}.ms451-map .ms451-label{font-size:15px;stroke-width:2.5px}}</style><style id="ms-map-zoom-v2">
 #map-slot{min-width:0;max-width:100%}
 body.maakunnat383,.map-content,.map-zoom-tools,.ph-map{touch-action:manipulation}
@@ -100,6 +100,7 @@ body.maakunnat383,.map-content,.map-zoom-tools,.ph-map{touch-action:manipulation
 .ph-map,.ph-map svg{max-width:100%;min-width:0}
 .ph-map .ph-actions{flex-wrap:wrap}
 #map-slot .ms451-map{display:block;width:100%;height:auto;max-height:none;overflow:hidden;margin:6px auto 0;aspect-ratio:510/845;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#map-slot .ms451-map.has-preview{width:100%;height:clamp(230px,44vh,360px);height:clamp(230px,44svh,360px);aspect-ratio:auto;max-height:none;touch-action:none}
 #map-slot .ms451-map.is-zoomed{touch-action:none;cursor:grab}
 #map-slot .ms451-map.is-dragging{cursor:grabbing}
 #map-slot .ms451-map .ms451-label{font:700 15px Arial,sans-serif!important;fill:#155246!important;stroke:#fff!important;stroke-width:2.4px!important;stroke-linejoin:round;paint-order:stroke fill;pointer-events:visiblePainted}
@@ -119,35 +120,58 @@ body.maakunnat383,.map-content,.map-zoom-tools,.ph-map{touch-action:manipulation
  if(!svg)return;
  const original={x:55,y:10,w:510,h:845}, maxZoom=8;
  let zoom=1,x=original.x,y=original.y,gesture=null,blockClickUntil=0,mouse=null;
+ let base={w:original.w,h:original.h};
  const plus=document.getElementById('map-zoom-in'),minus=document.getElementById('map-zoom-out'),reset=document.getElementById('map-zoom-reset'),level=document.getElementById('map-zoom-level');
  const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+ function measure(){
+  if(!svg.classList.contains('has-preview'))return {w:original.w,h:original.h};
+  const r=svg.getBoundingClientRect();
+  const ratio=r.width/r.height;
+  if(!Number.isFinite(ratio)||ratio<=0)return base;
+  return {w:Math.max(original.w,original.h*ratio),h:Math.max(original.h,original.w/ratio)};
+ }
  function draw(){
-  x=clamp(x,original.x,original.x+original.w-original.w/zoom);
-  y=clamp(y,original.y,original.y+original.h-original.h/zoom);
-  svg.setAttribute('viewBox',[x,y,original.w/zoom,original.h/zoom].join(' '));
+  const next=measure();
+  // Preserve the geographic center when the physical viewport changes size.
+  x+=(base.w-next.w)/(2*zoom);y+=(base.h-next.h)/(2*zoom);base=next;
+  const w=base.w/zoom,h=base.h/zoom,preview=svg.classList.contains('has-preview');
+  if(preview){
+   // Center coastal/border regions even when part of the view is outside Finland.
+   x=clamp(x,original.x-w/2,original.x+original.w-w/2);
+   y=clamp(y,original.y-h/2,original.y+original.h-h/2);
+  }else{
+   x=clamp(x,original.x,Math.max(original.x,original.x+original.w-w));
+   y=clamp(y,original.y,Math.max(original.y,original.y+original.h-h));
+  }
+  svg.setAttribute('viewBox',[x,y,w,h].join(' '));
   svg.classList.toggle('is-zoomed',zoom>1.001);
-  minus.disabled=reset.disabled=zoom<=1.001;plus.disabled=zoom>=maxZoom-.001;
+  minus.disabled=zoom<=1.001;reset.disabled=zoom<=1.001&&!preview;plus.disabled=zoom>=maxZoom-.001;
   level.value=Math.round(zoom*100)+' %';
   svg.dispatchEvent(new Event('ms-map-view-changed'));
  }
  function relative(clientX,clientY){const r=svg.getBoundingClientRect();return {x:(clientX-r.left)/r.width,y:(clientY-r.top)/r.height};}
  function setZoom(next,anchor={x:.5,y:.5},previous=anchor){
   const z=clamp(next,1,maxZoom);
-  x+=previous.x*original.w/zoom-anchor.x*original.w/z;
-  y+=previous.y*original.h/zoom-anchor.y*original.h/z;
+  x+=previous.x*base.w/zoom-anchor.x*base.w/z;
+  y+=previous.y*base.h/zoom-anchor.y*base.h/z;
   zoom=z;draw();
  }
- function pan(dx,dy){const r=svg.getBoundingClientRect();x-=dx*original.w/(r.width*zoom);y-=dy*original.h/(r.height*zoom);draw();}
+ function pan(dx,dy){const r=svg.getBoundingClientRect();x-=dx*base.w/(r.width*zoom);y-=dy*base.h/(r.height*zoom);draw();}
  svg.addEventListener('ms-map-fit-region',e=>{
   const b=e.detail;
-  zoom=clamp(Math.min(original.w/(b.w*1.25),original.h/(b.h*1.25)),1,maxZoom);
-  x=b.x+b.w/2-original.w/(2*zoom);
-  y=b.y+b.h/2-original.h/(2*zoom);
+  base=measure();
+  // Show the entire region with ample spare space around all sides.
+  zoom=clamp(Math.min(base.w/(b.w*1.65),base.h/(b.h*1.65)),1,maxZoom);
+  x=b.x+b.w/2-base.w/(2*zoom);
+  y=b.y+b.h/2-base.h/(2*zoom);
   draw();
  });
  plus.addEventListener('click',()=>setZoom(zoom*1.5));
  minus.addEventListener('click',()=>setZoom(zoom/1.5));
- reset.addEventListener('click',()=>{zoom=1;x=original.x;y=original.y;draw();});
+ function resetMap(){zoom=1;base=measure();x=original.x+(original.w-base.w)/2;y=original.y+(original.h-base.h)/2;draw();}
+ reset.addEventListener('click',resetMap);
+ svg.addEventListener('ms-map-preview-cleared',resetMap);
+ if('ResizeObserver' in window)new ResizeObserver(()=>{if(svg.clientWidth&&svg.clientHeight)draw();}).observe(svg);
  function touchInfo(t){const a=t[0],b=t[1];return b?{x:(a.clientX+b.clientX)/2,y:(a.clientY+b.clientY)/2,d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}:{x:a.clientX,y:a.clientY,d:0};}
  svg.addEventListener('touchstart',e=>{
   if(e.touches.length>2){gesture=null;blockClickUntil=Date.now()+500;if(e.cancelable)e.preventDefault();return;}

@@ -52,19 +52,21 @@
   const previewStyle = document.createElement('style');
   previewStyle.textContent = `
     .ms-region-preview[hidden]{display:none}
-    .ms-region-preview{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 0;padding:10px 12px;border:1px solid #aec9ba;border-radius:12px;background:#fff;color:#174c3e}
+    .ms-region-preview{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin:8px 0 0;padding:7px 9px;scroll-margin-top:12px;border:1px solid #aec9ba;border-radius:12px;background:#fff;color:#174c3e}
     .ms-region-preview span{flex:1;min-width:120px;font-size:14px;font-weight:650}
-    .ms-region-preview button{min-height:44px;padding:8px 12px;border:0;border-radius:9px;background:#174c3e;color:white;font:inherit;font-weight:700;cursor:pointer}
+    .ms-region-preview button{min-height:44px;padding:6px 10px;border:0;border-radius:9px;background:#174c3e;color:white;font:inherit;font-weight:700;cursor:pointer}
     .ms-national-towns path{fill:none;stroke:#315b50;stroke-width:.8px;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
     .ms-national-towns text{font-family:Arial,sans-serif;font-weight:700;fill:#12382f;stroke:#fff;stroke-linejoin:round;paint-order:stroke fill;cursor:pointer;pointer-events:visiblePainted}
     .ms-national-towns line{stroke:#49685d;stroke-width:.8px;vector-effect:non-scaling-stroke;pointer-events:none}
     #map-slot .ms451-name-link.is-preview{visibility:hidden}
     #map-slot .ms451-map.has-preview .ms451-label{font-size:var(--preview-region-font,10px)!important;stroke-width:var(--preview-region-stroke,1px)!important;opacity:.7}
-    #map-slot .ms-map-link.is-preview .region{filter:brightness(.96);stroke:#174c3e;stroke-width:1.6;vector-effect:non-scaling-stroke}
+    #map-slot .ms451-map.has-preview .ms-map-link:not(.is-preview) .region{opacity:.60}
+    #map-slot .ms-map-link.is-preview .region{stroke:#174c3e;stroke-width:2.2;vector-effect:non-scaling-stroke}
   `;
   document.head.append(previewStyle);
   const instruction = overview.querySelector('h2 + p');
-  if(instruction)instruction.textContent='Valitse maakunta kartalta. Ensimmäinen painallus näyttää kunnat, toinen avaa kuntakartan.';
+  if(instruction)instruction.textContent='Valitse maakunta kartalta.';
+  hint.textContent='Suurenna karttaa + ja − -painikkeilla tai sormilla.';
   const description=national.querySelector('desc');
   if(description)description.textContent='Ensimmäinen painallus näyttää maakunnan kunnat samalla kartalla. Toinen painallus avaa maakunnan kuntakartan. Tilastokeskuksen vuoden 2026 rajat, yleistetty kartta.';
   let previewLabels = [];
@@ -73,6 +75,7 @@
 
   function clearPreview(){
     cancelAnimationFrame(labelFrame);
+    const wasPreview=Boolean(previewRegion);
     previewRegion = '';
     national.classList.remove('has-preview');
     previewBounds = null;
@@ -81,6 +84,7 @@
     note.hidden = true;
     national.querySelectorAll('.is-preview').forEach(el=>el.classList.remove('is-preview'));
     national.querySelectorAll('[data-region]').forEach(el=>el.removeAttribute('aria-current'));
+    if(wasPreview)national.dispatchEvent(new Event('ms-map-preview-cleared'));
   }
   function drawPreviewLabels(){
     if(!previewRegion || !previewBounds || overview.hidden || !national.clientWidth)return;
@@ -159,6 +163,8 @@
     // Zoom within the existing nationwide map, without navigating to a separate view.
     national.dispatchEvent(new CustomEvent('ms-map-fit-region',{detail:{x:b.x,y:b.y,w:b.width,h:b.height}}));
     scheduleLabels();
+    // Keep the selected region, its name and the zoom controls visible together.
+    requestAnimationFrame(()=>{if(previewRegion===name)note.scrollIntoView({block:'start',behavior:'instant'});});
   }
   national.addEventListener('ms-map-view-changed',scheduleLabels);
   document.getElementById('map-zoom-reset').addEventListener('click',clearPreview);
